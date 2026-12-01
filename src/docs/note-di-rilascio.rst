@@ -5,13 +5,6 @@ Note di rilascio
 
 Qui trovi che cosa è stato aggiunto o cambiato in ogni versione degli Appunti di Pratica, dalla più recente.
 
-La versione ha tre numeri, **MAJOR.MINOR.PATCH**, e compare in fondo alla pagina iniziale insieme alla data dell’ultimo aggiornamento:
-
-- **MAJOR.MINOR** cambia quando il volume compie un passo importante (un capitolo nuovo, una revisione complessiva);
-- **PATCH** avanza da solo a ogni aggiornamento pubblicato e riparte da 0 quando cambia MAJOR.MINOR.
-
-Le novità sono raggruppate per MAJOR.MINOR e, all’interno, per data di pubblicazione.
-
 1.2 (dal 19 novembre 2026)
 --------------------------
 

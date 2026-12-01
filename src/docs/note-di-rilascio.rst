@@ -17,17 +17,33 @@ Le novità sono raggruppate per MAJOR.MINOR e, all’interno, per data di pubbli
 
 Il capitolo Accordi tratta tutte le famiglie di voicing per chitarra jazz, con gli stessi nomi e le stesse forme dello strumento Accordi.
 
-Prossimo aggiornamento
-~~~~~~~~~~~~~~~~~~~~~~
+26 novembre 2026
+~~~~~~~~~~~~~~~~
+
+- **Link a YouTube:** i collegamenti ai video e al canale YouTube si aprono ora in una nuova scheda, così la pagina degli appunti resta aperta.
+
+25 novembre 2026
+~~~~~~~~~~~~~~~~
+
+- **Strumenti per la pratica:** nel pannello del volume si può scegliere il suono, chitarra o piano elettrico; :doc:`11-strumenti-per-la-pratica` lo spiega in «Prima di iniziare».
+
+24 novembre 2026
+~~~~~~~~~~~~~~~~
 
 - **Audio:** in tutti gli esempi accordi e linee suonano ora con un piano elettrico dal suono morbido al posto della chitarra sintetizzata. Note, tempi, basso e batteria non cambiano.
-- **Strumenti per la pratica:** nel pannello del volume si può scegliere il suono, chitarra o piano elettrico; :doc:`11-strumenti-per-la-pratica` lo spiega in «Prima di iniziare».
+
+23 novembre 2026
+~~~~~~~~~~~~~~~~
+
+- **Tema scuro:** spartiti, tablature e diagrammi ora si leggono anche con il tema scuro, con l'inchiostro chiaro sul fondo scuro.
+- **Menu laterale richiudibile:** su computer e tablet il nuovo pulsante nell'intestazione, accanto a quello del tema, nasconde il menu a sinistra e lascia al contenuto tutta la larghezza; lo stesso pulsante lo riapre. La scelta resta valida passando da una pagina all'altra.
+
+22 novembre 2026
+~~~~~~~~~~~~~~~~
+
 - **Nuova pagina** :doc:`ritmo-melodico`, sul ritmo applicato alla melodia: note per battuta, lo stesso gruppo di note da ogni punto della battuta, anticipi dell'accordo, terzine, cicli di tre pulsazioni sopra il 4/4, «marce», sequenze di scala con note tolte, anticipi e ritardi della risoluzione, semiminime in battere e in levare. Dieci esempi originali con spartito, tablatura e audio a 60 e 90 BPM.
 - **Strumenti per la pratica:** nuovo strumento :ref:`Ritmi <strumenti-ritmi>`, con 64 figure in otto famiglie, griglia ritmica, base e click sul 2 e sul 4; quattordici esercizi pronti.
 - Rimandi alla nuova pagina da :doc:`2-basi`, :doc:`strutture-melodiche` e :doc:`da-dove-comincio`.
-- **Tema scuro:** spartiti, tablature e diagrammi ora si leggono anche con il tema scuro, con l'inchiostro chiaro sul fondo scuro.
-- **Menu laterale richiudibile:** su computer e tablet il nuovo pulsante nell'intestazione, accanto a quello del tema, nasconde il menu a sinistra e lascia al contenuto tutta la larghezza; lo stesso pulsante lo riapre. La scelta resta valida passando da una pagina all'altra.
-- **Link a YouTube:** i collegamenti ai video e al canale YouTube si aprono ora in una nuova scheda, così la pagina degli appunti resta aperta.
 
 21 novembre 2026
 ~~~~~~~~~~~~~~~~

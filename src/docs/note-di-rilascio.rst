@@ -10,6 +10,11 @@ Qui trovi che cosa è stato aggiunto o cambiato in ogni versione degli Appunti d
 
 Il capitolo Accordi tratta tutte le famiglie di voicing per chitarra jazz, con gli stessi nomi e le stesse forme dello strumento Accordi.
 
+7 dicembre 2026
+~~~~~~~~~~~~~~~
+
+- **Navigazione:** nella barra in alto c'è il collegamento al nuovo volume, gli `Appunti di Storia della Chitarra Jazz <https://appunti-di-storia-della-chitarra-jazz.readthedocs.io>`__.
+
 26 novembre 2026
 ~~~~~~~~~~~~~~~~
 

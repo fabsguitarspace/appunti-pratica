@@ -56,6 +56,10 @@ html_theme_options = {
             "url": "https://appunti-di-repertorio-per-chitarra-jazz.readthedocs.io"
         },
         {
+            "title": "Appunti di Storia",
+            "url": "https://appunti-di-storia-della-chitarra-jazz.readthedocs.io"
+        },
+        {
             "title": "Fabrizio's Guitar Space",
             "url": "https://youtube.com/@fabsguitarspace",
             "external": True,
@@ -78,7 +82,7 @@ html_css_files = ["custom.css"]
 html_js_files = [
     "menu-laterale.js",
     ("strumenti.js", {"defer": "defer", "data-base": strumenti_url}),
-    # Link a YouTube in una nuova scheda (identico nei tre volumi).
+    # Link a YouTube in una nuova scheda (identico nei quattro volumi).
     ("link-youtube.js", {"defer": "defer"}),
 ]
 # Facoltativo: migliora la navigazione del tema

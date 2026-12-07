@@ -1,6 +1,6 @@
 """Note di rilascio: la pagina esiste, è nell'indice e ha una sezione per la versione attuale.
 
-Copia identica nei tre volumi (Teoria, Pratica, Repertorio). Quando cambia ``VERSIONE`` in
+Copia identica nei quattro volumi (Teoria, Pratica, Repertorio, Storia). Quando cambia ``VERSIONE`` in
 conf.py, aggiungere in ``src/docs/note-di-rilascio.rst`` la sezione «X.Y (dal …)».
 
 Ogni push su main è un rilascio (la PATCH avanza da sola), quindi le novità vanno subito sotto

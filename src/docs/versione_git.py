@@ -1,6 +1,6 @@
 """Versione e data di aggiornamento ricavate dalla storia git.
 
-Copia identica nei tre volumi (Teoria, Pratica, Repertorio): una modifica va riportata in tutti.
+Copia identica nei quattro volumi (Teoria, Pratica, Repertorio, Storia): una modifica va riportata in tutti.
 
 - MAJOR.MINOR è scritto a mano in conf.py, nella riga ``VERSIONE = "X.Y"``.
 - PATCH è il numero di commit successivi all'ultimo commit che ha cambiato quella riga.

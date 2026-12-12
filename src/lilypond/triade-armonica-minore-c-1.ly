@@ -23,9 +23,9 @@ diagB    = \markup  \scale #'(1.5 . 1.5)
 
 diagC    = \markup \scale #'(1.5 . 1.5) 
 \fret-diagram-verbose #'(
-    (place-fret 3 11)
+    (place-fret 3 12)
     (place-fret 2 13)
-    (place-fret 1 12)
+    (place-fret 1 11)
 )
 
 

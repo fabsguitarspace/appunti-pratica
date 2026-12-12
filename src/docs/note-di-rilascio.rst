@@ -10,6 +10,11 @@ Qui trovi che cosa è stato aggiunto o cambiato in ogni versione degli Appunti d
 
 Il capitolo Accordi tratta tutte le famiglie di voicing per chitarra jazz, con gli stessi nomi e le stesse forme dello strumento Accordi.
 
+12 dicembre 2026
+~~~~~~~~~~~~~~~~
+
+- **Diagrammi corretti:** in :doc:`3-conoscere-la-tastiera`, «Triade armonica minore», il terzo diagramma ora indica le stesse corde della tablatura (Mi♭ sulla prima corda all'11° tasto, Sol sulla terza al 12°). In :doc:`6-accordi`, negli accordi essenziali dominanti, la tablatura del primo D7 ora corrisponde al diagramma (tasti 5-4-5-3 dalla quinta alla seconda corda). Tutti gli altri diagrammi degli accordi sono stati verificati e coincidono con la tablatura.
+
 7 dicembre 2026
 ~~~~~~~~~~~~~~~
 

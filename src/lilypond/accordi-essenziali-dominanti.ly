@@ -83,7 +83,7 @@ music = \relative c {
     \set TabStaff.minimumFret = #5
   <a e' g cs>1^\diagA
   <a g' cs e>1^\diagB
-    \set TabStaff.minimumFret = #4
+    \set TabStaff.minimumFret = #3
   <d fs c' d>1^\diagC
     \set TabStaff.minimumFret = #5
   <d a' c fs>1^\diagD

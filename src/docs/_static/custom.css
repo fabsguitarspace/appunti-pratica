@@ -91,3 +91,42 @@
         width: calc(100% - 16rem); /* resta la colonna «In questa pagina» */
     }
 }
+
+/* Ottave per corda: tre (due per le pentatoniche) diagrammi per riga e uno sulla seconda corda.
+   Gli SVG mantengono le etichette leggibili anche ingrandendoli. */
+.yue img.scale-grid {
+    display: block;
+    height: auto;
+    margin-inline: auto;
+}
+.yue img.scale-grid-row {
+    width: 100%;
+    max-width: 912px;
+}
+.yue img.scale-grid-pair {
+    width: 67%;
+    max-width: 608px;
+}
+.yue img.scale-grid-single {
+    width: 45%;
+    max-width: 394px;
+}
+@media (max-width: 560px) {
+    .yue img.scale-grid-single {
+        width: 100%;
+    }
+}
+@media (max-width: 760px) {
+    .yue a.image-reference:has(> img.scale-grid-row),
+    .yue a.image-reference:has(> img.scale-grid-pair) {
+        display: block;
+        max-width: 100%;
+        overflow-x: auto;
+    }
+    .yue img.scale-grid-row {
+        min-width: 720px;
+    }
+    .yue img.scale-grid-pair {
+        min-width: 480px;
+    }
+}

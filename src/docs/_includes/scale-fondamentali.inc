@@ -1,0 +1,602 @@
+.. _scala-maggiore:
+
+Maggiore (ionica) — Cmaj7
+~~~~~~~~~~~~~~~~~~~~~~~~~
+
+**Formula:** 1 – 2 – 3 – 4 – 5 – 6 – 7.
+
+.. image:: _diagrams/scale/maggiore-c6.*
+   :alt: Maggiore (ionica) in Do, ottave dalla corda 6
+   :width: 100%
+   :class: scale-grid scale-grid-row
+
+.. image:: _diagrams/scale/maggiore-c5.*
+   :alt: Maggiore (ionica) in Do, ottave dalla corda 5
+   :width: 100%
+   :class: scale-grid scale-grid-row
+
+.. image:: _diagrams/scale/maggiore-c4.*
+   :alt: Maggiore (ionica) in Do, ottave dalla corda 4
+   :width: 100%
+   :class: scale-grid scale-grid-row
+
+.. image:: _diagrams/scale/maggiore-c3.*
+   :alt: Maggiore (ionica) in Do, ottave dalla corda 3
+   :width: 100%
+   :class: scale-grid scale-grid-row
+
+.. image:: _diagrams/scale/maggiore-c2.*
+   :alt: Maggiore (ionica) in Do, ottave dalla corda 2
+   :width: 45%
+   :class: scale-grid scale-grid-single
+
+Confronta 4 e 3: il Fa può creare attrito sul Mi; prova a risolverlo senza evitarlo sistematicamente.
+
+.. _scala-dominante-misolidia:
+
+Dominante (misolidia) — C7
+~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+**Formula:** 1 – 2 – 3 – 4 – 5 – 6 – ♭7.
+
+.. image:: _diagrams/scale/misolidia-c6.*
+   :alt: Dominante (misolidia) in Do, ottave dalla corda 6
+   :width: 100%
+   :class: scale-grid scale-grid-row
+
+.. image:: _diagrams/scale/misolidia-c5.*
+   :alt: Dominante (misolidia) in Do, ottave dalla corda 5
+   :width: 100%
+   :class: scale-grid scale-grid-row
+
+.. image:: _diagrams/scale/misolidia-c4.*
+   :alt: Dominante (misolidia) in Do, ottave dalla corda 4
+   :width: 100%
+   :class: scale-grid scale-grid-row
+
+.. image:: _diagrams/scale/misolidia-c3.*
+   :alt: Dominante (misolidia) in Do, ottave dalla corda 3
+   :width: 100%
+   :class: scale-grid scale-grid-row
+
+.. image:: _diagrams/scale/misolidia-c2.*
+   :alt: Dominante (misolidia) in Do, ottave dalla corda 2
+   :width: 45%
+   :class: scale-grid scale-grid-single
+
+Confrontala con la maggiore: cambia la settima. Fai sentire la risoluzione di Si♭ e Mi verso un accordo di Fa.
+
+.. _scala-dorica:
+
+Dorica — Cm7
+~~~~~~~~~~~~
+
+**Formula:** 1 – 2 – ♭3 – 4 – 5 – 6 – ♭7.
+
+.. image:: _diagrams/scale/dorica-c6.*
+   :alt: Dorica in Do, ottave dalla corda 6
+   :width: 100%
+   :class: scale-grid scale-grid-row
+
+.. image:: _diagrams/scale/dorica-c5.*
+   :alt: Dorica in Do, ottave dalla corda 5
+   :width: 100%
+   :class: scale-grid scale-grid-row
+
+.. image:: _diagrams/scale/dorica-c4.*
+   :alt: Dorica in Do, ottave dalla corda 4
+   :width: 100%
+   :class: scale-grid scale-grid-row
+
+.. image:: _diagrams/scale/dorica-c3.*
+   :alt: Dorica in Do, ottave dalla corda 3
+   :width: 100%
+   :class: scale-grid scale-grid-row
+
+.. image:: _diagrams/scale/dorica-c2.*
+   :alt: Dorica in Do, ottave dalla corda 2
+   :width: 45%
+   :class: scale-grid scale-grid-single
+
+Alterna Mi♭ e La su un Cm7 tenuto: la sesta maggiore distingue questo colore dalla minore naturale.
+
+
+Locria — Cm7♭5
+~~~~~~~~~~~~~~
+
+**Formula:** 1 – ♭2 – ♭3 – 4 – ♭5 – ♭6 – ♭7.
+
+.. image:: _diagrams/scale/locria-c6.*
+   :alt: Locria in Do, ottave dalla corda 6
+   :width: 100%
+   :class: scale-grid scale-grid-row
+
+.. image:: _diagrams/scale/locria-c5.*
+   :alt: Locria in Do, ottave dalla corda 5
+   :width: 100%
+   :class: scale-grid scale-grid-row
+
+.. image:: _diagrams/scale/locria-c4.*
+   :alt: Locria in Do, ottave dalla corda 4
+   :width: 100%
+   :class: scale-grid scale-grid-row
+
+.. image:: _diagrams/scale/locria-c3.*
+   :alt: Locria in Do, ottave dalla corda 3
+   :width: 100%
+   :class: scale-grid scale-grid-row
+
+.. image:: _diagrams/scale/locria-c2.*
+   :alt: Locria in Do, ottave dalla corda 2
+   :width: 45%
+   :class: scale-grid scale-grid-single
+
+Suona prima il semidiminuito, poi ascolta Re♭ e Sol♭. Prova a risolvere verso F7.
+
+
+Locria con seconda naturale — Cm7♭5
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+**Formula:** 1 – 2 – ♭3 – 4 – ♭5 – ♭6 – ♭7.
+
+.. image:: _diagrams/scale/locria-n2-c6.*
+   :alt: Locria con seconda naturale in Do, ottave dalla corda 6
+   :width: 100%
+   :class: scale-grid scale-grid-row
+
+.. image:: _diagrams/scale/locria-n2-c5.*
+   :alt: Locria con seconda naturale in Do, ottave dalla corda 5
+   :width: 100%
+   :class: scale-grid scale-grid-row
+
+.. image:: _diagrams/scale/locria-n2-c4.*
+   :alt: Locria con seconda naturale in Do, ottave dalla corda 4
+   :width: 100%
+   :class: scale-grid scale-grid-row
+
+.. image:: _diagrams/scale/locria-n2-c3.*
+   :alt: Locria con seconda naturale in Do, ottave dalla corda 3
+   :width: 100%
+   :class: scale-grid scale-grid-row
+
+.. image:: _diagrams/scale/locria-n2-c2.*
+   :alt: Locria con seconda naturale in Do, ottave dalla corda 2
+   :width: 45%
+   :class: scale-grid scale-grid-single
+
+Mantieni il semidiminuito e confronta Re con Re♭ della locria: la nona cambia, l’arpeggio resta.
+
+.. _scala-diminuita:
+
+Diminuita tono-semitono — Cdim7
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+**Formula:** 1 – 2 – ♭3 – 4 – ♭5 – ♭6 – ♭♭7 – 7.
+
+.. image:: _diagrams/scale/diminuita-ts-c6.*
+   :alt: Diminuita tono-semitono in Do, ottave dalla corda 6
+   :width: 100%
+   :class: scale-grid scale-grid-row
+
+.. image:: _diagrams/scale/diminuita-ts-c5.*
+   :alt: Diminuita tono-semitono in Do, ottave dalla corda 5
+   :width: 100%
+   :class: scale-grid scale-grid-row
+
+.. image:: _diagrams/scale/diminuita-ts-c4.*
+   :alt: Diminuita tono-semitono in Do, ottave dalla corda 4
+   :width: 100%
+   :class: scale-grid scale-grid-row
+
+.. image:: _diagrams/scale/diminuita-ts-c3.*
+   :alt: Diminuita tono-semitono in Do, ottave dalla corda 3
+   :width: 100%
+   :class: scale-grid scale-grid-row
+
+.. image:: _diagrams/scale/diminuita-ts-c2.*
+   :alt: Diminuita tono-semitono in Do, ottave dalla corda 2
+   :width: 45%
+   :class: scale-grid scale-grid-single
+
+Alterna un tono e un semitono da Do. Individua Do–Mi♭–Sol♭–Si♭♭ (La) e ripeti il disegno a distanza di terza minore.
+
+
+Lidia — Cmaj7(♯11)
+~~~~~~~~~~~~~~~~~~
+
+**Formula:** 1 – 2 – 3 – ♯4 – 5 – 6 – 7.
+
+.. image:: _diagrams/scale/lidia-c6.*
+   :alt: Lidia in Do, ottave dalla corda 6
+   :width: 100%
+   :class: scale-grid scale-grid-row
+
+.. image:: _diagrams/scale/lidia-c5.*
+   :alt: Lidia in Do, ottave dalla corda 5
+   :width: 100%
+   :class: scale-grid scale-grid-row
+
+.. image:: _diagrams/scale/lidia-c4.*
+   :alt: Lidia in Do, ottave dalla corda 4
+   :width: 100%
+   :class: scale-grid scale-grid-row
+
+.. image:: _diagrams/scale/lidia-c3.*
+   :alt: Lidia in Do, ottave dalla corda 3
+   :width: 100%
+   :class: scale-grid scale-grid-row
+
+.. image:: _diagrams/scale/lidia-c2.*
+   :alt: Lidia in Do, ottave dalla corda 2
+   :width: 45%
+   :class: scale-grid scale-grid-single
+
+Sostituisci Fa con Fa♯ rispetto alla maggiore. Ascolta questa tensione anche senza risolverla subito.
+
+
+Lidia aumentata — Cmaj7(♯5)
+~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+**Formula:** 1 – 2 – 3 – ♯4 – ♯5 – 6 – 7.
+
+.. image:: _diagrams/scale/lidia-aumentata-c6.*
+   :alt: Lidia aumentata in Do, ottave dalla corda 6
+   :width: 100%
+   :class: scale-grid scale-grid-row
+
+.. image:: _diagrams/scale/lidia-aumentata-c5.*
+   :alt: Lidia aumentata in Do, ottave dalla corda 5
+   :width: 100%
+   :class: scale-grid scale-grid-row
+
+.. image:: _diagrams/scale/lidia-aumentata-c4.*
+   :alt: Lidia aumentata in Do, ottave dalla corda 4
+   :width: 100%
+   :class: scale-grid scale-grid-row
+
+.. image:: _diagrams/scale/lidia-aumentata-c3.*
+   :alt: Lidia aumentata in Do, ottave dalla corda 3
+   :width: 100%
+   :class: scale-grid scale-grid-row
+
+.. image:: _diagrams/scale/lidia-aumentata-c2.*
+   :alt: Lidia aumentata in Do, ottave dalla corda 2
+   :width: 45%
+   :class: scale-grid scale-grid-single
+
+Confronta Sol♯ con Sol della lidia e fai sentire la triade aumentata Do–Mi–Sol♯.
+
+
+Diminuita semitono-tono — C7(♭9), C7(♯9)
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+**Formula:** 1 – ♭2 – ♯2 – 3 – ♯4 – 5 – 6 – ♭7.
+
+.. image:: _diagrams/scale/diminuita-st-c6.*
+   :alt: Diminuita semitono-tono in Do, ottave dalla corda 6
+   :width: 100%
+   :class: scale-grid scale-grid-row
+
+.. image:: _diagrams/scale/diminuita-st-c5.*
+   :alt: Diminuita semitono-tono in Do, ottave dalla corda 5
+   :width: 100%
+   :class: scale-grid scale-grid-row
+
+.. image:: _diagrams/scale/diminuita-st-c4.*
+   :alt: Diminuita semitono-tono in Do, ottave dalla corda 4
+   :width: 100%
+   :class: scale-grid scale-grid-row
+
+.. image:: _diagrams/scale/diminuita-st-c3.*
+   :alt: Diminuita semitono-tono in Do, ottave dalla corda 3
+   :width: 100%
+   :class: scale-grid scale-grid-row
+
+.. image:: _diagrams/scale/diminuita-st-c2.*
+   :alt: Diminuita semitono-tono in Do, ottave dalla corda 2
+   :width: 45%
+   :class: scale-grid scale-grid-single
+
+Parti da Do per semitono. Confronta ♭9 e ♯9 e nota la tredicesima naturale; risolvi su Fmaj7 o Fm.
+
+
+Misolidia ♭6 — C7(♭13)
+~~~~~~~~~~~~~~~~~~~~~~
+
+**Formula:** 1 – 2 – 3 – 4 – 5 – ♭6 – ♭7.
+
+.. image:: _diagrams/scale/misolidia-b6-c6.*
+   :alt: Misolidia ♭6 in Do, ottave dalla corda 6
+   :width: 100%
+   :class: scale-grid scale-grid-row
+
+.. image:: _diagrams/scale/misolidia-b6-c5.*
+   :alt: Misolidia ♭6 in Do, ottave dalla corda 5
+   :width: 100%
+   :class: scale-grid scale-grid-row
+
+.. image:: _diagrams/scale/misolidia-b6-c4.*
+   :alt: Misolidia ♭6 in Do, ottave dalla corda 4
+   :width: 100%
+   :class: scale-grid scale-grid-row
+
+.. image:: _diagrams/scale/misolidia-b6-c3.*
+   :alt: Misolidia ♭6 in Do, ottave dalla corda 3
+   :width: 100%
+   :class: scale-grid scale-grid-row
+
+.. image:: _diagrams/scale/misolidia-b6-c2.*
+   :alt: Misolidia ♭6 in Do, ottave dalla corda 2
+   :width: 45%
+   :class: scale-grid scale-grid-single
+
+Confronta La♭ con La della misolidia: la terza resta maggiore, cambia la tredicesima.
+
+
+Alterata (superlocria) — C7alt
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+**Formula:** 1 – ♭2 – ♯2 – 3 – ♭5 – ♭6 – ♭7.
+
+.. image:: _diagrams/scale/alterata-c6.*
+   :alt: Alterata (superlocria) in Do, ottave dalla corda 6
+   :width: 100%
+   :class: scale-grid scale-grid-row
+
+.. image:: _diagrams/scale/alterata-c5.*
+   :alt: Alterata (superlocria) in Do, ottave dalla corda 5
+   :width: 100%
+   :class: scale-grid scale-grid-row
+
+.. image:: _diagrams/scale/alterata-c4.*
+   :alt: Alterata (superlocria) in Do, ottave dalla corda 4
+   :width: 100%
+   :class: scale-grid scale-grid-row
+
+.. image:: _diagrams/scale/alterata-c3.*
+   :alt: Alterata (superlocria) in Do, ottave dalla corda 3
+   :width: 100%
+   :class: scale-grid scale-grid-row
+
+.. image:: _diagrams/scale/alterata-c2.*
+   :alt: Alterata (superlocria) in Do, ottave dalla corda 2
+   :width: 45%
+   :class: scale-grid scale-grid-single
+
+Le tensioni sono ♭9, ♯9, ♭5 (o ♯11) e ♭13. Prova una alla volta, poi risolvile verso Fmaj7 o Fm; la quinta giusta non appartiene alla collezione.
+
+.. _scala-minore-armonica:
+
+Frigia dominante (misolidia ♭9 ♭13) — C7(♭9)
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+**Formula:** 1 – ♭2 – 3 – 4 – 5 – ♭6 – ♭7.
+
+.. image:: _diagrams/scale/frigia-dominante-c6.*
+   :alt: Frigia dominante (misolidia ♭9 ♭13) in Do, ottave dalla corda 6
+   :width: 100%
+   :class: scale-grid scale-grid-row
+
+.. image:: _diagrams/scale/frigia-dominante-c5.*
+   :alt: Frigia dominante (misolidia ♭9 ♭13) in Do, ottave dalla corda 5
+   :width: 100%
+   :class: scale-grid scale-grid-row
+
+.. image:: _diagrams/scale/frigia-dominante-c4.*
+   :alt: Frigia dominante (misolidia ♭9 ♭13) in Do, ottave dalla corda 4
+   :width: 100%
+   :class: scale-grid scale-grid-row
+
+.. image:: _diagrams/scale/frigia-dominante-c3.*
+   :alt: Frigia dominante (misolidia ♭9 ♭13) in Do, ottave dalla corda 3
+   :width: 100%
+   :class: scale-grid scale-grid-row
+
+.. image:: _diagrams/scale/frigia-dominante-c2.*
+   :alt: Frigia dominante (misolidia ♭9 ♭13) in Do, ottave dalla corda 2
+   :width: 45%
+   :class: scale-grid scale-grid-single
+
+Deriva dalla minore armonica di Fa. Ascolta il salto Re♭–Mi e la risoluzione di Mi verso Fa.
+
+
+Lidia dominante — C7(♯11)
+~~~~~~~~~~~~~~~~~~~~~~~~~
+
+**Formula:** 1 – 2 – 3 – ♯4 – 5 – 6 – ♭7.
+
+.. image:: _diagrams/scale/lidia-dominante-c6.*
+   :alt: Lidia dominante in Do, ottave dalla corda 6
+   :width: 100%
+   :class: scale-grid scale-grid-row
+
+.. image:: _diagrams/scale/lidia-dominante-c5.*
+   :alt: Lidia dominante in Do, ottave dalla corda 5
+   :width: 100%
+   :class: scale-grid scale-grid-row
+
+.. image:: _diagrams/scale/lidia-dominante-c4.*
+   :alt: Lidia dominante in Do, ottave dalla corda 4
+   :width: 100%
+   :class: scale-grid scale-grid-row
+
+.. image:: _diagrams/scale/lidia-dominante-c3.*
+   :alt: Lidia dominante in Do, ottave dalla corda 3
+   :width: 100%
+   :class: scale-grid scale-grid-row
+
+.. image:: _diagrams/scale/lidia-dominante-c2.*
+   :alt: Lidia dominante in Do, ottave dalla corda 2
+   :width: 45%
+   :class: scale-grid scale-grid-single
+
+Rispetto alla misolidia cambia solo la quarta: confronta Fa e Fa♯ sullo stesso C7.
+
+.. _scala-a-toni-interi:
+
+Toni interi (esatonale) — C7(♯5)
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+**Formula:** 1 – 2 – 3 – ♯4 – ♯5 – ♭7.
+
+.. image:: _diagrams/scale/toni-interi-c6.*
+   :alt: Toni interi (esatonale) in Do, ottave dalla corda 6
+   :width: 100%
+   :class: scale-grid scale-grid-row
+
+.. image:: _diagrams/scale/toni-interi-c5.*
+   :alt: Toni interi (esatonale) in Do, ottave dalla corda 5
+   :width: 100%
+   :class: scale-grid scale-grid-row
+
+.. image:: _diagrams/scale/toni-interi-c4.*
+   :alt: Toni interi (esatonale) in Do, ottave dalla corda 4
+   :width: 100%
+   :class: scale-grid scale-grid-row
+
+.. image:: _diagrams/scale/toni-interi-c3.*
+   :alt: Toni interi (esatonale) in Do, ottave dalla corda 3
+   :width: 100%
+   :class: scale-grid scale-grid-row
+
+.. image:: _diagrams/scale/toni-interi-c2.*
+   :alt: Toni interi (esatonale) in Do, ottave dalla corda 2
+   :width: 45%
+   :class: scale-grid scale-grid-single
+
+Tutti i passi sono toni. Isola Do–Mi–Sol♯ e sperimenta la risoluzione di Sol♯ verso La.
+
+.. _scala-minore-melodica:
+
+Minore melodica — Cm(maj7)
+~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+**Formula:** 1 – 2 – ♭3 – 4 – 5 – 6 – 7.
+
+.. image:: _diagrams/scale/minore-melodica-c6.*
+   :alt: Minore melodica in Do, ottave dalla corda 6
+   :width: 100%
+   :class: scale-grid scale-grid-row
+
+.. image:: _diagrams/scale/minore-melodica-c5.*
+   :alt: Minore melodica in Do, ottave dalla corda 5
+   :width: 100%
+   :class: scale-grid scale-grid-row
+
+.. image:: _diagrams/scale/minore-melodica-c4.*
+   :alt: Minore melodica in Do, ottave dalla corda 4
+   :width: 100%
+   :class: scale-grid scale-grid-row
+
+.. image:: _diagrams/scale/minore-melodica-c3.*
+   :alt: Minore melodica in Do, ottave dalla corda 3
+   :width: 100%
+   :class: scale-grid scale-grid-row
+
+.. image:: _diagrams/scale/minore-melodica-c2.*
+   :alt: Minore melodica in Do, ottave dalla corda 2
+   :width: 45%
+   :class: scale-grid scale-grid-single
+
+Usa gli stessi gradi salendo e scendendo. Ascolta Mi♭ insieme a Si: è la combinazione minore con settima maggiore.
+
+.. _scala-minore-naturale:
+
+Minore naturale (eolia) — Cm7(♭6)
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+**Formula:** 1 – 2 – ♭3 – 4 – 5 – ♭6 – ♭7.
+
+.. image:: _diagrams/scale/minore-naturale-c6.*
+   :alt: Minore naturale (eolia) in Do, ottave dalla corda 6
+   :width: 100%
+   :class: scale-grid scale-grid-row
+
+.. image:: _diagrams/scale/minore-naturale-c5.*
+   :alt: Minore naturale (eolia) in Do, ottave dalla corda 5
+   :width: 100%
+   :class: scale-grid scale-grid-row
+
+.. image:: _diagrams/scale/minore-naturale-c4.*
+   :alt: Minore naturale (eolia) in Do, ottave dalla corda 4
+   :width: 100%
+   :class: scale-grid scale-grid-row
+
+.. image:: _diagrams/scale/minore-naturale-c3.*
+   :alt: Minore naturale (eolia) in Do, ottave dalla corda 3
+   :width: 100%
+   :class: scale-grid scale-grid-row
+
+.. image:: _diagrams/scale/minore-naturale-c2.*
+   :alt: Minore naturale (eolia) in Do, ottave dalla corda 2
+   :width: 45%
+   :class: scale-grid scale-grid-single
+
+Confronta La♭ con La della dorica. Verifica come suona la sesta minore su un accordo di Cm7.
+
+
+Frigia — Csus4(♭9)
+~~~~~~~~~~~~~~~~~~
+
+**Formula:** 1 – ♭2 – ♭3 – 4 – 5 – ♭6 – ♭7.
+
+.. image:: _diagrams/scale/frigia-c6.*
+   :alt: Frigia in Do, ottave dalla corda 6
+   :width: 100%
+   :class: scale-grid scale-grid-row
+
+.. image:: _diagrams/scale/frigia-c5.*
+   :alt: Frigia in Do, ottave dalla corda 5
+   :width: 100%
+   :class: scale-grid scale-grid-row
+
+.. image:: _diagrams/scale/frigia-c4.*
+   :alt: Frigia in Do, ottave dalla corda 4
+   :width: 100%
+   :class: scale-grid scale-grid-row
+
+.. image:: _diagrams/scale/frigia-c3.*
+   :alt: Frigia in Do, ottave dalla corda 3
+   :width: 100%
+   :class: scale-grid scale-grid-row
+
+.. image:: _diagrams/scale/frigia-c2.*
+   :alt: Frigia in Do, ottave dalla corda 2
+   :width: 45%
+   :class: scale-grid scale-grid-single
+
+Mantieni Fa nell’accompagnamento al posto della terza. Ascolta Re♭ e Mi♭ senza trasformare la sospensione in un obbligo di risoluzione.
+
+
+Dorica ♭2 — C13(♭9)sus4
+~~~~~~~~~~~~~~~~~~~~~~~
+
+**Formula:** 1 – ♭2 – ♭3 – 4 – 5 – 6 – ♭7.
+
+.. image:: _diagrams/scale/dorica-b2-c6.*
+   :alt: Dorica ♭2 in Do, ottave dalla corda 6
+   :width: 100%
+   :class: scale-grid scale-grid-row
+
+.. image:: _diagrams/scale/dorica-b2-c5.*
+   :alt: Dorica ♭2 in Do, ottave dalla corda 5
+   :width: 100%
+   :class: scale-grid scale-grid-row
+
+.. image:: _diagrams/scale/dorica-b2-c4.*
+   :alt: Dorica ♭2 in Do, ottave dalla corda 4
+   :width: 100%
+   :class: scale-grid scale-grid-row
+
+.. image:: _diagrams/scale/dorica-b2-c3.*
+   :alt: Dorica ♭2 in Do, ottave dalla corda 3
+   :width: 100%
+   :class: scale-grid scale-grid-row
+
+.. image:: _diagrams/scale/dorica-b2-c2.*
+   :alt: Dorica ♭2 in Do, ottave dalla corda 2
+   :width: 45%
+   :class: scale-grid scale-grid-single
+
+Confronta la frigia: la sesta diventa maggiore. Ascolta insieme la ♭9 e la 13 sul dominante sospeso, senza terza maggiore.
+

@@ -1,564 +1,57 @@
 Scale
 =====
 
-Piuttosto che inseguire decine di diteggiature, varianti, “forme” e modi trattati come mondi separati, in questo percorso lavoreremo su un **insieme essenziale** di sonorità davvero centrali nella pratica musicale moderna. 
+Una scala è una mappa di intervalli rispetto a una fondamentale, non un percorso obbligato per improvvisare. In questo capitolo trovi tre famiglie di materiali:
 
-L’idea non è accumulare materiale, ma costruire familiarità profonda con poche strutture fondamentali, osservandole da diverse prospettive melodiche, armoniche e intervallari. 
+- :ref:`scale-fondamentali`: diciotto relazioni scala–accordo, per confrontare le sonorità.
+- :ref:`scale-pentatoniche`: sei collezioni di cinque note, per costruire frasi con pochi intervalli.
+- :ref:`scale-bebop`: collezioni di otto note, per studiare la relazione fra cromatismo e ritmo.
 
-Le mappe che utilizzeremo saranno quindi quelle di **8 scale**:
+Nel volume di `Teoria <https://appunti-di-teoria-e-armonia-per-chitarra-jazz.readthedocs.io/it/latest/4-scale.html>`__ trovi la costruzione delle scale e il loro contesto armonico. Qui interessa riconoscerle con l'orecchio e sulla chitarra. L'accordo indicato accanto a ogni nome è un contesto di riferimento, non l'unico accordo su cui la collezione può funzionare. La scelta delle note dipende dalla melodia, dal movimento armonico e da ciò che vuoi far sentire.
 
-#. Scala Maggiore
-#. Scala Minore Melodica
-#. Scala Dominante (Misolidia)
-#. Scala Dorica
-#. Scala Minore Naturale
-#. Scala Minore Armonica
-#. Scala a Toni Interi
-#. Scala Diminuita
+.. rubric:: Come leggere le mappe
 
-Tutto il resto, molto spesso, non è altro che una diversa angolazione, una porzione o una trasformazione di questi stessi materiali. Le più usate fra queste trasformazioni (pentatoniche, scala blues e scale bebop) hanno comunque una mappa propria, alla fine delle otto scale: vedi :ref:`scale-derivate`.
+Tutte le griglie utilizzano Do come fondamentale della collezione e l'accordatura standard, con la prima corda (Mi acuto) in alto e la sesta (Mi grave) in basso. I numeri sopra le colonne sono i tasti reali. Le scale fondamentali, le bebop e la scala blues sono rappresentate da tredici percorsi ascendenti di una sola ottava (tutti i gradi, dalla fondamentale alla fondamentale superiore): tre per ciascuna delle corde dalla sesta alla terza e uno sulla seconda. Le pentatoniche, con meno note per ottava, propongono nove percorsi: due per ciascuna delle corde dalla sesta alla terza e uno sulla seconda. Le corde a vuoto non sono utilizzate; i percorsi sono trasportabili.
 
-Il seguente metodo ti consente di trovare in autonomia un'enorme quantità di diteggiature *in tempo reale*. Poniamo che vogliamo suonare la scala di Do maggiore in tutte le sue varianti. Ecco come procedere:
+- **Quadrato pieno:** fondamentale della collezione (1).
+- **Ovale pieno:** altri gradi portanti dell'accordo di riferimento, in genere terza (o quarta sospesa), quinta e settima o sesta. Le tensioni esplicite restano distinguibili come gradi di colore. Nei casi di sovrapposizione la fondamentale della collezione e quella dell’accordo possono essere diverse. I gradi 2, 4 e 6 corrispondono rispettivamente a 9, 11 e 13 quando sono intesi come estensioni dell’accordo.
+- **Ovale vuoto:** altri gradi della collezione.
+- **Ovale tratteggiato:** nota aggiunta nelle scale blues e bebop.
 
-#. Scegli una nota Do qualsiasi sulla chitarra. Per esempio, puoi scegliere il Do al 5° tasto della 3ª corda.
-#. Posiziona il **primo dito** sulla nota Do.
-#. Suona una scala di Do di un'ottava partendo dal primo dito, andando a cercare le note che compongono la scala di Do.
-#. Dopo ogni nota hai due opzioni per andare alla nota successiva:
+Il numero nel simbolo indica l'intervallo, non il dito. Le griglie descrivono percorsi alternativi: parti dal quadrato più grave e percorri i gradi in ordine ascendente fino al quadrato dell’ottava superiore. Non sono indicate le dita: scegli quelle più comode. Le forme sono compatte quando possibile; la dicitura «spostamento» indica che conviene riposizionare la mano, in particolare partendo dalla seconda corda. Per trasporre l'intero disegno, sposta le note dello stesso numero di semitoni; dove il manico non lo consente, cerca l'intervallo in un'altra zona.
 
-   * continuare sulla corda
-   * continuare sulla corda successiva
+.. rubric:: Come studiare
 
-#. Successivamente, suona lo stesso Do con il **secondo dito** e ripeti l'esercizio. Usare un dito diverso per iniziare la scala ti costringe a trovare una diteggiatura alternativa.
-#. Poi inizia con il **terzo dito** e suona una scala di Do.
-#. Infine, inizia con il quarto dito e suona una scala di Do.
+#. Suona o canta la fondamentale, poi l'arpeggio dell'accordo di riferimento.
+#. Aggiungi un solo grado di colore e ascolta il suo rapporto con l'accordo; inventa una frase usando tre o quattro note.
+#. Cerca un percorso di un'ottava in una zona comoda. Parti da dita diverse sulla stessa nota, prova a proseguire sulla stessa corda o sulla corda adiacente.
+#. Collega due zone, cambia direzione e ritmo; solo dopo estendi a due ottave e oltre.
+#. Trasporta su un'altra fondamentale, seguendo il ciclo delle quarte oppure mantenendo la mano nella stessa zona e cambiando le note.
 
-Applica questo stesso approccio **su ogni Do** presente sulla chitarra. Se davvero dopo ogni nota prendi in considerazione l'alternativa successiva sulla stessa corda o su quella successiva troverai oltre **100 diteggiature** diverse solo per la scala di Do maggiore su una singola ottava.
+Gli esercizi con pentagramma, tablatura e ascolto rimangono il materiale per trasformare queste mappe in musica. Per esplorare in altre tonalità le collezioni già disponibili, usa lo strumento :ref:`Scale <strumenti-scale>`.
 
-Nei prossimi paragrafi non vedremo centinaia di diteggiature, ma solo quelle più essenziali. Tuttavia, se vuoi davvero padroneggiare la tastiera, ti consiglio di esercitarti con questo metodo per trovare tutte le possibili varianti.
+.. _scale-fondamentali:
 
-Dopo aver lavorato sulle scale di un'ottava, collegale per costruire scale di **due ottave**.
+18 scale/accordo fondamentali
+-----------------------------
 
-Poi passa alle scale di **tre ottave**.
+Le diciotto sonorità comprendono le scale diatoniche, le derivate più comuni della minore melodica e la frigia dominante della minore armonica, le due diminuite e la scala a toni interi. Per esempio, la frigia dominante è il quinto grado della minore armonica; la scala alterata è il settimo della minore melodica. Non occorre memorizzare tutte le tonalità prima di usarle nel repertorio.
 
-Dopo aver lavorato in tonalità di Do, porta la scala maggiore lungo il ciclo delle quarte, con l'obiettivo di suonare in tutte e 12 le tonalità.
-
-Impara 2 diteggiature a settimana e la tua conoscenza della tastiera aumenterà enormemente nei primi mesi. Questo è un ottimo esercizio per collegare le dita e il cervello all'orecchio, e riuscire a suonare ciò che senti.
-
-Non preoccuparti di memorizzare tutte le varianti. Il punto è capire come apportare piccole modifiche alle diteggiature per ottenere molte variazioni.
-
-Scala maggiore
---------------
-
-.. image:: 
-   _static/music/scala-maggiore-verticale-c1.*
-   :width: 100%
-
-.. raw:: html
-
-   <audio controls class="audio-controls">
-      <source src="_static/music/scala-maggiore-verticale-c1.mp3" type="audio/mp3">
-   </audio>
-
-
-.. image:: 
-   _static/music/scala-maggiore-verticale-c2.*
-   :width: 100%
-
-.. raw:: html
-
-   <audio controls class="audio-controls">
-      <source src="_static/music/scala-maggiore-verticale-c2.mp3" type="audio/mp3">
-   </audio>
-
-Come esercitarsi in tutte le tonalità
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-È importante esercitare queste diteggiature in tutte e dodici le tonalità.
-
-Per circolo delle quarte/quinte:
-
-C→F→B♭→E♭→A♭→D♭→G♭→B→E→A→D→G
-
-È probabilmente l’ordine più musicale e funzionale. Perché:
-
-- segue il movimento armonico reale della musica jazz/blues
-- allena le relazioni tonali
-- abitua l’orecchio alle risoluzioni
-- rende naturali II-V-I, dominanti, cadenze
-
-Rischio:
-
-- dopo anni può diventare troppo “automatico”
-- si finisce per memorizzare la sequenza invece di vedere davvero le note
-
-Per semitoni cromatici:
-
-C→D♭→D→E♭→E→F→G♭→G→A♭→A→B♭→B
-
-Questo è molto più brutale sulla tastiera.
-
-Ti obbliga a:
-
-- trasporre realmente
-- vedere immediatamente ogni intervallo
-- evitare automatismi motori
-
-È eccellente per:
-
-- sviluppare visione intervallare
-- rompere dipendenze da pattern
-- allenare concentrazione e controllo
-
-Rischio:
-
-- meno “musicale” armonicamente
-- può diventare troppo meccanico se fatto senza fraseggio
-
-Con la sequenza due terze maggiori (M3) e una terza minore (m3):
-
-M3→M3→m3→M3→M3→m3...
-
-Se parti da C:
-
-C→E→A♭→B→E♭→G→B♭→D→G♭→A→D♭→F
-
-Succedono alcune cose molto interessanti:
-
-- alterni simmetria e rottura della simmetria
-- il cervello non riesce a “rilassarsi”
-- la tastiera smette di apparire lineare
-- emergono connessioni molto moderne
-
-Questi percorsi sono fantastici per:
-
-- scale
-- arpeggi
-- triadi
-- pattern bebop
-- frammenti melodici
-- guide tones
-
-Ma soprattutto per sviluppare una percezione della tastiera meno “a box”.
-
-Scala Minore Melodica
----------------------
-
-Abbassiamo il terzo grado della *scala maggiore* e otteniamo una scala *minore*: la **scala minore melodica**.
-
-.. image:: 
-   _static/music/scala-minore-melodica-verticale-c1.*
-   :width: 100%
-
-.. raw:: html
-
-   <audio controls class="audio-controls">
-      <source src="_static/music/scala-minore-melodica-verticale-c1.mp3" type="audio/mp3">
-   </audio>
-
-
-.. image:: 
-   _static/music/scala-minore-melodica-verticale-c2.*
-   :width: 100%
-
-.. raw:: html
-
-   <audio controls class="audio-controls">
-      <source src="_static/music/scala-minore-melodica-verticale-c2.mp3" type="audio/mp3">
-   </audio>
-
-Le linee melodiche derivate dalla scala minore melodica tendono a essere tra le preferite dei musicisti jazz e fusion.
-
-La scala minore melodica può essere associata a qualsiasi accordo derivato dalla sua famiglia armonica. È un abbinamento utile per orientarsi: dice dove trovare le note sulla tastiera, non quali scegliere (vedi il riquadro «La scorciatoia e il suo prezzo» nel capitolo `Scale di Teoria <https://appunti-di-teoria-e-armonia-per-chitarra-jazz.readthedocs.io/it/latest/4-scale.html>`__).
-
-Per esempio la scala minore melodica di A la possiamo associare ai seguenti accordi:
-
-1. Am6
-2. B7sus♭9
-3. Cmaj7♯5
-4. D13♯11
-5. E9♭13
-6. F♯∅
-7. G♯7alt
-
-Sebbene nella famiglia armonica della minore melodica possiamo trovare tre accordi di settima dominante (IV, V e VII grado), utilizzeremo soltanto l’accordo costruito sul VII grado all’interno di una cadenza che risolve su un accordo maggiore o minore.
-
-Esempio: nella cadenza G#7 C#m7 possiamo suonare la scala minore melodica di A sopra il G#7, ottenendo così un suono alterato: rispetto a G#, quelle note sono ♭9, ♯9, ♭5 e ♭13, oltre a fondamentale, terza e settima.
-
-Riassumendo: per far suonare alterato un accordo di settima dominante, possiamo suonare una scala minore melodica posta un semitono sopra l’accordo stesso. Prima di usarla come scorciatoia, suona le quattro tensioni una alla volta sopra l’accordo e risolvile su una nota dell’accordo d’arrivo.
-
-Scala Dominante (Misolidia)
----------------------------
-
-Abbassiamo ora il settimo grado della *scala maggiore* e otteniamo la **scala dominante (o misolidia)**.
-
-La scala misolidia nasce sul quinto grado (V7) di ogni scala maggiore.
-
-
-.. image:: 
-   _static/music/scala-misolidia-verticale-c1.*
-   :width: 100%
-
-.. raw:: html
-
-   <audio controls class="audio-controls">
-      <source src="_static/music/scala-misolidia-verticale-c1.mp3" type="audio/mp3">
-   </audio>
-
-
-.. image:: 
-   _static/music/scala-misolidia-verticale-c2.*
-   :width: 100%
-
-.. raw:: html
-
-   <audio controls class="audio-controls">
-      <source src="_static/music/scala-misolidia-verticale-c2.mp3" type="audio/mp3">
-   </audio>
-
-Scala Dorica
-------------
-
-Abbassiamo ora il terzo grado della *scala misolidia* o in alternativa abbassiamo il settimo grado della *scala minore melodica* e otteniamo la **scala dorica**.
-
-La scala dorica nasce sul secondo grado (IIm7) di ogni scala maggiore.
-
-Si tratta una scala **minore**, quindi con **terza minore** e con una **settima minore**, e con una **sesta maggiore** (che è la caratteristica più importante della scala dorica).
-
-.. image:: 
-   _static/music/scala-dorica-verticale-c1.*
-   :width: 100%
-
-.. raw:: html
-
-   <audio controls class="audio-controls">
-      <source src="_static/music/scala-dorica-verticale-c1.mp3" type="audio/mp3">
-   </audio>
-
-
-.. image:: 
-   _static/music/scala-dorica-verticale-c2.*
-   :width: 100%
-
-.. raw:: html
-
-   <audio controls class="audio-controls">
-      <source src="_static/music/scala-dorica-verticale-c2.mp3" type="audio/mp3">
-   </audio>
-
-
-Scala Minore Naturale
----------------------
-
-Per creare una **scala minore naturale**, abbassiamo il sesto grado della scala dorica.
-
-La scala minore naturale nasce sul sesto grado (VIm7) di ogni scala maggiore ma è la tonica (Im7) della tonalità minore.
-
-Si tratta una scala **minore**, quindi con **terza minore** e con una **settima minore**, e con una **sesta minore**.
-
-
-.. image:: 
-   _static/music/scala-minore-naturale-verticale-c1.*
-   :width: 100%
-
-.. raw:: html
-
-   <audio controls class="audio-controls">
-      <source src="_static/music/scala-minore-naturale-verticale-c1.mp3" type="audio/mp3">
-   </audio>
-
-
-.. image:: 
-   _static/music/scala-minore-naturale-verticale-c2.*
-   :width: 100%
-
-.. raw:: html
-
-   <audio controls class="audio-controls">
-      <source src="_static/music/scala-minore-naturale-verticale-c2.mp3" type="audio/mp3">
-   </audio>
-
-
-
-Scala Minore Armonica
----------------------
-
-Alza il settimo grado della *scala minore naturale* di un semitono per ottenere la **scala minore armonica**.
-
-.. image:: 
-   _static/music/scala-minore-armonica-verticale-c1.*
-   :width: 100%
-
-.. raw:: html
-
-   <audio controls class="audio-controls">
-      <source src="_static/music/scala-minore-armonica-verticale-c1.mp3" type="audio/mp3">
-   </audio>
-
-
-.. image:: 
-   _static/music/scala-minore-armonica-verticale-c2.*
-   :width: 100%
-
-.. raw:: html
-
-   <audio controls class="audio-controls">
-      <source src="_static/music/scala-minore-armonica-verticale-c2.mp3" type="audio/mp3">
-   </audio>
-
-
-Scala a Toni-Interi
--------------------
-
-La scala esatonale o toni-interi è una scala composta da soli toni interi, senza semitoni. Si tratta di una scala simmetrica che divide l'ottava in sei intervalli uguali.
-
-Le sue diteggiature riflettono questa simmetria, e sono spesso utilizzate per creare effetti sonori particolari o per improvvisare su accordi alterati. Per questo motivo le diteggiature non derivano da quelle della scala maggiore, ma sono costruite appositamente per questa scala.
-
-.. image:: 
-   _static/music/scala-toni-interi-verticale-c1.*
-   :width: 100%
-
-.. raw:: html
-
-   <audio controls class="audio-controls">
-      <source src="_static/music/scala-toni-interi-verticale-c1.mp3" type="audio/mp3">
-   </audio>
-
-
-.. image:: 
-   _static/music/scala-toni-interi-verticale-c2.*
-   :width: 100%
-
-.. raw:: html
-
-   <audio controls class="audio-controls">
-      <source src="_static/music/scala-toni-interi-verticale-c2.mp3" type="audio/mp3">
-   </audio>
-
-
-Scala Diminuita
----------------
-
-La **scala diminuita** è una scala simmetrica composta da intervalli di tono e semitono alternati. Esistono due tipi di scale diminuite: la scala diminuita semitono-tono (o "half-whole") e la scala diminuita tono-semitono (o "whole-half").
-
-Le diteggiature della scala diminuita sono costruite appositamente per questa scala, e non derivano da quelle della scala maggiore. Sono spesso utilizzate per improvvisare su accordi diminuiti o per creare effetti sonori particolari.
-
-La scala diminuita semitono-tono (*half-whole*) è usata su accordi di settima dominante alterati, mettendo in evidenza le tensioni ♭9, ♯9, ♯11 e **13**.
-
-In pratica la scala di riferimento non è la semitono-tono, ma la **tono-semitono**, considerando come tonica uno dei toni cordali dell'accordo di settima dominante tra ♭9, 3, 5 e ♭7.
-
-.. image:: 
-   _static/music/scala-diminuita-verticale-c1.*
-   :width: 100%
-
-.. raw:: html
-
-   <audio controls class="audio-controls">
-      <source src="_static/music/scala-diminuita-verticale-c1.mp3" type="audio/mp3">
-   </audio>
-
-
-.. image:: 
-   _static/music/scala-diminuita-verticale-c2.*
-   :width: 100%
-
-.. raw:: html
-
-   <audio controls class="audio-controls">
-      <source src="_static/music/scala-diminuita-verticale-c2.mp3" type="audio/mp3">
-   </audio>
-
-
-.. _scale-derivate:
-
-Pentatoniche, scala blues e scale bebop
----------------------------------------
-
-Le otto scale bastano a costruire le mappe della tastiera. Tre famiglie di materiali derivati, però, ricorrono così spesso nel blues e nel bebop che conviene averle sotto le dita come mappe a sé: le **pentatoniche**, che tolgono note, la **scala blues**, che aggiunge un passaggio alla pentatonica minore, e le **scale bebop**, che aggiungono una nota cromatica a una scala di sette suoni.
-
-Le diteggiature seguono il metodo di questo capitolo: due mappe per scala, dal Do grave e dal Do un'ottava sopra, con partenze da dita diverse e una posizione per riga. Con cinque o sei note per ottava ogni corda ne ospita spesso solo due, e alcune partenze producono la stessa diteggiatura: le mappe mostrano soltanto quelle diverse. Perché questi suoni funzionano lo spiega il capitolo `Scale di Teoria <https://appunti-di-teoria-e-armonia-per-chitarra-jazz.readthedocs.io/it/latest/4-scale.html>`__; qui ci occupiamo di trovarli e suonarli.
-
-Come costruire linee con le pentatoniche, sceglierle sull'accordo e usare quelle alterate è spiegato nella pagina :doc:`pentatoniche`. Lo strumento :ref:`Scale <strumenti-scale>` contiene pentatoniche, scala blues e scale bebop, con diteggiature in posizione per le collezioni di cinque e sei note.
-
-.. _scala-pentatonica-maggiore:
-
-Scala pentatonica maggiore
-~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-Togli dalla scala maggiore il quarto e il settimo grado: restano **1–2–3–5–6**, cioè **Do–Re–Mi–Sol–La**. Spariscono i due semitoni Mi–Fa e Si–Do, e con loro le note che chiedono di risolvere. Per questo la pentatonica maggiore regge su C6, su Cmaj7 e anche su C7: nessuna delle sue note si scontra con l'accordo.
-
-Suona la mappa cantando i gradi, non i nomi delle dita. Su ogni riga individua dove cadono il 3 e il 6: sono le due note che danno il colore maggiore.
-
-.. image::
-   _static/music/scala-pentatonica-maggiore-verticale-c1.*
-   :width: 100%
-
-.. raw:: html
-
-   <audio controls class="audio-controls">
-      <source src="_static/music/scala-pentatonica-maggiore-verticale-c1.mp3" type="audio/mp3">
-   </audio>
-
-.. image:: 
-   _static/music/scala-pentatonica-maggiore-verticale-c2.*
-   :width: 100%
-
-.. raw:: html
-
-   <audio controls class="audio-controls">
-      <source src="_static/music/scala-pentatonica-maggiore-verticale-c2.mp3" type="audio/mp3">
-   </audio>
-
-Il lick :ref:`lick-m08` usa questo materiale su C6, con una sola nota di passaggio.
-
-.. _scala-pentatonica-minore:
-
-Scala pentatonica minore
-~~~~~~~~~~~~~~~~~~~~~~~~
-
-La formula è **1–♭3–4–5–♭7**: **Do–Mi♭–Fa–Sol–Si♭**. Sono le stesse note della pentatonica maggiore di Mi♭: cambia soltanto la nota che senti come casa. Prova a suonare la mappa e poi la stessa collezione partendo da Mi♭, con un Mi♭ tenuto al basso: il materiale è identico, il centro no.
-
-Su Cm7 la pentatonica minore contiene fondamentale, terza, quinta e settima più l'undicesima. Su C7 e nel blues il suo Mi♭ si scontra volutamente con il Mi dell'accordo: è l'ambiguità su cui vive il blues.
-
-.. image::
-   _static/music/scala-pentatonica-minore-verticale-c1.*
-   :width: 100%
-
-.. raw:: html
-
-   <audio controls class="audio-controls">
-      <source src="_static/music/scala-pentatonica-minore-verticale-c1.mp3" type="audio/mp3">
-   </audio>
-
-.. image:: 
-   _static/music/scala-pentatonica-minore-verticale-c2.*
-   :width: 100%
-
-.. raw:: html
-
-   <audio controls class="audio-controls">
-      <source src="_static/music/scala-pentatonica-minore-verticale-c2.mp3" type="audio/mp3">
-   </audio>
-
-.. _scala-blues:
-
-Scala blues
-~~~~~~~~~~~
-
-Aggiungi alla pentatonica minore la quinta diminuita: **1–♭3–4–♭5–5–♭7**, cioè **Do–Mi♭–Fa–Sol♭–Sol–Si♭**. Il Sol♭ è quasi sempre un passaggio fra Fa e Sol, in salita o in discesa: fermarti su quella nota crea una tensione forte, che va scelta e poi risolta.
-
-Nella mappa la nota aggiunta cade sempre fra due note della pentatonica, sulla stessa corda o a cavallo di due corde. Suonala prima come semplice collegamento cromatico, poi prova a ottenerla con un piccolo bending dal Fa.
-
-.. image::
-   _static/music/scala-blues-verticale-c1.*
-   :width: 100%
-
-.. raw:: html
-
-   <audio controls class="audio-controls">
-      <source src="_static/music/scala-blues-verticale-c1.mp3" type="audio/mp3">
-   </audio>
-
-.. image:: 
-   _static/music/scala-blues-verticale-c2.*
-   :width: 100%
-
-.. raw:: html
-
-   <audio controls class="audio-controls">
-      <source src="_static/music/scala-blues-verticale-c2.mp3" type="audio/mp3">
-   </audio>
-
-Sulla tastiera la scala blues è una collezione di note; il blues è anche intonazione e articolazione. Il Mi♭ suonato sopra C7 spesso non è un'altezza fissa: la si spinge leggermente verso Mi con il bending, senza arrivarci del tutto. Per usare questo materiale nella forma di dodici battute vai a :ref:`progressioni-blues` e confronta il lick :ref:`lick-b01`, che alterna terza blues e terza maggiore.
-
-.. _scale-bebop:
-
-Scale bebop
-~~~~~~~~~~~
-
-Una **scala bebop** aggiunge una nota cromatica di passaggio a una scala di sette suoni. Il motivo è ritmico: con otto note per ottava, se scendi in ottavi partendo dalla tonica sul battere, **le note dell'accordo cadono sui movimenti** e le note di passaggio sui levare. Con sette note la stessa discesa si sposterebbe di un ottavo a ogni giro.
-
-**Bebop di dominante.** È la misolidia con la settima maggiore aggiunta: **Do–Re–Mi–Fa–Sol–La–Si♭–Si**, su C7. Scendendo dal Do acuto in ottavi, sui quattro movimenti cadono Do, Si♭, Sol e Mi: le note di C7.
-
-.. image::
-   _static/music/scala-bebop-dominante-verticale-c1.*
-   :width: 100%
-
-.. raw:: html
-
-   <audio controls class="audio-controls">
-      <source src="_static/music/scala-bebop-dominante-verticale-c1.mp3" type="audio/mp3">
-   </audio>
-
-.. image:: 
-   _static/music/scala-bebop-dominante-verticale-c2.*
-   :width: 100%
-
-.. raw:: html
-
-   <audio controls class="audio-controls">
-      <source src="_static/music/scala-bebop-dominante-verticale-c2.mp3" type="audio/mp3">
-   </audio>
-
-**Bebop maggiore.** È la scala maggiore con un passaggio fra quinta e sesta: **Do–Re–Mi–Fa–Sol–Sol♯–La–Si**, su C6 e Cmaj7. Scendendo dal Do acuto, sui movimenti cadono Do, La, Sol e Mi: le note di C6. In discesa il passaggio si legge spesso come La♭; nella mappa resta scritto Sol♯ per mostrare la stessa nota in entrambe le direzioni.
-
-.. image::
-   _static/music/scala-bebop-maggiore-verticale-c1.*
-   :width: 100%
-
-.. raw:: html
-
-   <audio controls class="audio-controls">
-      <source src="_static/music/scala-bebop-maggiore-verticale-c1.mp3" type="audio/mp3">
-   </audio>
-
-.. image:: 
-   _static/music/scala-bebop-maggiore-verticale-c2.*
-   :width: 100%
-
-.. raw:: html
-
-   <audio controls class="audio-controls">
-      <source src="_static/music/scala-bebop-maggiore-verticale-c2.mp3" type="audio/mp3">
-   </audio>
-
-**Bebop minore.** Sulla dorica circolano due varianti. La prima aggiunge la settima maggiore: **Do–Re–Mi♭–Fa–Sol–La–Si♭–Si**; scendendo dal Do sui movimenti cadono Do, Si♭, Sol e Mi♭, le note di Cm7. La seconda aggiunge la terza maggiore: **Do–Re–Mi♭–Mi–Fa–Sol–La–Si♭**, le stesse note del bebop di dominante di Fa, utile quando pensi Cm7–F7 come un unico blocco. Le due mappe seguono nello stesso ordine: prima la dorica con la settima maggiore, poi quella con la terza maggiore. Suonandole in discesa dal Do, verifica quali note cadono sui movimenti: nella prima Do, Si♭, Sol e Mi♭; nella seconda Do, La, Fa e Mi♭, le note di F7, l'accordo che nel II–V Cm7–F7 sta arrivando.
-
-.. image:: 
-   _static/music/scala-bebop-minore-verticale-c1.*
-   :width: 100%
-
-.. raw:: html
-
-   <audio controls class="audio-controls">
-      <source src="_static/music/scala-bebop-minore-verticale-c1.mp3" type="audio/mp3">
-   </audio>
-
-.. image:: 
-   _static/music/scala-bebop-dorica-verticale-c1.*
-   :width: 100%
-
-.. raw:: html
-
-   <audio controls class="audio-controls">
-      <source src="_static/music/scala-bebop-dorica-verticale-c1.mp3" type="audio/mp3">
-   </audio>
-
-**Come verificare.** Metti il metronomo sui quarti e scendi in ottavi dal Do. Se su un movimento senti una nota che non appartiene all'accordo, hai perso un ottavo o hai saltato la nota di passaggio. Poi parti da un'altra nota dell'accordo, sempre sul battere: se parti da una nota di passaggio o su un levare, aggiungi o togli un cromatismo per rimettere in fase la linea. Il lick :ref:`lick-d03` applica proprio questa discesa a G7. Due studi con spartito e audio sono in :ref:`esercizi-scale-derivate`.
-
+.. include:: _includes/scale-fondamentali.inc
 
 .. admonition:: Brano guida
 
-   Prendi la sezione A dello :ref:`studio in AABA <progressioni-aaba>` (Cmaj7 – Am7 – Dm7 – G7 – Em7 – A7 – Dm7 – G7, una battuta per accordo). Suona la scala di Do maggiore in ottavi senza fermarti, ma cambia direzione a ogni battuta su una nota dell'accordo nuovo. Sulla battuta di A7 sostituisci il Do con il Do♯. Nel bridge, su D7 e Gmaj7, usa le note di Sol maggiore: l'unico cambiamento è il Fa♯.
+   Prendi la sezione A dello :ref:`studio in AABA <progressioni-aaba>` (Cmaj7 – Am7 – Dm7 – G7 – Em7 – A7 – Dm7 – G7). Parti da una frase di tre note e cambiane la nota finale a ogni accordo. Trova il Do♯ di A7 e ascolta come si risolve nel Re o nel Do di Dm7. Nel bridge su D7 e Gmaj7 individua il Fa♯.
 
 Esercizi
---------
+~~~~~~~~
 
 Una scala diventa familiare quando riesci a riconoscerne i suoni, a muoverti sulla tastiera e a cambiare direzione senza perdere il tempo. Gli esercizi che seguono lavorano su questi aspetti uno alla volta, fino a trasformare una piccola sequenza in una frase.
 
 Gli esempi sono in **Do maggiore**. Parti da una diteggiatura che conosci e da un'estensione comoda: non serve occupare subito tutta la tastiera. Il pentagramma lascia volutamente aperta la scelta delle corde. Suonare le stesse note in un altro punto della chitarra sarà una variante successiva.
 
 Come lavorare
-~~~~~~~~~~~~~
+^^^^^^^^^^^^^
 
 Scegli **un esercizio e una variante** per la sessione. Prima riconosci le note e il movimento; poi cerca continuità, suono e ascolto. Puoi usare questa breve routine:
 
@@ -573,12 +66,12 @@ Negli esempi audio nuovi il riferimento è **72 battiti al minuto**, con il quar
 Per ogni esercizio trovi un criterio di verifica: usalo per decidere se proseguire o semplificare. Non è necessario esaurire tutte le varianti prima di fare musica con poche note.
 
 Esercizi di base
-~~~~~~~~~~~~~~~~
+^^^^^^^^^^^^^^^^
 
 Nei primi due esempi la scala supera di un grado la tonica d'arrivo prima di invertire la direzione. Questo piccolo prolungamento serve a esercitare il cambio di direzione: **non è un obbligo da applicare a ogni frase**. Puoi prima fermarti alla tonica e aggiungere la nota oltre il confine in un secondo momento.
 
 Scala ascendente e discendente: ritorno alla tonica
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+"""""""""""""""""""""""""""""""""""""""""""""""""""
 
 **Scopo.** Percorrere la scala mantenendo un suono uniforme e riconoscere il ritorno al centro tonale.
 
@@ -600,7 +93,7 @@ Scala ascendente e discendente: ritorno alla tonica
    </audio>
 
 Scala discendente e ascendente: ritorno alla tonica
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+"""""""""""""""""""""""""""""""""""""""""""""""""""
 
 **Scopo.** Rendere la discesa sicura quanto la salita, senza affidarti sempre allo stesso gesto iniziale.
 
@@ -622,7 +115,7 @@ Scala discendente e ascendente: ritorno alla tonica
    </audio>
 
 Gruppi di quattro note ascendenti
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+"""""""""""""""""""""""""""""""""
 
 **Scopo.** Seguire una regola melodica invece di memorizzare soltanto una lunga successione di movimenti.
 
@@ -646,7 +139,7 @@ Prima studia due gruppi, con una pausa fra loro. Quando senti dove ricomincia la
    </audio>
 
 Gruppi di quattro note discendenti
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+""""""""""""""""""""""""""""""""""
 
 **Scopo.** Mantenere riconoscibile la cellula quando sia il suo movimento interno sia le partenze dei gruppi procedono verso il grave.
 
@@ -668,7 +161,7 @@ Gruppi di quattro note discendenti
    </audio>
 
 Terze diatoniche: ascoltare il salto
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+""""""""""""""""""""""""""""""""""""
 
 **Scopo.** Muoversi dentro la scala senza passare sempre per tutte le note intermedie.
 
@@ -692,7 +185,7 @@ Terze diatoniche: ascoltare il salto
    </audio>
 
 Stesse note, ritmo diverso
-^^^^^^^^^^^^^^^^^^^^^^^^^^
+""""""""""""""""""""""""""
 
 **Scopo.** Dare alle note una forma ritmica, mantenendo la pulsazione durante i silenzi.
 
@@ -716,7 +209,7 @@ Conta quattro pulsazioni per battuta. Prima batti o pronuncia il ritmo senza chi
    </audio>
 
 Dal pattern a una frase
-^^^^^^^^^^^^^^^^^^^^^^^
+"""""""""""""""""""""""
 
 **Scopo.** Scegliere una porzione del materiale e darle un inizio, uno sviluppo e una conclusione.
 
@@ -742,7 +235,7 @@ Il procedimento generale, con strutture di quattro note e un II–V–I, è in :
    </audio>
 
 Esercizi avanzati
-~~~~~~~~~~~~~~~~~
+^^^^^^^^^^^^^^^^^
 
 Questi otto studi proseguono gli esercizi di base con cambi di direzione, salti, spostamenti ritmici e collegamenti sulla tastiera. Parti quando riesci a mantenere una pulsazione comoda nelle sequenze di base e a riconoscere le note che stai suonando. Non occorre aumentare la velocità per rendere utile il lavoro.
 
@@ -753,7 +246,7 @@ Gli audio sono disponibili a **60 e 90 BPM**, con il quarto come pulsazione e ot
 Gli studi sono in Do maggiore, salvo i tre colori esplicitamente confrontati nel settimo. Lavora su un esercizio per volta e modifica un solo vincolo quando diventa chiaro.
 
 1. Direzioni alternate
-^^^^^^^^^^^^^^^^^^^^^^
+""""""""""""""""""""""
 
 **Scopo.** Cambiare direzione dentro una sequenza mantenendo la pulsazione e un suono uniforme.
 
@@ -785,7 +278,7 @@ Gli studi sono in Do maggiore, salvo i tre colori esplicitamente confrontati nel
    </audio>
 
 2. Terze a direzione alternata
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+""""""""""""""""""""""""""""""
 
 **Scopo.** Distinguere la direzione del salto da quella delle partenze successive.
 
@@ -817,7 +310,7 @@ Gli studi sono in Do maggiore, salvo i tre colori esplicitamente confrontati nel
    </audio>
 
 3. Quarte e seste nella scala
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+"""""""""""""""""""""""""""""
 
 **Scopo.** Anticipare salti ampi e controllare i cambi di corda senza irrigidire la mano.
 
@@ -849,7 +342,7 @@ Gli studi sono in Do maggiore, salvo i tre colori esplicitamente confrontati nel
    </audio>
 
 4. Gruppi di tre in ottavi
-^^^^^^^^^^^^^^^^^^^^^^^^^^
+""""""""""""""""""""""""""
 
 **Scopo.** Sentire una cellula di tre note mentre il metro rimane in 4/4.
 
@@ -881,7 +374,7 @@ Gli studi sono in Do maggiore, salvo i tre colori esplicitamente confrontati nel
    </audio>
 
 5. Accenti ogni tre note
-^^^^^^^^^^^^^^^^^^^^^^^^
+""""""""""""""""""""""""
 
 **Scopo.** Controllare l’intensità senza spostare l’attacco o la durata delle note.
 
@@ -913,7 +406,7 @@ Gli studi sono in Do maggiore, salvo i tre colori esplicitamente confrontati nel
    </audio>
 
 6. Collegare due posizioni
-^^^^^^^^^^^^^^^^^^^^^^^^^^
+""""""""""""""""""""""""""
 
 **Scopo.** Cambiare zona della tastiera mantenendo continua la linea e riconoscendo le stesse altezze.
 
@@ -945,7 +438,7 @@ Gli studi sono in Do maggiore, salvo i tre colori esplicitamente confrontati nel
    </audio>
 
 7. Una cellula, tre colori
-^^^^^^^^^^^^^^^^^^^^^^^^^^
+""""""""""""""""""""""""""
 
 **Scopo.** Riconoscere all’ascolto le differenze fra maggiore, minore melodica e dorico sulla stessa tonica.
 
@@ -977,7 +470,7 @@ Gli studi sono in Do maggiore, salvo i tre colori esplicitamente confrontati nel
    </audio>
 
 8. Dalla sequenza alla frase
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+""""""""""""""""""""""""""""
 
 **Scopo.** Integrare salti, pause, accenti e variazioni in una frase ripetibile.
 
@@ -1008,86 +501,15 @@ Gli studi sono in Do maggiore, salvo i tre colori esplicitamente confrontati nel
       <source src="_static/music/scale-avanzati-08-90.mp3" type="audio/mpeg">
    </audio>
 
-.. _esercizi-scale-derivate:
-
-Esercizi sulle scale derivate
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-Due studi portano in musica le mappe di :ref:`scale-derivate`. Restano nella stessa zona dei precedenti, fra il quinto e l’ottavo tasto, con gli stessi audio a 60 e 90 BPM. Qui l’armonia di riferimento non è più Do maggiore ma **C7** (e **C6** nell’ultima battuta del secondo studio): suonali sopra un accordo tenuto o sopra il blues in Do di :ref:`progressioni-blues`.
-
-1. Pentatonica minore e blues su C7
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-**Scopo.** Usare le note della scala blues come frase, con un arrivo chiaro, e sentire il Mi♭ contro il Mi dell’accordo.
-
-**Procedura.** Due domande e due risposte. La prima idea entra dopo una pausa di ottavo con **Mi♭–Mi**: la terza blues che sale alla terza maggiore. Poi Sol e un Si♭ lungo, e la risposta torna sul Do. La seconda idea sale **Fa–Sol♭–Sol** fino al Do acuto e ridiscende con la stessa nota di passaggio, chiudendo su un Do di due movimenti. Prima suona soltanto le note dell’accordo che trovi nella frase (Mi, Sol, Si♭, Do), poi aggiungi Mi♭ e Sol♭.
-
-**Ascolto.** Il Mi♭ e il Sol♭ durano un ottavo e vanno subito altrove: è questo a farli suonare blues invece che sbagliati. Prova a tenere il Mi♭ per un intero movimento sopra C7 e ascolta come cambia la tensione.
-
-**Varianti.** Sostituisci Mi♭–Mi con un piccolo bending dal Mi♭, senza arrivare del tutto al Mi. Poi sposta tutta la frase un ottavo più tardi, mantenendo pause e durate.
-
-**Verifica.** Sai cantare le due domande e rispondere con una frase tua di due battute che finisca su una nota dell’accordo?
-
-.. image:: _static/music/scale-derivate-01.*
-   :width: 100%
-
-**Audio — 60 BPM**
-
-.. raw:: html
-
-   <audio controls class="audio-controls" preload="none">
-      <source src="_static/music/scale-derivate-01.mp3" type="audio/mpeg">
-   </audio>
-
-**Audio — 90 BPM**
-
-.. raw:: html
-
-   <audio controls class="audio-controls" preload="none">
-      <source src="_static/music/scale-derivate-01-90.mp3" type="audio/mpeg">
-   </audio>
-
-2. Discesa bebop: note dell’accordo sui movimenti
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-**Scopo.** Verificare all’ascolto la proprietà che definisce le scale bebop: in una discesa in ottavi le note dell’accordo cadono sui movimenti.
-
-**Procedura.** La prima battuta scende con il bebop di dominante dal Do acuto: sui quattro movimenti trovi **Do, Si♭, Sol, Mi**. La seconda sale sull’arpeggio di C7 e riparte dal Do sul terzo movimento con **Do–Si–Si♭–La**; la terza chiude su Do. La quarta battuta ripete la discesa con il bebop maggiore: **Do, La, Sol, Mi** sui movimenti, cioè C6. Batti il piede sui quarti e dì ad alta voce la nota che cade su ogni movimento.
-
-**Ascolto.** Confronta le due discese: nella prima il passaggio è Si fra Do e Si♭, nella seconda Sol♯ fra La e Sol. Le note di passaggio cadono sempre sul levare.
-
-**Varianti.** Togli il Si dalla prima battuta e suona la scala misolidia in ottavi: da dove in poi le note dell’accordo finiscono sui levare? Poi parti dal Sol sul battere e scendi con il bebop di dominante fino al Do grave della posizione.
-
-**Verifica.** Riesci a cominciare una discesa da qualsiasi nota dell’accordo, sul battere, mantenendo le note dell’accordo sui movimenti fino al Do?
-
-.. image:: _static/music/scale-derivate-02.*
-   :width: 100%
-
-**Audio — 60 BPM**
-
-.. raw:: html
-
-   <audio controls class="audio-controls" preload="none">
-      <source src="_static/music/scale-derivate-02.mp3" type="audio/mpeg">
-   </audio>
-
-**Audio — 90 BPM**
-
-.. raw:: html
-
-   <audio controls class="audio-controls" preload="none">
-      <source src="_static/music/scale-derivate-02-90.mp3" type="audio/mpeg">
-   </audio>
-
 .. _esercizi-fuori-da-do:
 
 Fuori da Do
-~~~~~~~~~~~
+^^^^^^^^^^^
 
 Tutti gli studi precedenti restano in Do. Questo porta la stessa cellula, i gruppi di quattro note ascendenti, in **Fa maggiore** e in **Sol maggiore** senza cambiare zona della tastiera: è il modo più rapido per accorgersi se stai suonando note o soltanto un disegno.
 
 1. Gruppi di quattro in Fa e in Sol
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+"""""""""""""""""""""""""""""""""""
 
 **Scopo.** Trasportare una sequenza conosciuta restando nella stessa posizione, cambiando le note e non la mano.
 
@@ -1119,7 +541,7 @@ Tutti gli studi precedenti restano in Do. Questo porta la stessa cellula, i grup
    </audio>
 
 Trasportare e cambiare scala
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Quando un esercizio diventa chiaro, trasferiscilo in una seconda tonalità. Puoi seguire il ciclo delle quarte nelle sessioni successive, senza dover attraversare tutte le tonalità nello stesso giorno. Mantieni inizialmente ritmo ed estensione simili: il trasporto deve farti riconoscere le relazioni, non aggiungere ogni volta un esercizio diverso.
 
@@ -1130,10 +552,111 @@ Per le scale di sette suoni puoi numerare i gradi da 1 a 7. La scala a toni inte
 Un gruppo di quattro note resta un gruppo di quattro note anche su queste scale. Per i salti, invece, distingui la regola «prendo una nota e salto la successiva» dall'intervallo che ottieni: su una scala a sei o otto suoni non puoi dare per scontato che il risultato siano le terze diatoniche appena studiate nella maggiore. Nella diminuita scegli e mantieni esplicita l'alternanza iniziale di tono e semitono.
 
 Una sessione breve
-~~~~~~~~~~~~~~~~~~
+^^^^^^^^^^^^^^^^^^
 
 Con dieci minuti a disposizione, puoi dedicare due minuti a cantare e suonare una porzione di scala, tre a una sequenza o a un salto, tre a una variazione ritmica e due a inventare e ripetere una breve frase. Adatta i tempi a ciò che incontri: se un passaggio richiede attenzione, riduci il resto.
 
 Nel quaderno di bordo annota la scala, la tonalità, il vincolo scelto e una sola osservazione concreta: «accelero quando scendo», «non sento ancora il salto», «riesco a ripetere la frase». La sessione successiva può partire da quella osservazione.
 
 Per generare altre varianti di questi esercizi, in qualunque scala e tonalità, con audio e tablatura, usa lo strumento :ref:`Scale <strumenti-scale>` degli Strumenti per la pratica.
+
+.. _pentatoniche-scala-blues-e-scale-bebop:
+
+.. _scale-derivate:
+
+.. _scale-pentatoniche:
+
+Scale pentatoniche
+------------------
+
+Una pentatonica contiene cinque suoni per ottava. Le sei collezioni qui presentate sono un nucleo operativo, non tutte le pentatoniche possibili. Confrontale a parità di fondamentale: spesso basta modificare un grado per cambiare il colore armonico o rendere esplicita una diversa qualità di accordo.
+
+.. include:: _includes/scale-pentatoniche.inc
+
+Per sviluppare formule, passi e salti e sovrapposizioni di pentatoniche su accordi con altre fondamentali, prosegui nella pagina :doc:`pentatoniche`.
+
+.. include:: _includes/scale-blues.inc
+
+La scala blues non è una settima pentatonica: ha sei note. È riportata qui perché nasce dalla pentatonica minore con l'aggiunta della quinta diminuita. Per il blues di dodici battute vedi :ref:`progressioni-blues`.
+
+.. _esercizi-scale-derivate:
+
+Esercizio: pentatonica minore e blues su C7
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Lo studio si svolge fra il quinto e l’ottavo tasto. Suonalo su C7 tenuto o sul blues in Do.
+
+**Scopo.** Usare le note della scala blues come frase, con un arrivo chiaro, e sentire il Mi♭ contro il Mi dell’accordo.
+
+**Procedura.** Due domande e due risposte. La prima idea entra dopo una pausa di ottavo con **Mi♭–Mi**: la terza blues che sale alla terza maggiore. Poi Sol e un Si♭ lungo, e la risposta torna sul Do. La seconda idea sale **Fa–Sol♭–Sol** fino al Do acuto e ridiscende con la stessa nota di passaggio, chiudendo su un Do di due movimenti. Prima suona soltanto le note dell’accordo che trovi nella frase (Mi, Sol, Si♭, Do), poi aggiungi Mi♭ e Sol♭.
+
+**Ascolto.** Il Mi♭ e il Sol♭ durano un ottavo e vanno subito altrove: è questo a farli suonare blues invece che sbagliati. Prova a tenere il Mi♭ per un intero movimento sopra C7 e ascolta come cambia la tensione.
+
+**Varianti.** Sostituisci Mi♭–Mi con un piccolo bending dal Mi♭, senza arrivare del tutto al Mi. Poi sposta tutta la frase un ottavo più tardi, mantenendo pause e durate.
+
+**Verifica.** Sai cantare le due domande e rispondere con una frase tua di due battute che finisca su una nota dell’accordo?
+
+.. image:: _static/music/scale-derivate-01.*
+   :width: 100%
+
+**Audio — 60 BPM**
+
+.. raw:: html
+
+   <audio controls class="audio-controls" preload="none">
+      <source src="_static/music/scale-derivate-01.mp3" type="audio/mpeg">
+   </audio>
+
+**Audio — 90 BPM**
+
+.. raw:: html
+
+   <audio controls class="audio-controls" preload="none">
+      <source src="_static/music/scale-derivate-01-90.mp3" type="audio/mpeg">
+   </audio>
+
+
+.. _scale-bebop:
+
+Scale bebop
+-----------
+
+Le scale bebop qui utilizzate derivano da collezioni di sette suoni con un cromatismo aggiunto. In una discesa regolare in ottavi, partendo da una nota appropriata sul battere, si può ottenere l'allineamento dei toni dell'accordo ai movimenti. Otto note per ottava mantengono la stessa fase ritmica al ritorno; da sole, però, non assicurano tale allineamento. Cambi di direzione, salti o ingressi in levare richiedono di ascoltare e ripensare il percorso.
+
+.. include:: _includes/scale-bebop.inc
+
+**Come verificare.** Scendi dal Do superiore sul primo movimento, in ottavi, pronunciando le note che cadono sui quarti. Poi comincia da un'altra nota portante: verifica la fase, anziché presumere che tutto funzioni automaticamente. Il lick :ref:`lick-d03` applica la discesa bebop di dominante a G7.
+
+Esercizio: discesa bebop
+~~~~~~~~~~~~~~~~~~~~~~~~
+
+Lo studio si svolge fra il quinto e l’ottavo tasto, su C7 e C6.
+
+**Scopo.** Verificare in una discesa in ottavi, con una partenza e una collezione appropriate, l’allineamento dei toni dell’accordo ai movimenti.
+
+**Procedura.** La prima battuta scende con il bebop di dominante dal Do acuto: sui quattro movimenti trovi **Do, Si♭, Sol, Mi**. La seconda sale sull’arpeggio di C7 e riparte dal Do sul terzo movimento con **Do–Si–Si♭–La**; la terza chiude su Do. La quarta battuta ripete la discesa con il bebop maggiore: **Do, La, Sol, Mi** sui movimenti, cioè C6. Batti il piede sui quarti e dì ad alta voce la nota che cade su ogni movimento.
+
+**Ascolto.** Confronta le due discese: nella prima il passaggio è Si fra Do e Si♭, nella seconda Sol♯ fra La e Sol. Le note di passaggio cadono sempre sul levare.
+
+**Varianti.** Togli il Si dalla prima battuta e suona la scala misolidia in ottavi: da dove in poi le note dell’accordo finiscono sui levare? Poi parti dal Sol sul battere e scendi con il bebop di dominante fino al Do grave della posizione.
+
+**Verifica.** Riesci a cominciare una discesa da qualsiasi nota dell’accordo, sul battere, mantenendo le note dell’accordo sui movimenti fino al Do?
+
+.. image:: _static/music/scale-derivate-02.*
+   :width: 100%
+
+**Audio — 60 BPM**
+
+.. raw:: html
+
+   <audio controls class="audio-controls" preload="none">
+      <source src="_static/music/scale-derivate-02.mp3" type="audio/mpeg">
+   </audio>
+
+**Audio — 90 BPM**
+
+.. raw:: html
+
+   <audio controls class="audio-controls" preload="none">
+      <source src="_static/music/scale-derivate-02-90.mp3" type="audio/mpeg">
+   </audio>

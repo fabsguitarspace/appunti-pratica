@@ -5,7 +5,7 @@ Pentatoniche
 
 Una pentatonica è una scala di cinque note qualsiasi. In questa pagina la usi come materiale per costruire linee: impari a muoverti dentro la collezione, a costruire formule di quattro note, a scegliere quale pentatonica suonare su un accordo e a usare le pentatoniche alterate.
 
-Le mappe sulla tastiera sono nel capitolo Scale, in :ref:`scala-pentatonica-maggiore` e :ref:`scala-pentatonica-minore`. Formule e relazioni fra le collezioni sono nel volume di Teoria, `Scala pentatonica <https://appunti-di-teoria-e-armonia-per-chitarra-jazz.readthedocs.io/it/latest/4-scale.html#scala-pentatonica>`__.
+Le mappe sulla tastiera sono nel capitolo Scale, in :ref:`scale-pentatoniche` (sei collezioni di riferimento). Formule e relazioni fra le collezioni sono nel volume di Teoria, `Scala pentatonica <https://appunti-di-teoria-e-armonia-per-chitarra-jazz.readthedocs.io/it/latest/4-scale.html#scala-pentatonica>`__.
 
 Usiamo entrambi i nomi alla prima occorrenza, per esempio La minore pentatonica (= Do maggiore pentatonica), poi il nome minore: le pentatoniche alterate si descrivono più facilmente come modifiche della minore. La suddivisione della pagina segue quella di Jerry Bergonzi, *Inside Improvisation*, vol. 2, *Pentatonics*.
 

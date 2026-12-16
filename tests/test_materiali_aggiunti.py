@@ -96,7 +96,10 @@ class MaterialiAggiuntiTest(unittest.TestCase):
         text = {d: (DOCS / d).read_text(encoding='utf-8') for d in docs}
         for stem in stems:
             with self.subTest(stem=stem):
-                self.assertTrue(any(f'_static/music/{stem}.' in t for t in text.values()))
+                # Le vecchie mappe di scala restano riproducibili, ma l'atlante
+                # usa ora griglie intervallari (verificate in test_scale_grids).
+                if not stem.startswith('scala-'):
+                    self.assertTrue(any(f'_static/music/{stem}.' in t for t in text.values()))
                 for ext in ('svg', 'pdf', 'mp3'):
                     self.assertTrue((MUSIC / f'{stem}.{ext}').is_file(), f'{stem}.{ext}')
 

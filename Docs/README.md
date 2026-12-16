@@ -12,7 +12,7 @@ Per ogni richiesta: chiarire problema e risultato atteso; rileggere i sorgenti c
 
 ## Identità e perimetro
 
-Percorso operativo sulla chitarra: basi, conoscenza della tastiera, scale, arpeggi, accordi, progressioni e licks. Il capitolo scale privilegia otto sonorità e la costruzione autonoma delle diteggiature, con estensione a ottave e tonalità diverse; pentatoniche, scala blues e scale bebop hanno mappe proprie come materiali derivati.
+Percorso operativo sulla chitarra: basi, conoscenza della tastiera, scale, arpeggi, accordi, progressioni e licks. Il capitolo Scale riorganizza l’atlante in 18 relazioni scala–accordo, sei pentatoniche e quattro varianti bebop, con la scala blues come complemento; le griglie intervallari sostituiscono le partiture delle mappe, mentre gli esercizi con notazione e audio restano disponibili (analisi 027, ADR 0007).
 
 Il progetto fratello è `../appunti-teoria`. Teoria spiega strutture e relazioni; Pratica le applica alla tastiera. Questa distinzione è una lettura del materiale, non una decisione storica documentata. Prima di spostare contenuti verificare prerequisiti, duplicazioni utili e collegamenti tra i due percorsi.
 
@@ -106,3 +106,5 @@ I sorgenti prevalgono sulla KB. Dopo cambiamenti rilevanti aggiornare evidenze e
 
 - [Ritmo melodico: pagina del volume e strumento Ritmi](analisi/025-ritmo-melodico.md) — 22 novembre 2026, su richiesta dell'utente: pagina `ritmo-melodico.rst` ispirata a Bergonzi, *Inside Improvisation*, vol. 4 (procedimenti per capitolo, figure ed esempi originali), dieci esempi R1–R10 con charleston sul 2 e sul 4 nell'audio, generatore e test; strumento Ritmi (ADR 0016 di appunti-strumenti) con quattordici esercizi pronti nel capitolo 11; rimandi da Le basi, Strutture melodiche, Da dove comincio e Teoria 12. Attuata sui rami `ritmo-melodico` e `strumento-ritmi`, da approvare; versione da decidere.
 - [Strumento Chord melody](analisi/026-strumento-chord-melody.md) — 25 novembre 2026, su richiesta dell'utente: strumento nuovo che armonizza melodie generate sulle griglie del volume con le famiglie della sezione `chord-melody-voicings` del capitolo 6 (ADR 0018 di appunti-strumenti); famiglia «Tre voci» anche nello strumento Accordi; esercizi su nota al canto, melodia su griglia, diminuiti, tre voci e arrangiamento, in due rilasci; lato volume sezione nel capitolo 11 e rimandi dal capitolo 6. Decisa con l'utente il 25 novembre 2026; rilascio 1a dello strumento attuato lo stesso giorno sul ramo `strumento-chord-melody` di appunti-strumenti, da approvare; volume non ancora toccato.
+
+- [Atlante delle scale a griglia intervallare](analisi/027-atlante-scale-intervallari.md) — 16 dicembre 2026: tre sezioni, catalogo 18 + 6 + 4, scala blues come complemento, griglie SVG/PDF generate. [ADR 0007](adr/0007-atlante-scale-svg.md) accettato per l’impaginazione.

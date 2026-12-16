@@ -10,6 +10,11 @@ Qui trovi che cosa è stato aggiunto o cambiato in ogni versione degli Appunti d
 
 Il capitolo Accordi tratta tutte le famiglie di voicing per chitarra jazz, con gli stessi nomi e le stesse forme dello strumento Accordi.
 
+16 dicembre 2026
+~~~~~~~~~~~~~~~~
+
+- **Scale:** nuovo atlante intervallare con 18 relazioni scala–accordo, sei pentatoniche e quattro scale bebop, più la scala blues come complemento. Le mappe a un’ottava (13 per le scale fondamentali, blues e bebop, 9 per le pentatoniche) distinguono fondamentale, gradi portanti, colore e cromatismi; gli esercizi musicali conservano spartiti, tablature e audio.
+
 12 dicembre 2026
 ~~~~~~~~~~~~~~~~
 

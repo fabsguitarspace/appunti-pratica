@@ -43,6 +43,8 @@ Il prototipo del 16 dicembre 2026, che applica le regole dell'atlante delle scal
 
 ## Conseguenze
 
+- **Attuazione della fase 1 (16 dicembre 2026, ramo `atlante-arpeggi`):** il modello comune resta in `scripts/generate_scale_grids.py` (`semis`, `per_string`, `images`, campi `octave`, `counts`, `span_label`), importato da `scripts/generate_arpeggio_grids.py`; le griglie delle scale sono rimaste identiche byte per byte. Uscite: `_diagrams/arpeggi/`, `_includes/arpeggi-quattro-note.inc` e `arpeggi-estesi.inc`, `src/lilypond/arpeggi-ascolto-*.ly` (audio a 72 BPM sul primo percorso dalla quinta corda). Test: `tests/test_arpeggio_grids.py`.
+
 - **Capitolo 5:**
   - le mappe diventano frammenti generati;
   - aggiunte legenda e lettura, con rinvio a quelle del capitolo 4;

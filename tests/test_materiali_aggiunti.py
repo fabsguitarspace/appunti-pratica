@@ -96,9 +96,9 @@ class MaterialiAggiuntiTest(unittest.TestCase):
         text = {d: (DOCS / d).read_text(encoding='utf-8') for d in docs}
         for stem in stems:
             with self.subTest(stem=stem):
-                # Le vecchie mappe di scala restano riproducibili, ma l'atlante
-                # usa ora griglie intervallari (verificate in test_scale_grids).
-                if not stem.startswith('scala-'):
+                # Le vecchie mappe di scale e arpeggi restano riproducibili, ma gli
+                # atlanti usano ora griglie intervallari (test_scale_grids, test_arpeggio_grids).
+                if not stem.startswith(('scala-', 'arpeggio-')):
                     self.assertTrue(any(f'_static/music/{stem}.' in t for t in text.values()))
                 for ext in ('svg', 'pdf', 'mp3'):
                     self.assertTrue((MUSIC / f'{stem}.{ext}').is_file(), f'{stem}.{ext}')

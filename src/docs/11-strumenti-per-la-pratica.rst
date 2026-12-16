@@ -169,6 +169,12 @@ Negli arpeggi di nona la nona sta sopra la settima e, nelle ottave superiori,
 prende il posto della fondamentale: Do–Mi–Sol–Si♭–Re–Mi–Sol…, come negli
 esempi del capitolo.
 
+Come per le scale, capitolo e strumento si completano. Le griglie del
+capitolo :doc:`5-arpeggi` mostrano otto percorsi in Do, due per corda dalla
+sesta alla terza, senza dita prescritte e con le note guida evidenziate. Le
+diteggiature in posizione dello strumento coprono più ottave in tutte le
+tonalità: cerca dentro di esse il percorso che hai studiato nel capitolo.
+
 .. only:: html
 
    .. container:: strumenti-apri

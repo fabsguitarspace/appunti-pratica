@@ -1,6 +1,7 @@
 """Generate interval fretboard maps and their RST cards (SVG + PDF).
 Requires rsvg-convert (librsvg) for PDF; no music engraving dependency.
 Run from any directory: python scripts/generate_scale_grids.py.
+The grid model (Scale, positions, svg) is shared with generate_arpeggio_grids.py (ADR 0008).
 """
 from pathlib import Path
 from dataclasses import dataclass
@@ -15,8 +16,10 @@ OPEN = (4, 11, 7, 2, 9, 4)  # E B G D A E, from string 1 to 6
 NATURAL = (0, 2, 4, 5, 7, 9, 11)
 
 
-def pc(token):
-    return (NATURAL[int(token[-1]) - 1] + token.count('#') - token.count('b')) % 12
+def semis(token):
+    """Semitones above the root; degrees above 7 (the 9 of extended arpeggios) exceed the octave."""
+    number = int(token.lstrip('b#'))
+    return NATURAL[(number - 1) % 7] + 12 * ((number - 1) // 7) + token.count('#') - token.count('b')
 
 
 def pretty(text):
@@ -32,10 +35,19 @@ class Scale:
     core: str
     practice: str
     passing: str = ''
+    octave: bool = True          # the path ends on the upper root
+    counts: tuple = ()           # paths from strings 6, 5, 4, 3, 2; empty = scale default
+    span_label: str = 'ottave'   # wording of the SVG title
 
     @property
     def degrees(self):
-        return {pc(t): t for t in self.formula.split()}
+        return {semis(t): t for t in self.formula.split()}
+
+
+def per_string(scale, string):
+    if scale.counts:
+        return dict(zip((6, 5, 4, 3, 2), scale.counts))[string]
+    return 1 if string == 2 else (2 if len(scale.degrees) == 5 else 3)
 
 
 FUNDAMENTALS = (
@@ -90,7 +102,7 @@ def candidates(scale, string):
     """Ascending octave, same or adjacent higher string, never open strings."""
     root_fret = ROOT_FRETS[string]
     base = TUNING[string - 1] + root_fret
-    degrees = list(scale.degrees.items()) + [(12, '1')]
+    degrees = list(scale.degrees.items()) + ([(12, '1')] if scale.octave else [])
     result = []
 
     def walk(i, path):
@@ -118,7 +130,7 @@ def positions(scale, string):
     """Choose distinct compact paths; prefer varied starting locations."""
     from itertools import combinations
     paths = candidates(scale, string)
-    count = 1 if string == 2 else (2 if len(scale.degrees) == 5 else 3)
+    count = per_string(scale, string)
     max_span = sorted(map(span, paths))[count - 1]
     pool = [p for p in paths if span(p) <= max(4, max_span)]
     if count == 1:
@@ -148,7 +160,7 @@ def svg(scale, string):
     w, h = panel_w * len(paths), 205
     dy, top = 27, 55
     parts = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}">',
-             f'<title>{escape(scale.name)} — Do, ottave dalla corda {string}</title>',
+             f'<title>{escape(scale.name)} — Do, {scale.span_label} dalla corda {string}</title>',
              '<g font-family="DejaVu Sans, Arial, sans-serif" text-anchor="middle" fill="#171717">']
     for index, path in enumerate(paths, 1):
         first = min(f for _, f, _ in path)
@@ -203,12 +215,26 @@ def card(scale):
     return ('\n'.join(f'.. _{label}:\n' for label in labels) + '\n' +
             title + '\n' + '~'*len(title) + '\n\n' +
             '**Formula:** ' + ' – '.join(map(pretty, scale.formula.split())) + '.\n\n' +
-            ''.join(f'.. image:: _diagrams/scale/{scale.slug}-c{string}.*\n'
-                    f'   :alt: {scale.name} in Do ({formula}), percorsi di un’ottava dalla corda {string}\n'
-                    f'   :width: {"45%" if string == 2 else ("67%" if len(scale.degrees) == 5 else "100%")}\n'
-                    f'   :class: scale-grid {"scale-grid-single" if string == 2 else ("scale-grid-pair" if len(scale.degrees) == 5 else "scale-grid-row")}\n\n'
-                    for string in ROOT_FRETS) +
+            images(scale, 'scale', f'{scale.name} in Do ({formula}), percorsi di un’ottava') +
             scale.practice + '\n\n')
+
+
+GRID_LAYOUT = {1: ('45%', 'scale-grid-single'), 2: ('67%', 'scale-grid-pair'), 3: ('100%', 'scale-grid-row')}
+
+
+def images(scale, folder, alt, prefix=''):
+    """Image directives for the strings that have paths (one SVG per starting string)."""
+    out = ''
+    for string in ROOT_FRETS:
+        count = per_string(scale, string)
+        if not count:
+            continue
+        width, cls = GRID_LAYOUT[count]
+        out += (f'.. image:: _diagrams/{folder}/{prefix}{scale.slug}-c{string}.*\n'
+                f'   :alt: {alt} dalla corda {string}\n'
+                f'   :width: {width}\n'
+                f'   :class: scale-grid {cls}\n\n')
+    return out
 
 
 def main():

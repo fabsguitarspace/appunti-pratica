@@ -1,7 +1,7 @@
 # Analisi 028 — Atlante degli arpeggi e percorsi condivisi con gli Strumenti
 
 - Data: 2026-12-16
-- Stato: decisa con l'autore il 16 dicembre 2026 (D1–D8, sezione «Decisioni dell'autore»), dopo il prototipo dei percorsi; [ADR 0008](../adr/0008-atlante-arpeggi-generatore-comune.md) Proposto. Attuazione non avviata; nessuna modifica ai sorgenti.
+- Stato: decisa con l'autore il 16 dicembre 2026 (D1–D8, sezione «Decisioni dell'autore»), dopo il prototipo dei percorsi; [ADR 0008](../adr/0008-atlante-arpeggi-generatore-comune.md) Proposto. Fase 1 attuata il 16 dicembre 2026 sul ramo `atlante-arpeggi`, da approvare; fasi 2 e 3 da fare.
 - Ambito e richiesta: l'autore chiede (1) se abbia senso che lo strumento Scale degli Strumenti per la pratica proponga le stesse diteggiature dell'atlante del capitolo Scale, e (2) se il capitolo Arpeggi debba seguire lo stesso schema e approccio. Ambito: Pratica, capitolo 5 (Arpeggi), capitolo 11 (Strumenti per la pratica); il capitolo 4 solo come modello e sorgente; appunti-strumenti (strumenti Scale e Arpeggi). Teoria e Repertorio esclusi.
 - Precedenti: [analisi 027](027-atlante-scale-intervallari.md), [ADR 0007](../adr/0007-atlante-scale-svg.md), revisione del 16 dicembre 2026 (`../../REVISIONE_CAPITOLO_SCALE.md`, livelli B e C).
 

@@ -25,10 +25,10 @@ Il numero nel simbolo indica l'intervallo, non il dito. Le griglie descrivono pe
 #. Suona o canta la fondamentale, poi l'arpeggio dell'accordo di riferimento.
 #. Aggiungi un solo grado di colore e ascolta il suo rapporto con l'accordo; inventa una frase usando tre o quattro note.
 #. Cerca un percorso di un'ottava in una zona comoda. Parti da dita diverse sulla stessa nota, prova a proseguire sulla stessa corda o sulla corda adiacente.
-#. Collega due zone, cambia direzione e ritmo; solo dopo estendi a due ottave e oltre.
+#. Collega due zone, cambia direzione e ritmo; solo dopo estendi a due ottave e oltre. Per l'estensione oltre l'ottava usa lo strumento :ref:`Scale <strumenti-scale>`, che genera due o tre ottave o l'intera tastiera.
 #. Trasporta su un'altra fondamentale, seguendo il ciclo delle quarte oppure mantenendo la mano nella stessa zona e cambiando le note.
 
-Gli esercizi con pentagramma, tablatura e ascolto rimangono il materiale per trasformare queste mappe in musica. Per esplorare in altre tonalità le collezioni già disponibili, usa lo strumento :ref:`Scale <strumenti-scale>`.
+Gli esercizi con pentagramma, tablatura e ascolto rimangono il materiale per trasformare queste mappe in musica. Lo strumento :ref:`Scale <strumenti-scale>` contiene tutte le collezioni del capitolo tranne la pentatonica dominante: usalo per portarle in altre tonalità, oltre l'ottava e in diteggiature complete. Alcune vi compaiono con un altro nome, per esempio la lidia aumentata come Lidia ♯5 e la lidia dominante come Lidia ♭7.
 
 .. _scale-fondamentali:
 
@@ -41,14 +41,14 @@ Le diciotto sonorità comprendono le scale diatoniche, le derivate più comuni d
 
 .. admonition:: Brano guida
 
-   Prendi la sezione A dello :ref:`studio in AABA <progressioni-aaba>` (Cmaj7 – Am7 – Dm7 – G7 – Em7 – A7 – Dm7 – G7). Parti da una frase di tre note e cambiane la nota finale a ogni accordo. Trova il Do♯ di A7 e ascolta come si risolve nel Re o nel Do di Dm7. Nel bridge su D7 e Gmaj7 individua il Fa♯.
+   Prendi la sezione A dello :ref:`studio in AABA <progressioni-aaba>` (Cmaj7 – Am7 – Dm7 – G7 – Em7 – A7 – Dm7 – G7, una battuta per accordo). Parti da una frase di tre note e cambiane la nota finale a ogni accordo. Trova il Do♯ di A7 e ascolta come si risolve nel Re o nel Do di Dm7. Nel bridge su D7 e Gmaj7 individua il Fa♯.
 
 Esercizi
 ~~~~~~~~
 
 Una scala diventa familiare quando riesci a riconoscerne i suoni, a muoverti sulla tastiera e a cambiare direzione senza perdere il tempo. Gli esercizi che seguono lavorano su questi aspetti uno alla volta, fino a trasformare una piccola sequenza in una frase.
 
-Gli esempi sono in **Do maggiore**. Parti da una diteggiatura che conosci e da un'estensione comoda: non serve occupare subito tutta la tastiera. Il pentagramma lascia volutamente aperta la scelta delle corde. Suonare le stesse note in un altro punto della chitarra sarà una variante successiva.
+Gli esempi sono in **Do maggiore**. Parti da un percorso dell'atlante che conosci, oppure da una diteggiatura dello strumento :ref:`Scale <strumenti-scale>`, e da un'estensione comoda: non serve occupare subito tutta la tastiera. Il pentagramma lascia volutamente aperta la scelta delle corde. Suonare le stesse note in un altro punto della chitarra sarà una variante successiva.
 
 Come lavorare
 ^^^^^^^^^^^^^
@@ -558,7 +558,7 @@ Con dieci minuti a disposizione, puoi dedicare due minuti a cantare e suonare un
 
 Nel quaderno di bordo annota la scala, la tonalità, il vincolo scelto e una sola osservazione concreta: «accelero quando scendo», «non sento ancora il salto», «riesco a ripetere la frase». La sessione successiva può partire da quella osservazione.
 
-Per generare altre varianti di questi esercizi, in qualunque scala e tonalità, con audio e tablatura, usa lo strumento :ref:`Scale <strumenti-scale>` degli Strumenti per la pratica.
+Per generare altre varianti di questi esercizi in tutte le tonalità, con audio e tablatura, usa lo strumento :ref:`Scale <strumenti-scale>` degli Strumenti per la pratica. Contiene tutte le scale del capitolo tranne la pentatonica dominante.
 
 .. _pentatoniche-scala-blues-e-scale-bebop:
 

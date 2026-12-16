@@ -16,7 +16,7 @@ Il resto del capitolo Le basi si consulta quando serve: la mappa all'inizio del 
 Costruire una frase
 -------------------
 
-#. :doc:`4-scale`: la scala maggiore in una posizione, poi l'esercizio «Dal pattern a una frase».
+#. :doc:`4-scale`: i percorsi di un'ottava della :ref:`scala maggiore <scala-maggiore>`, poi l'esercizio «Dal pattern a una frase». Per una diteggiatura completa in una zona della tastiera usa lo strumento :ref:`Scale <strumenti-scale>`.
 #. :doc:`5-arpeggi`: l'arpeggio di Cmaj7 e l'esercizio 8, «Dall'arpeggio alla frase».
 #. :doc:`strutture-melodiche`: il percorso essenziale indicato all'inizio della pagina.
 #. :ref:`progressioni-ii-v-i`: «Improvvisare: scegliere note bersaglio».

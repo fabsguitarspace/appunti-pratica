@@ -6,27 +6,27 @@ Pentatonica maggiore — C6
 **Formula:** 1 – 2 – 3 – 5 – 6.
 
 .. image:: _diagrams/scale/pentatonica-maggiore-c6.*
-   :alt: Pentatonica maggiore in Do, ottave dalla corda 6
+   :alt: Pentatonica maggiore in Do (1 2 3 5 6), percorsi di un’ottava dalla corda 6
    :width: 67%
    :class: scale-grid scale-grid-pair
 
 .. image:: _diagrams/scale/pentatonica-maggiore-c5.*
-   :alt: Pentatonica maggiore in Do, ottave dalla corda 5
+   :alt: Pentatonica maggiore in Do (1 2 3 5 6), percorsi di un’ottava dalla corda 5
    :width: 67%
    :class: scale-grid scale-grid-pair
 
 .. image:: _diagrams/scale/pentatonica-maggiore-c4.*
-   :alt: Pentatonica maggiore in Do, ottave dalla corda 4
+   :alt: Pentatonica maggiore in Do (1 2 3 5 6), percorsi di un’ottava dalla corda 4
    :width: 67%
    :class: scale-grid scale-grid-pair
 
 .. image:: _diagrams/scale/pentatonica-maggiore-c3.*
-   :alt: Pentatonica maggiore in Do, ottave dalla corda 3
+   :alt: Pentatonica maggiore in Do (1 2 3 5 6), percorsi di un’ottava dalla corda 3
    :width: 67%
    :class: scale-grid scale-grid-pair
 
 .. image:: _diagrams/scale/pentatonica-maggiore-c2.*
-   :alt: Pentatonica maggiore in Do, ottave dalla corda 2
+   :alt: Pentatonica maggiore in Do (1 2 3 5 6), percorsi di un’ottava dalla corda 2
    :width: 45%
    :class: scale-grid scale-grid-single
 
@@ -40,31 +40,31 @@ Pentatonica minore — Cm7
 **Formula:** 1 – ♭3 – 4 – 5 – ♭7.
 
 .. image:: _diagrams/scale/pentatonica-minore-c6.*
-   :alt: Pentatonica minore in Do, ottave dalla corda 6
+   :alt: Pentatonica minore in Do (1 ♭3 4 5 ♭7), percorsi di un’ottava dalla corda 6
    :width: 67%
    :class: scale-grid scale-grid-pair
 
 .. image:: _diagrams/scale/pentatonica-minore-c5.*
-   :alt: Pentatonica minore in Do, ottave dalla corda 5
+   :alt: Pentatonica minore in Do (1 ♭3 4 5 ♭7), percorsi di un’ottava dalla corda 5
    :width: 67%
    :class: scale-grid scale-grid-pair
 
 .. image:: _diagrams/scale/pentatonica-minore-c4.*
-   :alt: Pentatonica minore in Do, ottave dalla corda 4
+   :alt: Pentatonica minore in Do (1 ♭3 4 5 ♭7), percorsi di un’ottava dalla corda 4
    :width: 67%
    :class: scale-grid scale-grid-pair
 
 .. image:: _diagrams/scale/pentatonica-minore-c3.*
-   :alt: Pentatonica minore in Do, ottave dalla corda 3
+   :alt: Pentatonica minore in Do (1 ♭3 4 5 ♭7), percorsi di un’ottava dalla corda 3
    :width: 67%
    :class: scale-grid scale-grid-pair
 
 .. image:: _diagrams/scale/pentatonica-minore-c2.*
-   :alt: Pentatonica minore in Do, ottave dalla corda 2
+   :alt: Pentatonica minore in Do (1 ♭3 4 5 ♭7), percorsi di un’ottava dalla corda 2
    :width: 45%
    :class: scale-grid scale-grid-single
 
-Confronta Mi♭ maggiore pentatonica: le note sono le stesse, ma cambia la fondamentale percepita.
+Confrontala con la pentatonica maggiore di Mi♭: le note sono le stesse, ma cambia la fondamentale percepita.
 
 .. _scala-pentatonica-minore-6:
 
@@ -74,27 +74,27 @@ Pentatonica minore 6 — Cm6
 **Formula:** 1 – ♭3 – 4 – 5 – 6.
 
 .. image:: _diagrams/scale/pentatonica-minore-6-c6.*
-   :alt: Pentatonica minore 6 in Do, ottave dalla corda 6
+   :alt: Pentatonica minore 6 in Do (1 ♭3 4 5 6), percorsi di un’ottava dalla corda 6
    :width: 67%
    :class: scale-grid scale-grid-pair
 
 .. image:: _diagrams/scale/pentatonica-minore-6-c5.*
-   :alt: Pentatonica minore 6 in Do, ottave dalla corda 5
+   :alt: Pentatonica minore 6 in Do (1 ♭3 4 5 6), percorsi di un’ottava dalla corda 5
    :width: 67%
    :class: scale-grid scale-grid-pair
 
 .. image:: _diagrams/scale/pentatonica-minore-6-c4.*
-   :alt: Pentatonica minore 6 in Do, ottave dalla corda 4
+   :alt: Pentatonica minore 6 in Do (1 ♭3 4 5 6), percorsi di un’ottava dalla corda 4
    :width: 67%
    :class: scale-grid scale-grid-pair
 
 .. image:: _diagrams/scale/pentatonica-minore-6-c3.*
-   :alt: Pentatonica minore 6 in Do, ottave dalla corda 3
+   :alt: Pentatonica minore 6 in Do (1 ♭3 4 5 6), percorsi di un’ottava dalla corda 3
    :width: 67%
    :class: scale-grid scale-grid-pair
 
 .. image:: _diagrams/scale/pentatonica-minore-6-c2.*
-   :alt: Pentatonica minore 6 in Do, ottave dalla corda 2
+   :alt: Pentatonica minore 6 in Do (1 ♭3 4 5 6), percorsi di un’ottava dalla corda 2
    :width: 45%
    :class: scale-grid scale-grid-single
 
@@ -108,27 +108,27 @@ Pentatonica dominante — C7
 **Formula:** 1 – 2 – 3 – 5 – ♭7.
 
 .. image:: _diagrams/scale/pentatonica-dominante-c6.*
-   :alt: Pentatonica dominante in Do, ottave dalla corda 6
+   :alt: Pentatonica dominante in Do (1 2 3 5 ♭7), percorsi di un’ottava dalla corda 6
    :width: 67%
    :class: scale-grid scale-grid-pair
 
 .. image:: _diagrams/scale/pentatonica-dominante-c5.*
-   :alt: Pentatonica dominante in Do, ottave dalla corda 5
+   :alt: Pentatonica dominante in Do (1 2 3 5 ♭7), percorsi di un’ottava dalla corda 5
    :width: 67%
    :class: scale-grid scale-grid-pair
 
 .. image:: _diagrams/scale/pentatonica-dominante-c4.*
-   :alt: Pentatonica dominante in Do, ottave dalla corda 4
+   :alt: Pentatonica dominante in Do (1 2 3 5 ♭7), percorsi di un’ottava dalla corda 4
    :width: 67%
    :class: scale-grid scale-grid-pair
 
 .. image:: _diagrams/scale/pentatonica-dominante-c3.*
-   :alt: Pentatonica dominante in Do, ottave dalla corda 3
+   :alt: Pentatonica dominante in Do (1 2 3 5 ♭7), percorsi di un’ottava dalla corda 3
    :width: 67%
    :class: scale-grid scale-grid-pair
 
 .. image:: _diagrams/scale/pentatonica-dominante-c2.*
-   :alt: Pentatonica dominante in Do, ottave dalla corda 2
+   :alt: Pentatonica dominante in Do (1 2 3 5 ♭7), percorsi di un’ottava dalla corda 2
    :width: 45%
    :class: scale-grid scale-grid-single
 
@@ -142,27 +142,27 @@ Pentatonica minore 7♭5 — Cm7♭5
 **Formula:** 1 – ♭3 – 4 – ♭5 – ♭7.
 
 .. image:: _diagrams/scale/pentatonica-minore-7b5-c6.*
-   :alt: Pentatonica minore 7♭5 in Do, ottave dalla corda 6
+   :alt: Pentatonica minore 7♭5 in Do (1 ♭3 4 ♭5 ♭7), percorsi di un’ottava dalla corda 6
    :width: 67%
    :class: scale-grid scale-grid-pair
 
 .. image:: _diagrams/scale/pentatonica-minore-7b5-c5.*
-   :alt: Pentatonica minore 7♭5 in Do, ottave dalla corda 5
+   :alt: Pentatonica minore 7♭5 in Do (1 ♭3 4 ♭5 ♭7), percorsi di un’ottava dalla corda 5
    :width: 67%
    :class: scale-grid scale-grid-pair
 
 .. image:: _diagrams/scale/pentatonica-minore-7b5-c4.*
-   :alt: Pentatonica minore 7♭5 in Do, ottave dalla corda 4
+   :alt: Pentatonica minore 7♭5 in Do (1 ♭3 4 ♭5 ♭7), percorsi di un’ottava dalla corda 4
    :width: 67%
    :class: scale-grid scale-grid-pair
 
 .. image:: _diagrams/scale/pentatonica-minore-7b5-c3.*
-   :alt: Pentatonica minore 7♭5 in Do, ottave dalla corda 3
+   :alt: Pentatonica minore 7♭5 in Do (1 ♭3 4 ♭5 ♭7), percorsi di un’ottava dalla corda 3
    :width: 67%
    :class: scale-grid scale-grid-pair
 
 .. image:: _diagrams/scale/pentatonica-minore-7b5-c2.*
-   :alt: Pentatonica minore 7♭5 in Do, ottave dalla corda 2
+   :alt: Pentatonica minore 7♭5 in Do (1 ♭3 4 ♭5 ♭7), percorsi di un’ottava dalla corda 2
    :width: 45%
    :class: scale-grid scale-grid-single
 
@@ -176,27 +176,27 @@ Pentatonica maggiore ♭2 — A7(♯9), da Do
 **Formula:** 1 – ♭2 – 3 – 5 – 6.
 
 .. image:: _diagrams/scale/pentatonica-maggiore-b2-c6.*
-   :alt: Pentatonica maggiore ♭2 in Do, ottave dalla corda 6
+   :alt: Pentatonica maggiore ♭2 in Do (1 ♭2 3 5 6), percorsi di un’ottava dalla corda 6
    :width: 67%
    :class: scale-grid scale-grid-pair
 
 .. image:: _diagrams/scale/pentatonica-maggiore-b2-c5.*
-   :alt: Pentatonica maggiore ♭2 in Do, ottave dalla corda 5
+   :alt: Pentatonica maggiore ♭2 in Do (1 ♭2 3 5 6), percorsi di un’ottava dalla corda 5
    :width: 67%
    :class: scale-grid scale-grid-pair
 
 .. image:: _diagrams/scale/pentatonica-maggiore-b2-c4.*
-   :alt: Pentatonica maggiore ♭2 in Do, ottave dalla corda 4
+   :alt: Pentatonica maggiore ♭2 in Do (1 ♭2 3 5 6), percorsi di un’ottava dalla corda 4
    :width: 67%
    :class: scale-grid scale-grid-pair
 
 .. image:: _diagrams/scale/pentatonica-maggiore-b2-c3.*
-   :alt: Pentatonica maggiore ♭2 in Do, ottave dalla corda 3
+   :alt: Pentatonica maggiore ♭2 in Do (1 ♭2 3 5 6), percorsi di un’ottava dalla corda 3
    :width: 67%
    :class: scale-grid scale-grid-pair
 
 .. image:: _diagrams/scale/pentatonica-maggiore-b2-c2.*
-   :alt: Pentatonica maggiore ♭2 in Do, ottave dalla corda 2
+   :alt: Pentatonica maggiore ♭2 in Do (1 ♭2 3 5 6), percorsi di un’ottava dalla corda 2
    :width: 45%
    :class: scale-grid scale-grid-single
 

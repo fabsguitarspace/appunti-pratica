@@ -71,6 +71,16 @@ Lo strumento sceglie corde e tasti alla fine, secondo la zona indicata, e
 mostra il risultato sulla tastiera e in tablatura mentre suona. Accompagna il
 capitolo :doc:`4-scale`, in particolare la sezione Esercizi.
 
+Capitolo e strumento mostrano la tastiera in due modi complementari. Le
+griglie del capitolo sono percorsi di un'ottava, in Do e senza dita
+prescritte: servono a leggere gli intervalli e il loro rapporto con l'accordo
+di riferimento. Le diteggiature dello strumento, a tre note per corda o in
+posizione, sono forme complete in tutte le tonalità. Quando hai imparato un
+percorso nel capitolo, ritrovalo dentro una diteggiatura dello strumento prima
+di suonarla tutta. Lo strumento non distingue i gradi dell'accordo dagli altri:
+tienili presenti partendo dalle schede del capitolo. La pentatonica dominante
+del capitolo Scale non è ancora nel catalogo dello strumento.
+
 .. only:: html
 
    .. container:: strumenti-apri

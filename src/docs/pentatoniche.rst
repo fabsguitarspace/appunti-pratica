@@ -12,7 +12,7 @@ Usiamo entrambi i nomi alla prima occorrenza, per esempio La minore pentatonica 
 Come usare la pagina
 --------------------
 
-Ti servono una posizione delle due pentatoniche (:doc:`4-scale`) e il percorso essenziale di :doc:`strutture-melodiche`.
+Ti servono le due pentatoniche in una zona comoda della tastiera (i percorsi di :ref:`scala-pentatonica-maggiore` e :ref:`scala-pentatonica-minore`, oppure le diteggiature in posizione dello strumento :ref:`Scale <strumenti-scale>`) e il percorso essenziale di :doc:`strutture-melodiche`.
 
 - **Percorso essenziale**: «Passo e salto», «Formule di quattro note», «Scegliere la pentatonica sull'accordo».
 - **Approfondimento**: «Pentatoniche alterate» e «Poli-pentatoniche», quando le prime sezioni sono diventate naturali.

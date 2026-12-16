@@ -50,7 +50,7 @@ FUNDAMENTALS = (
     Scale('diminuita-st', 'Diminuita semitono-tono', 'C7(♭9), C7(♯9)', '1 b2 #2 3 #4 5 6 b7', '1 3 5 b7', 'Parti da Do per semitono. Confronta ♭9 e ♯9 e nota la tredicesima naturale; risolvi su Fmaj7 o Fm.'),
     Scale('misolidia-b6', 'Misolidia ♭6', 'C7(♭13)', '1 2 3 4 5 b6 b7', '1 3 5 b7', 'Confronta La♭ con La della misolidia: la terza resta maggiore, cambia la tredicesima.'),
     Scale('alterata', 'Alterata (superlocria)', 'C7alt', '1 b2 #2 3 b5 b6 b7', '1 3 b7', 'Le tensioni sono ♭9, ♯9, ♭5 (o ♯11) e ♭13. Prova una alla volta, poi risolvile verso Fmaj7 o Fm; la quinta giusta non appartiene alla collezione.'),
-    Scale('frigia-dominante', 'Frigia dominante (misolidia ♭9 ♭13)', 'C7(♭9)', '1 b2 3 4 5 b6 b7', '1 3 5 b7', 'Deriva dalla minore armonica di Fa. Ascolta il salto Re♭–Mi e la risoluzione di Mi verso Fa.'),
+    Scale('frigia-dominante', 'Frigia dominante (misolidia ♭9 ♭13)', 'C7(♭9)', '1 b2 3 4 5 b6 b7', '1 3 5 b7', 'Deriva dalla minore armonica di Fa: è il suo quinto grado. La minore armonica non ha una scheda propria; la sua costruzione è nel volume di Teoria. Ascolta il salto Re♭–Mi e la risoluzione di Mi verso Fa.'),
     Scale('lidia-dominante', 'Lidia dominante', 'C7(♯11)', '1 2 3 #4 5 6 b7', '1 3 5 b7', 'Rispetto alla misolidia cambia solo la quarta: confronta Fa e Fa♯ sullo stesso C7.'),
     Scale('toni-interi', 'Toni interi (esatonale)', 'C7(♯5)', '1 2 3 #4 #5 b7', '1 3 #5 b7', 'Tutti i passi sono toni. Isola Do–Mi–Sol♯ e sperimenta la risoluzione di Sol♯ verso La.'),
     Scale('minore-melodica', 'Minore melodica', 'Cm(maj7)', '1 2 b3 4 5 6 7', '1 b3 5 7', 'Usa gli stessi gradi salendo e scendendo. Ascolta Mi♭ insieme a Si: è la combinazione minore con settima maggiore.'),
@@ -60,7 +60,7 @@ FUNDAMENTALS = (
 )
 PENTATONICS = (
     Scale('pentatonica-maggiore', 'Pentatonica maggiore', 'C6', '1 2 3 5 6', '1 3 5 6', 'Rispetto alla maggiore mancano 4 e 7. Puoi usarla anche su Cmaj7, lasciando la settima all’accompagnamento.'),
-    Scale('pentatonica-minore', 'Pentatonica minore', 'Cm7', '1 b3 4 5 b7', '1 b3 5 b7', 'Confronta Mi♭ maggiore pentatonica: le note sono le stesse, ma cambia la fondamentale percepita.'),
+    Scale('pentatonica-minore', 'Pentatonica minore', 'Cm7', '1 b3 4 5 b7', '1 b3 5 b7', 'Confrontala con la pentatonica maggiore di Mi♭: le note sono le stesse, ma cambia la fondamentale percepita.'),
     Scale('pentatonica-minore-6', 'Pentatonica minore 6', 'Cm6', '1 b3 4 5 6', '1 b3 5 6', 'Sostituisci ♭7 con 6, cioè Si♭ con La. Prova lo stesso materiale anche su F7 (5, ♭7, 1, 9, 3).'),
     Scale('pentatonica-dominante', 'Pentatonica dominante', 'C7', '1 2 3 5 b7', '1 3 5 b7', 'Confronta la maggiore: sostituisci 6 con ♭7. Hai tutte le note di C7 più la nona.'),
     Scale('pentatonica-minore-7b5', 'Pentatonica minore 7♭5', 'Cm7♭5', '1 b3 4 b5 b7', '1 b3 b5 b7', 'Abbassa la quinta della pentatonica minore e ascolta il nuovo arpeggio semidiminuito.'),
@@ -71,7 +71,7 @@ BEBOPS = (
     Scale('bebop-dominante', 'Bebop di dominante', 'C7', '1 2 3 4 5 6 b7 7', '1 3 5 b7', 'In discesa dal Do acuto, sui quarti cadono 1, ♭7, 5, 3.', '7'),
     Scale('bebop-maggiore', 'Bebop maggiore', 'C6', '1 2 3 4 5 #5 6 7', '1 3 5 6', 'In discesa dal Do acuto cadono 1, 6, 5, 3: C6, non Cmaj7. Il passaggio ♯5 si può leggere come ♭6 in discesa.', '#5'),
     Scale('bebop-minore', 'Bebop minore (dorica con settima maggiore)', 'Cm7', '1 2 b3 4 5 6 b7 7', '1 b3 5 b7', 'In discesa dal Do acuto cadono 1, ♭7, 5, ♭3.', '7'),
-    Scale('bebop-minore-3', 'Bebop minore (dorica con terza maggiore)', 'Cm7 – F7', '1 2 b3 3 4 5 6 b7', '1 b3 4 6', 'In discesa dal Do acuto cadono Do, La, Fa e Mi♭: sono i toni di F7, l’accordo d’arrivo. La stessa collezione è il bebop di dominante di Fa.', '3'),
+    Scale('bebop-minore-3', 'Bebop minore (dorica con terza maggiore)', 'Cm7 – F7', '1 2 b3 3 4 5 6 b7', '1 b3 4 6', 'In discesa dal Do acuto cadono Do, La, Fa e Mi♭: sono i toni di F7, l’accordo d’arrivo. Per questo nelle griglie gli ovali pieni indicano i toni di F7, non quelli di Cm7. La stessa collezione è il bebop di dominante di Fa.', '3'),
 )
 GROUPS = {'fondamentali': FUNDAMENTALS, 'pentatoniche': PENTATONICS, 'blues': (BLUES,), 'bebop': BEBOPS}
 
@@ -196,13 +196,15 @@ def card(scale):
                'dorica': ('scala-dorica',), 'diminuita-ts': ('scala-diminuita',),
                'toni-interi': ('scala-a-toni-interi',), 'frigia-dominante': ('scala-minore-armonica',), 'minore-melodica': ('scala-minore-melodica',),
                'minore-naturale': ('scala-minore-naturale',), 'blues': ('scala-blues',)}
-    labels = aliases.get(scale.slug, ()) + (('scala-' + scale.slug,) if scale.slug.startswith('pentatonica') else ())
+    # Ogni scheda ha la propria etichetta; le ancore del capitolo precedente restano come alias.
+    labels = tuple(dict.fromkeys(('scala-' + scale.slug,) + aliases.get(scale.slug, ())))
+    formula = ' '.join(map(pretty, scale.formula.split()))
     title = f'{scale.name} — {scale.chord}'
     return ('\n'.join(f'.. _{label}:\n' for label in labels) + '\n' +
             title + '\n' + '~'*len(title) + '\n\n' +
             '**Formula:** ' + ' – '.join(map(pretty, scale.formula.split())) + '.\n\n' +
             ''.join(f'.. image:: _diagrams/scale/{scale.slug}-c{string}.*\n'
-                    f'   :alt: {scale.name} in Do, ottave dalla corda {string}\n'
+                    f'   :alt: {scale.name} in Do ({formula}), percorsi di un’ottava dalla corda {string}\n'
                     f'   :width: {"45%" if string == 2 else ("67%" if len(scale.degrees) == 5 else "100%")}\n'
                     f'   :class: scale-grid {"scale-grid-single" if string == 2 else ("scale-grid-pair" if len(scale.degrees) == 5 else "scale-grid-row")}\n\n'
                     for string in ROOT_FRETS) +

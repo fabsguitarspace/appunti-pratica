@@ -18,7 +18,7 @@ La pagina non va studiata tutta prima di passare ad Accordi. Se ti interessa sop
 - **Consultazione**: «Famiglie di strutture», con le strutture principali, quelle aggiuntive e i modi per trasformarle. Le pentatoniche hanno una pagina propria, :doc:`pentatoniche`.
 - **Prosecuzioni**: «Dove proseguire» indica i materiali avanzati del volume che usano gli stessi procedimenti.
 
-Ti servono la scala maggiore in una posizione (:doc:`4-scale`), l’arpeggio di Cmaj7 (:doc:`5-arpeggi`) e la capacità di cantare una linea di quattro note. Non servono altre scale né un catalogo di strutture.
+Ti servono la scala maggiore in una zona comoda della tastiera (i percorsi di :ref:`scala-maggiore`, oppure una diteggiatura dello strumento :ref:`Scale <strumenti-scale>`), l’arpeggio di Cmaj7 (:doc:`5-arpeggi`) e la capacità di cantare una linea di quattro note. Non servono altre scale né un catalogo di strutture.
 
 Ogni esempio ha pentagramma e tablatura allineati, con le convenzioni di :doc:`leggere-gli-esempi`, e due audio a 60 e 90 BPM con crome regolari, senza swing. La velocità maggiore è un riferimento d’ascolto, non un traguardo.
 

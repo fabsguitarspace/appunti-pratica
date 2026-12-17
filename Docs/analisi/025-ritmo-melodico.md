@@ -1,8 +1,9 @@
 # Analisi 025 — Ritmo melodico: pagina del volume e strumento Ritmi
 
 - Data: 22 novembre 2026.
-- Stato: attuata il 22 novembre 2026 sui rami `ritmo-melodico` (Pratica e Teoria) e
-  `strumento-ritmi` (appunti-strumenti); da approvare, niente commit né pubblicazione.
+- Stato: attuata e pubblicata il 22 novembre 2026: rami `ritmo-melodico` (Pratica e Teoria) e
+  `strumento-ritmi` (appunti-strumenti) uniti a main; in Pratica nella versione 1.2 (note di rilascio
+  del 22 novembre 2026).
 - Ambito: Pratica (pagina nuova, capitolo 11, rimandi), appunti-strumenti (strumento nuovo,
   [ADR 0016](../../../appunti-strumenti/Docs/ADR-0016-strumento-ritmi.md)), Teoria (rimandi).
 - Fonte dei procedimenti: Jerry Bergonzi, *Inside Improvisation*, vol. 4, *Melodic Rhythms*

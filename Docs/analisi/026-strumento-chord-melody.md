@@ -2,8 +2,9 @@
 
 - Data: 25 novembre 2026.
 - Stato: decisa con l'utente il 25 novembre 2026 (sotto, «Raccomandazione»); passo 1 (rilascio 1a
-  dello strumento) attuato il 25 novembre 2026 sul ramo `strumento-chord-melody` di
-  appunti-strumenti, da approvare; passi 2–4 da fare. Nessuna modifica al volume.
+  dello strumento) attuato e pubblicato il 25 novembre 2026 in appunti-strumenti (note di rilascio
+  di quella data); passi 2–4 da fare. Il volume non cita ancora lo strumento (capitolo 11 e
+  rimandi dal capitolo 6 da fare).
 - Ambito e richiesta: l'utente chiede di valutare una sezione nuova in Strumenti dedicata al chord
   melody, con esercizi mirati. Ambito: appunti-strumenti (strumento nuovo,
   [ADR 0018](../../../appunti-strumenti/Docs/ADR-0018-strumento-chord-melody.md)), Pratica

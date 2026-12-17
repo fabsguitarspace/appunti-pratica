@@ -30,7 +30,7 @@ Maggiore (ionica) — Cmaj7
    :width: 45%
    :class: scale-grid scale-grid-single
 
-:strumento:`Apri nello strumento Scale <scale.html#v=1&scale=ionica&root=C&preset=lin-updown&rhythm=eighths&scope=octave&path=6-1&bpm=72>`: gli stessi percorsi in tutte le tonalità; l’esercizio parte da «Corda 6 · 1».
+:strumento:`Apri nello strumento Scale <scale.html#v=1&scale=maggiore&root=C&preset=lin-updown&rhythm=eighths&scope=octave&path=6-1&bpm=72>`: gli stessi percorsi in tutte le tonalità; l’esercizio parte da «Corda 6 · 1».
 
 Confronta 4 e 3: il Fa può creare attrito sul Mi; prova a risolverlo senza evitarlo sistematicamente.
 
@@ -68,7 +68,7 @@ Dominante (misolidia) — C7
    :width: 45%
    :class: scale-grid scale-grid-single
 
-:strumento:`Apri nello strumento Scale <scale.html#v=1&scale=misolidia&root=C&preset=lin-updown&rhythm=eighths&scope=octave&path=6-1&bpm=72>`: gli stessi percorsi in tutte le tonalità; l’esercizio parte da «Corda 6 · 1».
+:strumento:`Apri nello strumento Scale <scale.html#v=1&scale=dominante&root=C&preset=lin-updown&rhythm=eighths&scope=octave&path=6-1&bpm=72>`: gli stessi percorsi in tutte le tonalità; l’esercizio parte da «Corda 6 · 1».
 
 Confrontala con la maggiore: cambia la settima. Fai sentire la risoluzione di Si♭ e Mi verso un accordo di Fa.
 
@@ -176,7 +176,7 @@ Locria con seconda naturale — Cm7♭5
    :width: 45%
    :class: scale-grid scale-grid-single
 
-:strumento:`Apri nello strumento Scale <scale.html#v=1&scale=eolia-b5&root=C&preset=lin-updown&rhythm=eighths&scope=octave&path=6-1&bpm=72>`: gli stessi percorsi in tutte le tonalità; l’esercizio parte da «Corda 6 · 1».
+:strumento:`Apri nello strumento Scale <scale.html#v=1&scale=locria-con-seconda-naturale&root=C&preset=lin-updown&rhythm=eighths&scope=octave&path=6-1&bpm=72>`: gli stessi percorsi in tutte le tonalità; l’esercizio parte da «Corda 6 · 1».
 
 Mantieni il semidiminuito e confronta Re con Re♭ della locria: la nona cambia, l’arpeggio resta.
 
@@ -286,7 +286,7 @@ Lidia aumentata — Cmaj7(♯5)
    :width: 45%
    :class: scale-grid scale-grid-single
 
-:strumento:`Apri nello strumento Scale <scale.html#v=1&scale=lidia-s5&root=C&preset=lin-updown&rhythm=eighths&scope=octave&path=6-1&bpm=72>`: gli stessi percorsi in tutte le tonalità; l’esercizio parte da «Corda 6 · 1».
+:strumento:`Apri nello strumento Scale <scale.html#v=1&scale=lidia-aumentata&root=C&preset=lin-updown&rhythm=eighths&scope=octave&path=6-1&bpm=72>`: gli stessi percorsi in tutte le tonalità; l’esercizio parte da «Corda 6 · 1».
 
 Confronta Sol♯ con Sol della lidia e fai sentire la triade aumentata Do–Mi–Sol♯.
 
@@ -358,7 +358,7 @@ Misolidia ♭6 — C7(♭13)
    :width: 45%
    :class: scale-grid scale-grid-single
 
-:strumento:`Apri nello strumento Scale <scale.html#v=1&scale=misolidia-b13&root=C&preset=lin-updown&rhythm=eighths&scope=octave&path=6-1&bpm=72>`: gli stessi percorsi in tutte le tonalità; l’esercizio parte da «Corda 6 · 1».
+:strumento:`Apri nello strumento Scale <scale.html#v=1&scale=misolidia-b6&root=C&preset=lin-updown&rhythm=eighths&scope=octave&path=6-1&bpm=72>`: gli stessi percorsi in tutte le tonalità; l’esercizio parte da «Corda 6 · 1».
 
 Confronta La♭ con La della misolidia: la terza resta maggiore, cambia la tredicesima.
 
@@ -394,7 +394,7 @@ Alterata (superlocria) — C7alt
    :width: 45%
    :class: scale-grid scale-grid-single
 
-:strumento:`Apri nello strumento Scale <scale.html#v=1&scale=superlocria&root=C&preset=lin-updown&rhythm=eighths&scope=octave&path=6-1&bpm=72>`: gli stessi percorsi in tutte le tonalità; l’esercizio parte da «Corda 6 · 1».
+:strumento:`Apri nello strumento Scale <scale.html#v=1&scale=alterata&root=C&preset=lin-updown&rhythm=eighths&scope=octave&path=6-1&bpm=72>`: gli stessi percorsi in tutte le tonalità; l’esercizio parte da «Corda 6 · 1».
 
 Le tensioni sono ♭9, ♯9, ♭5 (o ♯11) e ♭13. Prova una alla volta, poi risolvile verso Fmaj7 o Fm; la quinta giusta non appartiene alla collezione.
 
@@ -468,7 +468,7 @@ Lidia dominante — C7(♯11)
    :width: 45%
    :class: scale-grid scale-grid-single
 
-:strumento:`Apri nello strumento Scale <scale.html#v=1&scale=lidia-b7&root=C&preset=lin-updown&rhythm=eighths&scope=octave&path=6-1&bpm=72>`: gli stessi percorsi in tutte le tonalità; l’esercizio parte da «Corda 6 · 1».
+:strumento:`Apri nello strumento Scale <scale.html#v=1&scale=lidia-dominante&root=C&preset=lin-updown&rhythm=eighths&scope=octave&path=6-1&bpm=72>`: gli stessi percorsi in tutte le tonalità; l’esercizio parte da «Corda 6 · 1».
 
 Rispetto alla misolidia cambia solo la quarta: confronta Fa e Fa♯ sullo stesso C7.
 
@@ -506,7 +506,7 @@ Toni interi (esatonale) — C7(♯5)
    :width: 45%
    :class: scale-grid scale-grid-single
 
-:strumento:`Apri nello strumento Scale <scale.html#v=1&scale=esatonale&root=C&preset=lin-updown&rhythm=eighths&scope=octave&path=6-1&bpm=72>`: gli stessi percorsi in tutte le tonalità; l’esercizio parte da «Corda 6 · 1».
+:strumento:`Apri nello strumento Scale <scale.html#v=1&scale=toni-interi&root=C&preset=lin-updown&rhythm=eighths&scope=octave&path=6-1&bpm=72>`: gli stessi percorsi in tutte le tonalità; l’esercizio parte da «Corda 6 · 1».
 
 Tutti i passi sono toni. Isola Do–Mi–Sol♯ e sperimenta la risoluzione di Sol♯ verso La.
 
@@ -578,7 +578,7 @@ Minore naturale (eolia) — Cm7(♭6)
    :width: 45%
    :class: scale-grid scale-grid-single
 
-:strumento:`Apri nello strumento Scale <scale.html#v=1&scale=eolia&root=C&preset=lin-updown&rhythm=eighths&scope=octave&path=6-1&bpm=72>`: gli stessi percorsi in tutte le tonalità; l’esercizio parte da «Corda 6 · 1».
+:strumento:`Apri nello strumento Scale <scale.html#v=1&scale=minore-naturale&root=C&preset=lin-updown&rhythm=eighths&scope=octave&path=6-1&bpm=72>`: gli stessi percorsi in tutte le tonalità; l’esercizio parte da «Corda 6 · 1».
 
 Confronta La♭ con La della dorica. Verifica come suona la sesta minore su un accordo di Cm7.
 

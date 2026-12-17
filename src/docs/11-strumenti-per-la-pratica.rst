@@ -103,24 +103,24 @@ scale, in **Do maggiore** e intorno al **VII tasto**, a 72 o 60 battiti al
 minuto. Gli altri cambiano scala, tonalità o zona della tastiera.
 
 #. :strumento:`Do maggiore, salire e scendere in ottavi
-   <scale.html#v=1&scale=ionica&root=C&preset=lin-updown&rhythm=eighths&scope=position&fret=7&bpm=72>`.
+   <scale.html#v=1&scale=maggiore&root=C&preset=lin-updown&rhythm=eighths&scope=position&fret=7&bpm=72>`.
    Il cambio di direzione senza perdere la pulsazione.
 #. :strumento:`Do maggiore, gruppi di quattro note in ottavi
-   <scale.html#v=1&scale=ionica&root=C&preset=seq-4&rhythm=eighths&scope=position&fret=7&bpm=72>`.
+   <scale.html#v=1&scale=maggiore&root=C&preset=seq-4&rhythm=eighths&scope=position&fret=7&bpm=72>`.
    Ogni gruppo comincia sul tempo: ascolta l'inizio di ciascuno.
 #. :strumento:`Do maggiore, terze diatoniche
-   <scale.html#v=1&scale=ionica&root=C&preset=int-3&rhythm=eighths&scope=position&fret=7&bpm=72>`.
+   <scale.html#v=1&scale=maggiore&root=C&preset=int-3&rhythm=eighths&scope=position&fret=7&bpm=72>`.
    Canta il salto prima di suonarlo.
 #. :strumento:`Do maggiore, terze a direzione alternata
-   <scale.html#v=1&scale=ionica&root=C&preset=alt-3&rhythm=eighths&scope=position&fret=7&bpm=60>`.
+   <scale.html#v=1&scale=maggiore&root=C&preset=alt-3&rhythm=eighths&scope=position&fret=7&bpm=60>`.
    Come lo studio sulle terze a direzione alternata: il disegno cambia verso
    a ogni coppia.
 #. :strumento:`Do maggiore, gruppi di tre in ottavi
-   <scale.html#v=1&scale=ionica&root=C&preset=seq-3&rhythm=eighths&accent=group&scope=position&fret=7&bpm=60>`.
+   <scale.html#v=1&scale=maggiore&root=C&preset=seq-3&rhythm=eighths&accent=group&scope=position&fret=7&bpm=60>`.
    L'accento segue il gruppo e si sposta rispetto al tempo, come negli studi
    sui gruppi di tre e sugli accenti ogni tre note.
 #. :strumento:`Do maggiore, collegare le posizioni
-   <scale.html#v=1&scale=ionica&root=C&preset=lin-updown&rhythm=eighths&scope=chain&bpm=60>`.
+   <scale.html#v=1&scale=maggiore&root=C&preset=lin-updown&rhythm=eighths&scope=chain&bpm=60>`.
    La scala attraversa le diteggiature una dopo l'altra: lo spostamento della
    mano non deve sentirsi.
 #. :strumento:`Re dorico, ottavi swing sulle corde 5 e 4
@@ -147,7 +147,7 @@ minuto. Gli altri cambiano scala, tonalità o zona della tastiera.
    La pentatonica alterata che l'esempio P3 usa su G7: impara la
    diteggiatura prima di metterla nel II–V–I.
 #. :strumento:`Do maggiore, percorso dalla quinta corda partendo dal mignolo
-   <scale.html#v=1&scale=ionica&root=C&preset=lin-updown&rhythm=eighths&scope=octave&path=5-3&bpm=72>`.
+   <scale.html#v=1&scale=maggiore&root=C&preset=lin-updown&rhythm=eighths&scope=octave&path=5-3&bpm=72>`.
    È la terza griglia «Corda 5» della scheda :ref:`scala-maggiore`. Cambia
    tonica in **Impostazioni**: il percorso si sposta con la fondamentale.
 #. :strumento:`Sol pentatonica dominante, percorso dalla sesta corda

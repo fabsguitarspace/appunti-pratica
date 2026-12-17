@@ -89,17 +89,17 @@ GROUPS = {'fondamentali': FUNDAMENTALS, 'pentatoniche': PENTATONICS, 'blues': (B
 
 # Volume slug -> slug of the same collection in the Scale tool (Link.slug of its name).
 TOOL_IDS = {
-    'maggiore': 'ionica', 'misolidia': 'misolidia', 'dorica': 'dorica', 'locria': 'locria',
-    'locria-n2': 'eolia-b5', 'diminuita-ts': 'diminuita-tono-semitono', 'lidia': 'lidia',
-    'lidia-aumentata': 'lidia-s5', 'diminuita-st': 'diminuita-semitono-tono',
-    'misolidia-b6': 'misolidia-b13', 'alterata': 'superlocria', 'frigia-dominante': 'frigia-dominante',
-    'lidia-dominante': 'lidia-b7', 'toni-interi': 'esatonale', 'minore-melodica': 'minore-melodica',
-    'minore-naturale': 'eolia', 'frigia': 'frigia', 'dorica-b2': 'dorica-b2',
+    'maggiore': 'maggiore', 'misolidia': 'dominante', 'dorica': 'dorica', 'locria': 'locria',
+    'locria-n2': 'locria-con-seconda-naturale', 'diminuita-ts': 'diminuita-tono-semitono', 'lidia': 'lidia',
+    'lidia-aumentata': 'lidia-aumentata', 'diminuita-st': 'diminuita-semitono-tono',
+    'misolidia-b6': 'misolidia-b6', 'alterata': 'alterata', 'frigia-dominante': 'frigia-dominante',
+    'lidia-dominante': 'lidia-dominante', 'toni-interi': 'toni-interi', 'minore-melodica': 'minore-melodica',
+    'minore-naturale': 'minore-naturale', 'frigia': 'frigia', 'dorica-b2': 'dorica-b2',
     'pentatonica-maggiore': 'pentatonica-maggiore', 'pentatonica-minore': 'pentatonica-minore',
     'pentatonica-minore-6': 'pentatonica-minore-6', 'pentatonica-dominante': 'pentatonica-dominante',
     'pentatonica-minore-7b5': 'pentatonica-minore-7b5', 'pentatonica-maggiore-b2': 'pentatonica-maggiore-b2',
     'blues': 'scala-blues', 'bebop-dominante': 'bebop-di-dominante', 'bebop-maggiore': 'bebop-maggiore',
-    'bebop-minore': 'bebop-minore', 'bebop-minore-3': 'bebop-minore-3',
+    'bebop-minore': 'bebop-minore-dorica-con-settima-maggiore', 'bebop-minore-3': 'bebop-minore-dorica-con-terza-maggiore',
 }
 
 

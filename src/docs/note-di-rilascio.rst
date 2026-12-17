@@ -10,13 +10,17 @@ Qui trovi che cosa è stato aggiunto o cambiato in ogni versione degli Appunti d
 
 Il capitolo Accordi tratta tutte le famiglie di voicing per chitarra jazz, con gli stessi nomi e le stesse forme dello strumento Accordi.
 
+17 dicembre 2026
+~~~~~~~~~~~~~~~~
+
+- **Griglie di scale e arpeggi:** non riportano più i numeri dei tasti, perché la posizione la definisce la fondamentale. I percorsi dalla quinta corda includono ora la partenza dal mignolo: un percorso che richiederebbe corde a vuoto si suona all'ottava superiore.
+- **Strumenti per la pratica:** gli strumenti Scale e Arpeggi riportano gli stessi percorsi di un'ottava dei capitoli, in qualsiasi tonalità, e hanno un ambito di esercizio «Percorso del volume». Lo strumento Scale comprende ora la pentatonica dominante e permette di scegliere la nota di partenza. Nuovi esercizi pronti: un percorso dalla quinta corda partendo dal mignolo, la pentatonica dominante, la discesa bebop dalla quinta, un percorso di G7.
+
 16 dicembre 2026
 ~~~~~~~~~~~~~~~~
 
 - **Scale:** nuovo atlante intervallare con 18 relazioni scala–accordo, sei pentatoniche e quattro scale bebop, più la scala blues come complemento. Le mappe a un’ottava (13 per le scale fondamentali, blues e bebop, 9 per le pentatoniche) distinguono fondamentale, gradi portanti, colore e cromatismi; gli esercizi musicali conservano spartiti, tablature e audio.
 - **Arpeggi:** le mappe a spartito lasciano il posto alle griglie intervallari del capitolo Scale. Ogni arpeggio ha otto percorsi, due per corda dalla sesta alla terza, con le note guida evidenziate e senza dita prescritte; gli arpeggi di nona salgono fino alla nona. Sotto le griglie c'è un nuovo audio di riferimento, e ogni scheda ha una riga di ascolto. Gli esercizi non cambiano.
-- **Griglie di scale e arpeggi:** non riportano più i numeri dei tasti, perché la posizione la definisce la fondamentale. I percorsi dalla quinta corda includono ora la partenza dal mignolo: un percorso che richiederebbe corde a vuoto si suona all'ottava superiore.
-- **Strumenti per la pratica:** gli strumenti Scale e Arpeggi riportano gli stessi percorsi di un'ottava dei capitoli, in qualsiasi tonalità, e hanno un ambito di esercizio «Percorso del volume». Lo strumento Scale comprende ora la pentatonica dominante e permette di scegliere la nota di partenza. Nuovi esercizi pronti: un percorso dalla quinta corda partendo dal mignolo, la pentatonica dominante, la discesa bebop dalla quinta, un percorso di G7.
 - **Scale, rimandi:** ogni scheda dell'atlante ha ora un'ancora propria e una descrizione delle griglie che riporta la formula. Le pagine Da dove comincio, Strutture melodiche e Pentatoniche rimandano ai percorsi di un'ottava e, per una diteggiatura completa, allo strumento Scale. Il capitolo Strumenti per la pratica spiega come le griglie del capitolo e le diteggiature dello strumento si completano.
 
 12 dicembre 2026

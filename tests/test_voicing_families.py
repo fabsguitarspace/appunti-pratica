@@ -14,7 +14,8 @@ vf = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(vf)
 cm = vf.cm
 SHEETS = {stem: events for stem, title, events in vf.SHEETS}
-TOOL_QUALITY = {'maj7': 'maj7', '6': '6', '7': '7', 'm7': 'm7', 'm7(b5)': 'm7b5', 'maj': 'maj', 'm': 'm'}
+TOOL_QUALITY = {'maj7': 'maj7', '6': '6', '7': '7', 'm7': 'm7', 'm7(b5)': 'm7b5', 'maj': 'maj', 'm': 'm',
+                'dim7': 'dim7'}
 
 
 COLOR = ('ust', 'quartal', 'cluster')
@@ -153,15 +154,14 @@ class VoicingFamiliesTest(unittest.TestCase):
             # Niente corde a vuoto (decisione dell'utente, analisi 024).
             self.assertTrue(all(v['fret'] >= 1 for v in e['voices']))
 
-    @unittest.skipUnless(shutil.which('node') and (TOOLS / 'js/voicings.js').is_file(),
-                         'manca node o ../appunti-strumenti')
-    def test_examples_are_tool_voicings(self):
-        jobs = []
-        for stem, events in SHEETS.items():
-            for e in events:
-                jobs.append(dict(stem=stem, label=e['label'], family=e['family'],
-                                 quality=TOOL_QUALITY[e['quality']], root=cm.parse_root(e['root'])[2],
-                                 shape=[[6 - v['string'], v['fret']] for v in e['voices']]))
+    @staticmethod
+    def job(stem, e, family):
+        return dict(stem=stem, label=e['label'], family=family,
+                    quality=TOOL_QUALITY[e['quality']], root=cm.parse_root(e['root'])[2],
+                    shape=[[6 - v['string'], v['fret']] for v in e['voices']])
+
+    def missing_in_tool(self, jobs):
+        """Examples whose shape is not among the voicings that js/voicings.js generates."""
         script = r"""
 const V = require(process.argv[1] + '/js/voicings.js');
 const C = require(process.argv[1] + '/js/chords.js');
@@ -176,8 +176,38 @@ process.stdout.write(JSON.stringify(missing));
 """
         out = subprocess.run([shutil.which('node'), '-e', script, str(TOOLS)], input=json.dumps(jobs),
                              capture_output=True, text=True, check=True)
-        self.assertEqual(json.loads(out.stdout), [])
+        return json.loads(out.stdout)
 
+    @unittest.skipUnless(shutil.which('node') and (TOOLS / 'js/voicings.js').is_file(),
+                         'manca node o ../appunti-strumenti')
+    def test_examples_are_tool_voicings(self):
+        jobs = [self.job(stem, e, e['family']) for stem, events in SHEETS.items() for e in events]
+        self.assertEqual(self.missing_in_tool(jobs), [])
+
+    @unittest.skipUnless(shutil.which('node') and (TOOLS / 'js/voicings.js').is_file(),
+                         'manca node o ../appunti-strumenti')
+    def test_chord_melody_examples_are_tool_voicings(self):
+        """Drop 2, drop 3 e tre voci della sezione chord melody (analisi 026): stesse forme dello
+        strumento Accordi, famiglie drop2, drop3 e trio («Tre voci», ADR 0018)."""
+        jobs = []
+        for stem, title, events in cm.SHEETS:
+            for e in events:
+                if e['kind'] != 'chord':
+                    continue
+                strings = [v['string'] for v in e['voices']]
+                if stem == 'cm-arrangiamento' and len(strings) == 4:
+                    continue  # quattro voci con una tensione (A7(♭9), G7(♭13)…): fuori dalle famiglie
+                if len(strings) == 3:
+                    family = 'trio'
+                elif strings == [4, 3, 2, 1]:
+                    family = 'drop2'
+                elif strings in ([6, 4, 3, 2], [5, 3, 2, 1]):
+                    family = 'drop3'
+                else:
+                    self.fail(f'{stem} {e["label"]}: corde {strings} fuori dalle famiglie')
+                jobs.append(self.job(stem, e, family))
+        self.assertGreater(len(jobs), 40)
+        self.assertEqual(self.missing_in_tool(jobs), [])
 
 if __name__ == '__main__':
     unittest.main()

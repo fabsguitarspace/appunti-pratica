@@ -179,5 +179,7 @@ Le note alte tengono la loro durata mentre il basso continua? Il canto rimane pi
 
 Prepara quattro battute di una progressione con un basso semplice e una melodia cantabile. Scrivi prima le due linee separate, controlla la compatibilità delle corde, poi inserisci soltanto le voci interne indispensabili.
 
+Per altre griglie e tonalità usa lo strumento :ref:`Chord melody <strumenti-chord-melody>`: genera una melodia e la armonizza con basso, nota guida e canto. Con **Suona tu** resta il solo basso: armonizza tu la melodia, poi confronta con la versione completa.
+
 Per passare a un altro linguaggio, torna a :doc:`../10-percorsi-autore` e
 scegli un percorso che cambi una sola dimensione del tuo studio attuale.

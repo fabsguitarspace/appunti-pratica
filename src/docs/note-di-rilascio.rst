@@ -18,6 +18,8 @@ Il capitolo Accordi tratta tutte le famiglie di voicing per chitarra jazz, con g
 - **Scale e Arpeggi, link allo strumento:** ogni scheda ha il link «Apri nello strumento», che apre la stessa collezione nello strumento Scale o Arpeggi, in Do, su un percorso del capitolo: il primo per le scale, quello dell’audio per gli arpeggi. Da lì puoi cambiare tonalità e percorso.
 - **Strumento Scale, nomi:** le scale del capitolo Scale hanno nello strumento lo stesso nome del libro, per esempio Alterata invece di Superlocria e Lidia dominante invece di Lidia ♭7. I nomi alternativi compaiono sotto il titolo; i link già salvati continuano a funzionare.
 - **Strumenti per la pratica, scale di dominante:** quattro nuovi esercizi pronti su G7, con le scale dominante, lidia dominante, alterata (sullo stesso percorso dalla sesta corda) e diminuita semitono-tono in terze.
+- **Strumenti per la pratica, chord melody:** nuova sezione :ref:`strumenti-chord-melody` con dieci esercizi pronti: note al canto in drop 2 e drop 3, la stessa nota al canto su cinque accordi, il quiz, il «Come studiare» in tre passi, tre voci sul II–V–I, nota comune sul blues e «Suona tu» sull’AABA. Lo strumento Accordi ha undici famiglie, con «Tre voci».
+- **Accordi:** la tabella delle famiglie ha la riga «Tre voci»; la sezione :ref:`chord-melody-voicings` e il percorso Joe Pass rimandano allo strumento Chord melody.
 
 16 dicembre 2026
 ~~~~~~~~~~~~~~~~

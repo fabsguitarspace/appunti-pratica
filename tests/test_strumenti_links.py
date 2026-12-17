@@ -1,7 +1,7 @@
 """Deep link verso gli Strumenti per la pratica (ADR 0005).
 
 Controlla i link :strumento:`testo <pagina#v=1&...>` di tutti i capitoli (Scale, Arpeggi, Accordi,
-Progressioni e Ritmi), compresi gli include generati delle schede di Scale e Arpeggi:
+Progressioni, Ritmi e Chord melody), compresi gli include generati delle schede di Scale e Arpeggi:
 - pagina esistente fra quelle pubblicate, frammento versionato `v=1`;
 - se il repository ../appunti-strumenti è presente e Node è installato, ogni parametro
   è riconosciuto dallo strumento: js/link.js lo decodifica e lo riscrive uguale, la scala
@@ -21,7 +21,8 @@ from urllib.parse import unquote
 ROOT = Path(__file__).resolve().parents[1]
 DOCS = ROOT / 'src/docs'
 TOOLS = ROOT.parent / 'appunti-strumenti'
-PAGES = {'index.html', 'scale.html', 'arpeggi.html', 'accordi.html', 'progressioni.html', 'ritmi.html'}
+PAGES = {'index.html', 'scale.html', 'arpeggi.html', 'accordi.html', 'progressioni.html', 'ritmi.html',
+         'chord-melody.html'}
 ROLE = re.compile(r':strumento:`[^`<]*<([^>]+)>`', re.S)
 
 links = []
@@ -62,6 +63,8 @@ const B = require(tools + '/js/exercises/bass.js');
 const R = require(tools + '/js/rhythms.js');
 const RL = require(tools + '/js/exercises/rhythmline.js');
 const A = require(tools + '/js/atlas-data.js');
+const M = require(tools + '/js/melodies.js'); globalThis.Melodies = M;
+const H = require(tools + '/js/exercises/harmonize.js');
 // Impostazioni predefinite del pannello di Ritmi (js/rhythmpractice.js, defaults).
 const RHYTHM_DEFAULTS = { ...RL.DEFAULTS, metroMode: 'two-four', bpm: 60 };
 const METRO = ['all', 'two-four', 'one-three', 'downbeat', 'three', 'four', 'and-two-four'];
@@ -202,6 +205,40 @@ for (const [name, page, params] of JSON.parse(require('fs').readFileSync(0, 'utf
     if (item && params.key && !errors.length) {
       const ex = RL.build(item, L.parseNote(params.key), s);
       if (ex.error || !RL.lineEvents(ex).length) errors.push('esercizio vuoto: ' + (ex.error || 'nessun attacco'));
+    }
+  }
+  if (page === 'chord-melody.html') {
+    // Impostazioni predefinite del pannello (js/cmpractice.js, defaults); ADR 0018.
+    const CM = { ...H.DEFAULTS, ex: 'line', cex: 'tops', bpm: 60 };
+    const prog = params.prog && PS.catalog().find((x) => x.id === params.prog);
+    const q = params.chord && C.catalog().find((x) => x.id === params.chord);
+    if (params.prog && !prog) errors.push('griglia sconosciuta ' + params.prog);
+    if (params.chord && !q) errors.push('accordo sconosciuto ' + params.chord);
+    if (!!params.prog === !!params.chord) errors.push('serve prog oppure chord');
+    if (!params.key || !L.parseNote(params.key)) errors.push('tonalità mancante o non valida ' + params.key);
+    const material = params.chord ? 'chord' : 'prog';
+    const ex = H.exercise(params.ex || (material === 'chord' ? CM.cex : CM.ex));
+    if (!ex || ex.on !== material) errors.push('esercizio ' + params.ex + ' non vale con ' + material);
+    if (params.line && !M.line(params.line)) errors.push('linea sconosciuta ' + params.line);
+    if (params.cell && params.cell !== 'vary' && !M.cell(params.cell)) errors.push('cella sconosciuta ' + params.cell);
+    if (params.fam && !H.FAMILIES.includes(params.fam)) errors.push('famiglia sconosciuta ' + params.fam);
+    if (params.attack && !H.ATTACKS.some(([id]) => id === params.attack)) errors.push('attacco sconosciuto ' + params.attack);
+    if (params.study && !H.STUDY.some(([id]) => id === params.study)) errors.push('studio sconosciuto ' + params.study);
+    if (params.bpm && !(+params.bpm >= 30 && +params.bpm <= 300)) errors.push('bpm fuori da 30–300');
+    const s = { ...CM, ...L.decodeChordMelodyExercise(params), material };
+    if (material === 'prog' && s.ex === 'trio') s.family = 'trio';
+    const back = L.encodeChordMelodyExercise(s);
+    for (const [k, v] of Object.entries(params)) {
+      if (['v', 'prog', 'chord', 'key'].includes(k)) continue;
+      if (String(back[k]) !== v) errors.push(k + '=' + v + ' ignorato (diventa ' + back[k] + ')');
+    }
+    if (!errors.length) {
+      const key = L.parseNote(params.key);
+      const r = material === 'prog' ? H.build(PG.realize(prog, { key }), s)
+        : s.cex === 'same-top' ? H.sameTop(key, s)
+        : s.cex === 'quiz-top' ? H.quiz(q, key, s) : H.tops(q, key, s);
+      if (r.error || !r.events.length) errors.push('esercizio vuoto: ' + (r.error || 'nessun evento'));
+      else if (r.unharmonized && r.unharmonized.length) errors.push('note della melodia senza forma: ' + r.unharmonized.length);
     }
   }
   if (errors.length) out.push(name + ': ' + JSON.stringify(params) + ' → ' + errors.join('; '));

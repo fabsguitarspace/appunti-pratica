@@ -150,6 +150,11 @@ Un **voicing** è il modo di disporre le note di un accordo sulla tastiera: qual
      - 5–4–3–2, 4–3–2–1
      - accompagnare con il bassista
      - :ref:`voicing-senza-fondamentale`
+   * - Tre voci
+     - fondamentale al basso, una nota guida nel mezzo, la melodia in cima
+     - 5–3–2, 6–3–2, 5–3–1, 6–5–1
+     - chord melody, chitarra sola
+     - :ref:`chord-melody-voicings`
    * - Per nota al canto
      - si sceglie prima la nota più acuta, poi le voci sotto
      - canto sulla 1ª o 2ª corda
@@ -171,7 +176,7 @@ Un **voicing** è il modo di disporre le note di un accordo sulla tastiera: qual
      - ballad, accordi lunghi
      - :ref:`voicing-cluster`
 
-Le convenzioni sono le stesse per tutte le famiglie: **niente corde a vuoto**, **nessuna tensione al basso** (nona, undicesima e tredicesima stanno sopra) e forme **trasportabili** lungo il manico. Lo strumento :ref:`Accordi <strumenti-accordi>` usa gli stessi nomi e le stesse corde: ogni forma degli esempi di questa pagina si ritrova fra quelle che lo strumento genera.
+Le convenzioni sono le stesse per tutte le famiglie: **niente corde a vuoto**, **nessuna tensione al basso** (nona, undicesima e tredicesima stanno sopra) e forme **trasportabili** lungo il manico. Lo strumento :ref:`Accordi <strumenti-accordi>` usa gli stessi nomi e le stesse corde: ogni forma degli esempi di questa pagina si ritrova fra quelle che lo strumento genera; le tre voci del chord melody sono la famiglia «Tre voci». Lo strumento :ref:`Chord melody <strumenti-chord-melody>` usa le stesse forme sotto una melodia.
 
 .. _shell-voicings:
 
@@ -1866,6 +1871,8 @@ L’ultimo esempio è un piccolo arrangiamento originale sulla progressione **Cm
 **Come studiare.** Prima suona la sola melodia, cantandola. Poi aggiungi soltanto i bassi sui tempi forti. Infine completa gli accordi. Quando l’arrangiamento scorre, prova a riarmonizzare una battuta usando un drop 2 o un diminuito di passaggio al posto della forma a tre voci.
 
 **Dal vocabolario al brano.** Per arrangiare un tema: suona la melodia di un lead sheet un’ottava sopra rispetto alla lettura diretta, così che stia sulle prime due corde e lasci spazio sotto di sé; segna le note lunghe e i tempi forti, scegli per ognuna una delle famiglie di questa sezione e lascia sole le note di passaggio. Poi controlla una cosa sola: la melodia si sente sempre?
+
+Per esercitarti in tutte le tonalità usa lo strumento :ref:`Chord melody <strumenti-chord-melody>`: genera una melodia su una delle griglie del capitolo :doc:`7-progressioni` e la armonizza con drop 2, drop 3 o tre voci, con gli stessi passi di studio (solo melodia, melodia e basso, completo); per le note al canto di un accordo e la **Verifica** ha esercizi propri.
 
 Per approfondire: il lavoro di Joe Pass (*Virtuoso*, 1973) e di Ted Greene (*Chord Chemistry*, 1971) resta il riferimento storico per i voicing di chitarra sola; il percorso :ref:`autore-pass` lavora su basso, canto e voci interne con esercizi originali.
 

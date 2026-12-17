@@ -3,8 +3,12 @@
 - Data: 25 novembre 2026.
 - Stato: decisa con l'utente il 25 novembre 2026 (sotto, «Raccomandazione»); passo 1 (rilascio 1a
   dello strumento) attuato e pubblicato il 25 novembre 2026 in appunti-strumenti (note di rilascio
-  di quella data); passi 2–4 da fare. Il volume non cita ancora lo strumento (capitolo 11 e
-  rimandi dal capitolo 6 da fare).
+  di quella data); passo 4 (volume) attuato il
+  17 dicembre 2026 per il rilascio 1a e pubblicato lo stesso giorno: sezione del capitolo 11 con
+  dieci esercizi pronti, riga «Tre voci» nella tabella del capitolo 6, rimandi dal capitolo 6 e dal
+  percorso Joe Pass, link verificati da `test_strumenti_links`, forme di drop 2, drop 3 e tre voci
+  degli esempi `cm-*` verificate contro lo strumento da `test_voicing_families`. Restano i passi 2
+  (ascolto dell'utente) e 3 (rilascio 1b), poi l'aggiornamento del volume per il rilascio 1b.
 - Ambito e richiesta: l'utente chiede di valutare una sezione nuova in Strumenti dedicata al chord
   melody, con esercizi mirati. Ambito: appunti-strumenti (strumento nuovo,
   [ADR 0018](../../../appunti-strumenti/Docs/ADR-0018-strumento-chord-melody.md)), Pratica

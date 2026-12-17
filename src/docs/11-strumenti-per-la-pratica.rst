@@ -31,8 +31,8 @@ Prima di iniziare
   chitarra o piano elettrico.
 - **Tastiera del computer.** Con il pannello Esercizi aperto, Spazio avvia e
   ferma e le frecce sinistra e destra cambiano il tempo di 5 BPM; Invio estrae
-  un'altra scala, un altro arpeggio, un altro accordo, un'altra progressione o
-  un'altra figura ritmica.
+  un'altra scala, un altro arpeggio, un altro accordo, un'altra progressione,
+  un'altra figura ritmica o un altro materiale del chord melody.
 - **Tema.** I link di questa pagina aprono lo strumento in una nuova scheda con
   lo stesso tema chiaro o scuro del volume.
 - **Materiale generato.** Gli esercizi sono prodotti da regole, non scritti e
@@ -285,7 +285,7 @@ Accordi
 
 Lo strumento **Accordi** estrae un accordo fra le stesse 19 sonorità dello
 strumento Arpeggi, in una delle dodici tonalità, e ne mostra i **voicing** in
-dieci famiglie, ciascuna con diagramma e corde usate:
+undici famiglie, ciascuna con diagramma e corde usate:
 
 - **Shell**: fondamentale, terza e settima sulle corde 6–4–3 o 5–4–3, come
   nella sezione sugli shell voicing del capitolo :doc:`6-accordi`;
@@ -301,7 +301,10 @@ dieci famiglie, ciascuna con diagramma e corde usate:
   tensioni di ogni accordo, come nelle sezioni :ref:`strutture-superiori`,
   :ref:`voicing-quarte` e :ref:`voicing-cluster`. Con le strutture superiori
   l'opzione **Tensioni alterate** aggiunge sui dominanti le triadi di VI, ♭VI
-  e ♭V.
+  e ♭V;
+- **Tre voci**: fondamentale al basso sulla sesta o sulla quinta corda, una
+  nota guida nel mezzo e la nota al canto sulla seconda o sulla prima corda,
+  come nella sezione :ref:`chord-melody-voicings`.
 
 Tutte le forme stanno entro cinque tasti, senza corde a vuoto, e non mettono
 estensioni al basso. Il pannello **Esercizi** suona una sequenza di accordi:
@@ -624,3 +627,95 @@ casuale** ne estrae un'altra.
 
 Per un'altra figura o tonalità scegli famiglie e tonalità in **Impostazioni**
 ed estrai di nuovo: le impostazioni dell'esercizio restano le stesse.
+
+.. _strumenti-chord-melody:
+
+Chord melody
+------------
+
+Lo strumento **Chord melody** accompagna la sezione
+:ref:`chord-melody-voicings` del capitolo :doc:`6-accordi`: la melodia sta in
+cima, le voci sotto si adattano. Estrae un **materiale** in una delle dodici
+tonalità: una delle quattordici griglie dello strumento Progressioni, oppure un
+accordo di settima, di sesta o di nona per gli esercizi sulla nota al canto. Il
+pannello **Esercizi** ha questi assi:
+
+- **Cosa**: sulle griglie la melodia generata, armonizzata con una famiglia
+  oppure con le sole tre voci: **nota comune** (la stessa nota finché l'accordo
+  la contiene), **note guida** (terze e settime con il movimento minimo) o
+  **toni dell'accordo**, con il suo ritmo, una cella per battuta fissa o
+  variata. Sull'accordo: le disposizioni con le note al canto in salita, la
+  stessa nota al canto su maj7, 6, 7, m7 e m7♭5 (la **Verifica** del capitolo)
+  e un quiz che mostra qualità e nota al canto prima della forma;
+- **Come**: l'attacco, con pennata, simultaneo oppure **prima la melodia**,
+  con le voci sotto un ottavo dopo;
+- **Dove**: famiglia (drop 2 sulle corde 4–3–2–1, drop 3, tre voci), corda
+  della melodia (prima, seconda o entrambe) e zona della tastiera;
+- **Studio**: il «Come studiare» del capitolo in quattro passi: solo melodia,
+  melodia e basso, completo, e **Suona tu**, con il solo basso e il metronomo.
+
+La melodia suona più forte delle voci sotto e ha un volume proprio. Le note
+che cadono sui tempi deboli e durano poco restano sole, senza accordo. Le
+forme sono le stesse dello strumento :ref:`Accordi <strumenti-accordi>`, dove le
+tre voci sono la famiglia «Tre voci».
+
+.. only:: html
+
+   .. container:: strumenti-apri
+
+      :strumento:`Apri lo strumento Chord melody <chord-melody.html>`
+
+.. only:: not html
+
+   Indirizzo: https://fabsguitarspace.github.io/appunti-strumenti/chord-melody.html
+
+Esercizi pronti sul chord melody
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+I primi esercizi riprendono gli esempi del capitolo, in **Do** e a 60 battiti
+al minuto. Gli altri armonizzano melodie generate sulle griglie del capitolo
+:doc:`7-progressioni`.
+
+#. :strumento:`Cmaj7 in drop 2, note al canto in salita
+   <chord-melody.html#v=1&chord=maj7&key=C&ex=tops&fam=drop2&string=1&bpm=60>`.
+   Come l'esempio sulle corde 4–3–2–1: ogni voce sale alla nota successiva
+   dell'accordo. Canta la nota al canto prima di suonare la forma.
+#. :strumento:`C7 in drop 3, note al canto sulla prima e sulla seconda corda
+   <chord-melody.html#v=1&chord=7&key=C&ex=tops&fam=drop3&string=12&bpm=60>`.
+   Il basso scende sulla sesta o sulla quinta corda; fra il basso e le altre
+   voci resta una corda muta.
+#. :strumento:`Stessa nota al canto su cinque accordi
+   <chord-melody.html#v=1&chord=maj7&key=C&ex=same-top&fam=drop2&string=1&bpm=60>`.
+   La **Verifica** del capitolo: la nota in cima resta, cambia l'accordo sotto.
+   Ascolta che cosa diventa la stessa nota in ciascuno.
+#. :strumento:`Quiz: trova la forma
+   <chord-melody.html#v=1&chord=m7&key=F&ex=quiz-top&seed=3&fam=drop2&string=1&bpm=60>`.
+   Leggi qualità e nota al canto, trova la forma sulla tastiera, poi mostra la
+   soluzione. Il pulsante **Nuova domanda** cambia nota.
+#. Prima la melodia, poi il basso, poi gli accordi, sulle note guida del
+   II–V–I in Do:
+   :strumento:`solo melodia
+   <chord-melody.html#v=1&prog=ii-v-i&key=C&ex=line&line=guide&cell=whole&fam=drop2&string=1&attack=melody&study=melody&bpm=60>`,
+   :strumento:`melodia e basso
+   <chord-melody.html#v=1&prog=ii-v-i&key=C&ex=line&line=guide&cell=whole&fam=drop2&string=1&attack=melody&study=bass&bpm=60>`,
+   :strumento:`completo
+   <chord-melody.html#v=1&prog=ii-v-i&key=C&ex=line&line=guide&cell=whole&fam=drop2&string=1&attack=melody&study=full&bpm=60>`.
+   Il «Come studiare» della sezione in tre link: canta la melodia, aggiungi i
+   bassi sui tempi forti, poi completa.
+#. :strumento:`Tre voci sul II–V–I in Fa
+   <chord-melody.html#v=1&prog=ii-v-i&key=F&ex=trio&line=guide&cell=whole&fam=trio&string=2&attack=melody&study=full&bpm=60>`.
+   Basso, nota guida e melodia, come nell'esempio a tre voci: la melodia sta
+   sulla seconda corda e la nota guida nel mezzo.
+#. :strumento:`Nota comune sul blues in Fa, charleston
+   <chord-melody.html#v=1&prog=blues&key=F&ex=line&line=common&cell=charleston&fam=drop3&string=12&attack=strum&study=full&bpm=72>`.
+   La stessa nota resta in cima finché l'accordo la contiene: le voci sotto
+   cambiano, il canto no.
+#. :strumento:`Toni dell'accordo sull'AABA, suona tu
+   <chord-melody.html#v=1&prog=aaba&key=C&ex=line&line=tones&cell=vary&seed=4&fam=drop2&string=12&attack=strum&study=play&bpm=60>`.
+   Lo strumento lascia il basso e il metronomo: armonizza tu la melodia della
+   griglia, poi passa a **Completo** per confrontare. Il pulsante **Nuova
+   variante** cambia il ritmo della melodia.
+
+Per un altro materiale o un'altra tonalità scegli famiglie e tonalità in
+**Impostazioni** ed estrai di nuovo: le impostazioni dell'esercizio restano le
+stesse.

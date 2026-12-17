@@ -60,6 +60,7 @@ const PC = require(tools + '/js/exercises/progcomp.js');
 const B = require(tools + '/js/exercises/bass.js');
 const R = require(tools + '/js/rhythms.js');
 const RL = require(tools + '/js/exercises/rhythmline.js');
+const A = require(tools + '/js/atlas-data.js');
 // Impostazioni predefinite del pannello di Ritmi (js/rhythmpractice.js, defaults).
 const RHYTHM_DEFAULTS = { ...RL.DEFAULTS, metroMode: 'two-four', bpm: 60 };
 const METRO = ['all', 'two-four', 'one-three', 'downbeat', 'three', 'four', 'and-two-four'];
@@ -82,6 +83,18 @@ function roundTrip(params, cat, errors) {
     if (String(back[k]) !== v) errors.push(k + '=' + v + ' ignorato (diventa ' + back[k] + ')');
   }
 }
+/** Scale e Arpeggi: partenza e percorso del volume (ADR 0019 di appunti-strumenti). */
+function singleNote(params, notes, atlas, errors) {
+  if (params.start && (params.ext === 'full' || params.scope === 'chain' || params.scope === 'octave')) {
+    errors.push('start ignorato con ext=full, scope=chain o scope=octave');
+  }
+  if (notes && params.start && +params.start > notes) errors.push('start oltre le note della collezione');
+  if (params.path && params.scope !== 'octave') errors.push('path vale solo con scope=octave');
+  if (params.scope === 'octave') {
+    if (!atlas) errors.push('nessun percorso del volume per questa collezione');
+    else if (params.path && !atlas.paths.some((x) => `${x.string}-${x.n}` === params.path)) errors.push('percorso inesistente ' + params.path);
+  }
+}
 const out = [];
 for (const [name, page, params] of JSON.parse(require('fs').readFileSync(0, 'utf8'))) {
   const errors = [];
@@ -89,7 +102,8 @@ for (const [name, page, params] of JSON.parse(require('fs').readFileSync(0, 'utf
     if (params.scale && !slugs.has(params.scale)) errors.push('scala sconosciuta ' + params.scale);
     if (params.root && !L.parseNote(params.root)) errors.push('tonica non valida ' + params.root);
     if (!!params.scale !== !!params.root) errors.push('scale e root vanno insieme');
-    if (params.start) errors.push('start vale solo negli arpeggi');
+    const sc = T.catalog().find((s) => L.slug(s.name) === params.scale);
+    singleNote(params, sc && sc.degrees.length, A.scale[params.scale], errors);
     // link.js lascia passare gli id; il pannello li scarterebbe se non sono nei cataloghi.
     roundTrip(params, P, errors);
   }
@@ -97,7 +111,8 @@ for (const [name, page, params] of JSON.parse(require('fs').readFileSync(0, 'utf
     if (params.chord && !chords.has(params.chord)) errors.push('arpeggio sconosciuto ' + params.chord);
     if (params.root && !L.parseNote(params.root)) errors.push('fondamentale non valida ' + params.root);
     if (!!params.chord !== !!params.root) errors.push('chord e root vanno insieme');
-    if (params.start && (params.ext === 'full' || params.scope === 'chain')) errors.push('start ignorato con ext=full o scope=chain');
+    const q = C.catalog().find((x) => x.id === params.chord);
+    singleNote(params, q && C.semitones(q).length, A.arpeggi[params.chord], errors);
     roundTrip(params, P.ARPEGGI, errors);
   }
   if (page === 'accordi.html') {

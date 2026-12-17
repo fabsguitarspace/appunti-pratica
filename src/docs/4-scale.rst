@@ -11,7 +11,7 @@ Nel volume di `Teoria <https://appunti-di-teoria-e-armonia-per-chitarra-jazz.rea
 
 .. rubric:: Come leggere le mappe
 
-Tutte le griglie utilizzano Do come fondamentale della collezione e l'accordatura standard, con la prima corda (Mi acuto) in alto e la sesta (Mi grave) in basso. I numeri sopra le colonne sono i tasti reali. Le scale fondamentali, le bebop e la scala blues sono rappresentate da tredici percorsi ascendenti di una sola ottava (tutti i gradi, dalla fondamentale alla fondamentale superiore): tre per ciascuna delle corde dalla sesta alla terza e uno sulla seconda. Le pentatoniche, con meno note per ottava, propongono nove percorsi: due per ciascuna delle corde dalla sesta alla terza e uno sulla seconda. Le corde a vuoto non sono utilizzate; i percorsi sono trasportabili.
+Tutte le griglie utilizzano Do come fondamentale della collezione e l'accordatura standard, con la prima corda (Mi acuto) in alto e la sesta (Mi grave) in basso. Le griglie non riportano i numeri dei tasti: la posizione la definisce la fondamentale (il quadrato) sulla corda di partenza. Le scale fondamentali, le bebop e la scala blues sono rappresentate da tredici percorsi ascendenti di una sola ottava (tutti i gradi, dalla fondamentale alla fondamentale superiore): tre per ciascuna delle corde dalla sesta alla terza e uno sulla seconda. Le pentatoniche, con meno note per ottava, propongono nove percorsi: due per ciascuna delle corde dalla sesta alla terza e uno sulla seconda. Le corde a vuoto non sono utilizzate: un percorso che le richiederebbe, per esempio partendo dal mignolo, si suona all'ottava superiore. Così ogni percorso si trasporta in qualsiasi tonalità.
 
 - **Quadrato pieno:** fondamentale della collezione (1).
 - **Ovale pieno:** altri gradi portanti dell'accordo di riferimento, in genere terza (o quarta sospesa), quinta e settima o sesta. Le tensioni esplicite restano distinguibili come gradi di colore. Nei casi di sovrapposizione la fondamentale della collezione e quella dell’accordo possono essere diverse. I gradi 2, 4 e 6 corrispondono rispettivamente a 9, 11 e 13 quando sono intesi come estensioni dell’accordo.
@@ -28,7 +28,7 @@ Il numero nel simbolo indica l'intervallo, non il dito. Le griglie descrivono pe
 #. Collega due zone, cambia direzione e ritmo; solo dopo estendi a due ottave e oltre. Per l'estensione oltre l'ottava usa lo strumento :ref:`Scale <strumenti-scale>`, che genera due o tre ottave o l'intera tastiera.
 #. Trasporta su un'altra fondamentale, seguendo il ciclo delle quarte oppure mantenendo la mano nella stessa zona e cambiando le note.
 
-Gli esercizi con pentagramma, tablatura e ascolto rimangono il materiale per trasformare queste mappe in musica. Lo strumento :ref:`Scale <strumenti-scale>` contiene tutte le collezioni del capitolo tranne la pentatonica dominante: usalo per portarle in altre tonalità, oltre l'ottava e in diteggiature complete. Alcune vi compaiono con un altro nome, per esempio la lidia aumentata come Lidia ♯5 e la lidia dominante come Lidia ♭7.
+Gli esercizi con pentagramma, tablatura e ascolto rimangono il materiale per trasformare queste mappe in musica. Lo strumento :ref:`Scale <strumenti-scale>` contiene tutte le collezioni del capitolo e ne riporta i percorsi di un'ottava in qualsiasi tonalità: usalo anche per andare oltre l'ottava e per le diteggiature complete. Alcune vi compaiono con un altro nome, per esempio la lidia aumentata come Lidia ♯5 e la lidia dominante come Lidia ♭7.
 
 .. _scale-fondamentali:
 
@@ -558,7 +558,7 @@ Con dieci minuti a disposizione, puoi dedicare due minuti a cantare e suonare un
 
 Nel quaderno di bordo annota la scala, la tonalità, il vincolo scelto e una sola osservazione concreta: «accelero quando scendo», «non sento ancora il salto», «riesco a ripetere la frase». La sessione successiva può partire da quella osservazione.
 
-Per generare altre varianti di questi esercizi in tutte le tonalità, con audio e tablatura, usa lo strumento :ref:`Scale <strumenti-scale>` degli Strumenti per la pratica. Contiene tutte le scale del capitolo tranne la pentatonica dominante.
+Per generare altre varianti di questi esercizi in tutte le tonalità, con audio e tablatura, usa lo strumento :ref:`Scale <strumenti-scale>` degli Strumenti per la pratica. Contiene tutte le scale del capitolo, con gli stessi percorsi di un'ottava delle griglie.
 
 .. _pentatoniche-scala-blues-e-scale-bebop:
 

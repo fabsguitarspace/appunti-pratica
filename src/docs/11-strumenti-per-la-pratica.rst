@@ -54,7 +54,7 @@ nello strumento salva la tua variante come link da riaprire o condividere.
 Scale
 -----
 
-Lo strumento **Scale** estrae una scala fra le 45 del catalogo, in una delle
+Lo strumento **Scale** estrae una scala fra le 46 del catalogo, in una delle
 dodici tonalità, e ne mostra gradi, formula, struttura e le diteggiature: a tre
 note per corda, oppure in posizione per le pentatoniche e la scala blues. Oltre
 ai modi e alle scale simmetriche, il catalogo comprende le sette pentatoniche
@@ -62,10 +62,10 @@ della pagina :doc:`pentatoniche`, la scala blues e le scale bebop del capitolo
 :doc:`4-scale`. Il pannello **Esercizi** costruisce l'esercizio su tre assi:
 
 - **Cosa** suonare: lineari, intervalli, sequenze, sequenze intervallari e
-  formule ritmiche, con direzione ed estensione;
+  formule ritmiche, con direzione, estensione e nota di partenza;
 - **Come**: ritmo, swing, accenti, note in levare;
-- **Dove**: tutto il manico, alcune corde, una diteggiatura, una posizione
-  oppure il collegamento delle posizioni.
+- **Dove**: tutto il manico, alcune corde, una diteggiatura, una posizione,
+  il collegamento delle posizioni oppure un percorso del volume.
 
 Lo strumento sceglie corde e tasti alla fine, secondo la zona indicata, e
 mostra il risultato sulla tastiera e in tablatura mentre suona. Accompagna il
@@ -74,12 +74,14 @@ capitolo :doc:`4-scale`, in particolare la sezione Esercizi.
 Capitolo e strumento mostrano la tastiera in due modi complementari. Le
 griglie del capitolo sono percorsi di un'ottava, in Do e senza dita
 prescritte: servono a leggere gli intervalli e il loro rapporto con l'accordo
-di riferimento. Le diteggiature dello strumento, a tre note per corda o in
-posizione, sono forme complete in tutte le tonalità. Quando hai imparato un
-percorso nel capitolo, ritrovalo dentro una diteggiatura dello strumento prima
-di suonarla tutta. Lo strumento non distingue i gradi dell'accordo dagli altri:
-tienili presenti partendo dalle schede del capitolo. La pentatonica dominante
-del capitolo Scale non è ancora nel catalogo dello strumento.
+di riferimento. Lo strumento li riporta nella sezione **Percorsi del volume**,
+in qualsiasi tonalità e con la stessa legenda: gradi portanti pieni, altri
+gradi vuoti, note aggiunte tratteggiate. Nello strumento i diagrammi hanno i
+numeri dei tasti, perché sono in una tonalità precisa. L'ambito **Percorso del
+volume** costruisce l'esercizio sulle sole note di un percorso, indicato come
+nelle didascalie del capitolo («Corda 5 · 3»). Le diteggiature a tre note per
+corda o in posizione sono invece forme complete: quando hai imparato un
+percorso, ritrovalo dentro una di esse prima di suonarla tutta.
 
 .. only:: html
 
@@ -142,6 +144,18 @@ minuto. Gli altri cambiano scala, tonalità o zona della tastiera.
    <scale.html#v=1&scale=pentatonica-maggiore-b2&root=Bb&preset=lin-updown&rhythm=eighths&scope=pattern&pattern=1&bpm=72>`.
    La pentatonica alterata che l'esempio P3 usa su G7: impara la
    diteggiatura prima di metterla nel II–V–I.
+#. :strumento:`Do maggiore, percorso dalla quinta corda partendo dal mignolo
+   <scale.html#v=1&scale=ionica&root=C&preset=lin-updown&rhythm=eighths&scope=octave&path=5-3&bpm=72>`.
+   È la terza griglia «Corda 5» della scheda :ref:`scala-maggiore`. Cambia
+   tonica in **Impostazioni**: il percorso si sposta con la fondamentale.
+#. :strumento:`Sol pentatonica dominante, percorso dalla sesta corda
+   <scale.html#v=1&scale=pentatonica-dominante&root=G&preset=seq-formula&rhythm=eighths&scope=octave&path=6-1&bpm=72>`.
+   La pentatonica di G7 del capitolo Scale, con la formula «passo su, salto
+   su, passo giù» dentro un solo percorso.
+#. :strumento:`Sol bebop di dominante, scendere dalla quinta in ottavi swing
+   <scale.html#v=1&scale=bebop-di-dominante&root=G&preset=lin-down&rhythm=swing&start=5&ext=1&scope=neck&from=1&to=12&bpm=90>`.
+   Partendo da Re sul battere, le note di G7 cadono sui tempi e il Fa♯
+   aggiunto sul levare: è la discesa bebop della scheda :ref:`scala-bebop-dominante`.
 
 Per passare a un'altra tonalità o a un'altra scala scegli tonica e famiglie in
 **Impostazioni** ed estrai una scala nuova: l'esercizio impostato resta lo
@@ -173,7 +187,9 @@ Come per le scale, capitolo e strumento si completano. Le griglie del
 capitolo :doc:`5-arpeggi` mostrano otto percorsi in Do, due per corda dalla
 sesta alla terza, senza dita prescritte e con le note guida evidenziate. Le
 diteggiature in posizione dello strumento coprono più ottave in tutte le
-tonalità: cerca dentro di esse il percorso che hai studiato nel capitolo.
+tonalità. Gli otto percorsi del capitolo sono anche nello strumento, nella
+sezione **Percorsi del volume**, trasportati e con le note guida piene; l'ambito
+**Percorso del volume** li usa come base dell'esercizio.
 
 .. only:: html
 
@@ -230,6 +246,10 @@ cambiano sonorità, tonalità e zona della tastiera.
 #. :strumento:`Si♭7, ottavi swing fino al XII tasto
    <arpeggi.html#v=1&chord=7&root=Bb&preset=rit-swing&ext=2&scope=neck&from=1&to=12&bpm=100>`.
    Una dominante in un'altra tonalità, con lo swing e senza corde a vuoto.
+#. :strumento:`G7, percorso del volume dalla quinta corda partendo dal mignolo
+   <arpeggi.html#v=1&chord=7&root=G&preset=lin-updown&rhythm=eighths&scope=octave&path=5-2&bpm=60>`.
+   La seconda griglia «Corda 5» della scheda :ref:`arpeggio-7`, in Sol:
+   tieni d'occhio la terza e la settima, piene come nel capitolo.
 
 Per altre sonorità e tonalità scegli famiglie e fondamentale in
 **Impostazioni** ed estrai un arpeggio nuovo: l'esercizio impostato resta lo

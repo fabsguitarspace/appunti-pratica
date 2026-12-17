@@ -88,9 +88,11 @@ BEBOPS = (
 GROUPS = {'fondamentali': FUNDAMENTALS, 'pentatoniche': PENTATONICS, 'blues': (BLUES,), 'bebop': BEBOPS}
 
 
-# C on each starting string, avoiding open strings.
+# Lowest C on each starting string. A path never uses open strings: when it would need them
+# (e.g. a pinky start on string 5) it moves up an octave. The grids show no fret numbers.
 TUNING = (64, 59, 55, 50, 45, 40)
 ROOT_FRETS = {6: 8, 5: 3, 4: 10, 3: 5, 2: 1}
+MAX_FRET = 22
 
 
 def span(path):
@@ -99,8 +101,11 @@ def span(path):
 
 
 def candidates(scale, string):
-    """Ascending octave, same or adjacent higher string, never open strings."""
-    root_fret = ROOT_FRETS[string]
+    """Ascending octave, same or adjacent higher string, never open strings.
+
+    Paths are searched an octave up, so the hand may start below the root freely; each path then
+    moves down to the lowest octave that stays clear of the open strings."""
+    root_fret = ROOT_FRETS[string] + 12
     base = TUNING[string - 1] + root_fret
     degrees = list(scale.degrees.items()) + ([(12, '1')] if scale.octave else [])
     result = []
@@ -115,11 +120,12 @@ def candidates(scale, string):
             if st < 1:
                 continue
             fret = base + interval - TUNING[st - 1]
-            if 1 <= fret <= 22:
+            if 1 <= fret:
                 walk(i + 1, path + [(st, fret, degree)])
 
     walk(1, [(string, root_fret, '1')])
-    return result
+    lowest = lambda p: p if min(f for _, f, _ in p) <= 12 else lowest(tuple((s, f - 12, d) for s, f, d in p))
+    return [p for p in map(lowest, result) if max(f for _, f, _ in p) <= MAX_FRET]
 
 
 def same_string_span(path):
@@ -136,7 +142,7 @@ def positions(scale, string):
     if count == 1:
         return (min(pool, key=lambda p: (span(p), same_string_span(p),
                                          max(abs(a[1]-b[1]) for a,b in zip(p,p[1:])), p)),)
-    start_offset = lambda p: ROOT_FRETS[string] - min(f for _,f,_ in p)
+    start_offset = lambda p: p[0][1] - min(f for _,f,_ in p)
     first_notes = lambda p: sum(s == string for s,_,_ in p)
     def score(combo):
         return (-len({start_offset(p) for p in combo}),
@@ -180,9 +186,6 @@ def svg(scale, string):
             y = top + s*dy
             parts.append(f'<text x="{panel_x+16}" y="{y+5}" font-size="15">{s+1}</text>')
             parts.append(f'<path d="M{left} {y}h{columns*dx}" stroke="#888" stroke-width="{1+s*0.13:.2f}"/>')
-        for f in range(columns):
-            x = left + (f+.5)*dx
-            parts.append(f'<text x="{x}" y="{top-19}" font-size="15" font-weight="600">{first+f}</text>')
         for i, (st, fret, degree, kind) in enumerate(markers(scale, path)):
             x = left + (fret-first+.5)*dx
             y = top + (st-1)*dy

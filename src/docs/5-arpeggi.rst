@@ -13,7 +13,7 @@ Lavoreremo su accordi di settima la cui sequenza è pensata per aggiungere una q
 
 .. rubric:: Come leggere le griglie
 
-Le griglie seguono le convenzioni dell'atlante del capitolo :doc:`4-scale`: Do come fondamentale, accordatura standard con la prima corda (Mi acuto) in alto e la sesta in basso, numeri dei tasti reali, nessuna corda a vuoto e nessun dito indicato. Ogni arpeggio ha otto percorsi ascendenti, due per ciascuna delle corde dalla sesta alla terza: parti dal quadrato più grave e sali fino al quadrato dell'ottava superiore. Dalla seconda corda il percorso richiederebbe un'estensione troppo ampia e non è riportato.
+Le griglie seguono le convenzioni dell'atlante del capitolo :doc:`4-scale`: Do come fondamentale, accordatura standard con la prima corda (Mi acuto) in alto e la sesta in basso, nessun numero di tasto (la posizione la definisce la fondamentale), nessuna corda a vuoto (un percorso che le richiederebbe si suona all'ottava superiore) e nessun dito indicato. Ogni arpeggio ha otto percorsi ascendenti, due per ciascuna delle corde dalla sesta alla terza: parti dal quadrato più grave e sali fino al quadrato dell'ottava superiore. Dalla seconda corda il percorso richiederebbe un'estensione troppo ampia e non è riportato.
 
 - **Quadrato pieno:** fondamentale (1).
 - **Ovale pieno:** note guida, cioè la terza e la settima (o la sesta al suo posto). Nel °7 sono piene tutte le note, perché l'accordo è simmetrico.

@@ -1,8 +1,8 @@
 # ADR 0008 — Atlante degli arpeggi e generatore comune delle griglie
 
-- Stato: Proposto
+- Stato: Accettato
 - Data: 2026-12-16
-- Decisore: autore del progetto. Scelte D1–D8 prese il 2026-12-16; l'accettazione si registra all'approvazione dell'attuazione.
+- Decisore: autore del progetto. Scelte D1–D8 prese il 2026-12-16; attuazione approvata e ADR accettato il 2026-12-16.
 - Ambito: Pratica, capitolo 5 (Arpeggi), con riflessi sul capitolo 4 (generatore) e sul capitolo 11; appunti-strumenti solo per i dati esportati (fase 2).
 - Analisi collegata: [028 — Atlante degli arpeggi e percorsi condivisi](../analisi/028-atlante-arpeggi-percorsi-condivisi.md)
 
@@ -35,6 +35,7 @@ Il prototipo del 16 dicembre 2026, che applica le regole dell'atlante delle scal
    - Percorsi: **8 per arpeggio**, due per corda dalla sesta alla terza, nessuno sulla seconda.
    - Gli arpeggi di nona salgono fino alla nona.
    - Nessuna corda a vuoto, tasti da 1 a 22, nessun dito indicato.
+   - D9 (2026-12-16, per scale e arpeggi): nessun numero di tasto nelle griglie, perché la fondamentale definisce la posizione. I percorsi non dipendono dalla posizione della fondamentale sul manico: un percorso che richiederebbe corde a vuoto (per esempio una partenza di mignolo sulla quinta corda) si sposta all'ottava superiore. Cambiano così 40 dei 205 gruppi di percorsi, tutti dalla quinta corda; le altre griglie perdono solo i numeri dei tasti.
 3. **Legenda.** Quadrato = fondamentale; ovale pieno = note guida (3 e 7, oppure 6); ovale vuoto = quinta e nona. Nel °7 tutte le note sono piene, per la simmetria.
 4. **Audio.** Un esempio per arpeggio (salita e discesa), generato da Python in LilyPond secondo l'[ADR 0001](0001-lilypond-diretto-e-generazione-python.md).
 5. **Schede.** Formula, griglie, audio e una riga di ascolto, come nel capitolo 4.

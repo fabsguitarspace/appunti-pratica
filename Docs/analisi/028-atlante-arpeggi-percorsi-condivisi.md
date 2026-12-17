@@ -1,7 +1,7 @@
 # Analisi 028 — Atlante degli arpeggi e percorsi condivisi con gli Strumenti
 
 - Data: 2026-12-16
-- Stato: decisa con l'autore il 16 dicembre 2026 (D1–D8, sezione «Decisioni dell'autore»), dopo il prototipo dei percorsi; [ADR 0008](../adr/0008-atlante-arpeggi-generatore-comune.md) Proposto. Fase 1 attuata il 16 dicembre 2026 sul ramo `atlante-arpeggi`, da approvare; fasi 2 e 3 da fare.
+- Stato: decisa con l'autore il 16 dicembre 2026 (D1–D9, sezione «Decisioni dell'autore»), dopo il prototipo dei percorsi; [ADR 0008](../adr/0008-atlante-arpeggi-generatore-comune.md) Accettato. Fase 1 pubblicata il 16 dicembre 2026. Fasi 2 e 3 attuate il 16 dicembre 2026, da approvare: rami `percorsi-strumenti` (Pratica: `scripts/export_atlas_data.py`, `tests/test_atlas_export.py`, D9, capitolo 11) e `percorsi-volume` (appunti-strumenti, [ADR-0019](../../../appunti-strumenti/Docs/ADR-0019-percorsi-del-volume.md)). Il trasporto negli strumenti segue D9 percorso per percorso, non con uno spostamento unico per corda (punto 7).
 - Ambito e richiesta: l'autore chiede (1) se abbia senso che lo strumento Scale degli Strumenti per la pratica proponga le stesse diteggiature dell'atlante del capitolo Scale, e (2) se il capitolo Arpeggi debba seguire lo stesso schema e approccio. Ambito: Pratica, capitolo 5 (Arpeggi), capitolo 11 (Strumenti per la pratica); il capitolo 4 solo come modello e sorgente; appunti-strumenti (strumenti Scale e Arpeggi). Teoria e Repertorio esclusi.
 - Precedenti: [analisi 027](027-atlante-scale-intervallari.md), [ADR 0007](../adr/0007-atlante-scale-svg.md), revisione del 16 dicembre 2026 (`../../REVISIONE_CAPITOLO_SCALE.md`, livelli B e C).
 
@@ -137,6 +137,7 @@ Percorsi possibili con estensione entro 4 tasti, per corda di partenza (gli este
 | D6 | Ordine attuale delle schede; una riga di ascolto per scheda, come nel capitolo 4 |
 | D7 | Nuovo ADR 0008 in Pratica; ADR-0019 a parte in appunti-strumenti per la fase 3 |
 | D8 | Il generatore di Pratica scrive il file dati direttamente in `../appunti-strumenti/js/`; un test verifica che sia aggiornato |
+| D9 | (Aggiunta all'attuazione delle fasi 2–3.) Griglie senza numeri di tasto; percorsi non vincolati dalle corde a vuoto: se servirebbero, il percorso passa all'ottava superiore. Vale per scale e arpeggi; cambia la quinta corda, dove la fondamentale al terzo tasto impediva le partenze di mignolo |
 
 Le voci seguenti documentano le alternative considerate.
 

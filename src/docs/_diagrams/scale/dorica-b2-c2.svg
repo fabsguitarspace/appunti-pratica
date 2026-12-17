@@ -24,14 +24,6 @@
 <path d="M32 163h346.0" stroke="#888" stroke-width="1.52"/>
 <text x="16" y="195" font-size="15">6</text>
 <path d="M32 190h346.0" stroke="#888" stroke-width="1.65"/>
-<text x="53.625" y="36" font-size="15" font-weight="600">1</text>
-<text x="96.875" y="36" font-size="15" font-weight="600">2</text>
-<text x="140.125" y="36" font-size="15" font-weight="600">3</text>
-<text x="183.375" y="36" font-size="15" font-weight="600">4</text>
-<text x="226.625" y="36" font-size="15" font-weight="600">5</text>
-<text x="269.875" y="36" font-size="15" font-weight="600">6</text>
-<text x="313.125" y="36" font-size="15" font-weight="600">7</text>
-<text x="356.375" y="36" font-size="15" font-weight="600">8</text>
 <g data-string="2" data-fret="1" data-degree="1" data-kind="root" data-order="0"><rect x="41.625" y="70" width="24" height="24" rx="3" fill="#171717"/><text x="53.625" y="87" font-size="15" font-weight="600" fill="white">1</text></g>
 <g data-string="2" data-fret="2" data-degree="b2" data-kind="other" data-order="1"><ellipse cx="96.875" cy="82" rx="15" ry="12" fill="white" stroke="#171717" stroke-width="1.5"/><text x="96.875" y="87" font-size="15" font-weight="600" fill="#171717">♭2</text></g>
 <g data-string="2" data-fret="4" data-degree="b3" data-kind="other" data-order="2"><ellipse cx="183.375" cy="82" rx="15" ry="12" fill="white" stroke="#171717" stroke-width="1.5"/><text x="183.375" y="87" font-size="15" font-weight="600" fill="#171717">♭3</text></g>

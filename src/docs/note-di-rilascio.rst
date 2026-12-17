@@ -17,6 +17,7 @@ Il capitolo Accordi tratta tutte le famiglie di voicing per chitarra jazz, con g
 - **Strumenti per la pratica:** gli strumenti Scale e Arpeggi riportano gli stessi percorsi di un'ottava dei capitoli, in qualsiasi tonalità, e hanno un ambito di esercizio «Percorso del volume». Lo strumento Scale comprende ora la pentatonica dominante e permette di scegliere la nota di partenza. Nuovi esercizi pronti: un percorso dalla quinta corda partendo dal mignolo, la pentatonica dominante, la discesa bebop dalla quinta, un percorso di G7.
 - **Scale e Arpeggi, link allo strumento:** ogni scheda ha il link «Apri nello strumento», che apre la stessa collezione nello strumento Scale o Arpeggi, in Do, su un percorso del capitolo: il primo per le scale, quello dell’audio per gli arpeggi. Da lì puoi cambiare tonalità e percorso.
 - **Strumento Scale, nomi:** le scale del capitolo Scale hanno nello strumento lo stesso nome del libro, per esempio Alterata invece di Superlocria e Lidia dominante invece di Lidia ♭7. I nomi alternativi compaiono sotto il titolo; i link già salvati continuano a funzionare.
+- **Strumenti per la pratica, scale di dominante:** quattro nuovi esercizi pronti su G7, con le scale dominante, lidia dominante, alterata (sullo stesso percorso dalla sesta corda) e diminuita semitono-tono in terze.
 
 16 dicembre 2026
 ~~~~~~~~~~~~~~~~

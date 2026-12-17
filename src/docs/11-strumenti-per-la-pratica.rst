@@ -158,6 +158,26 @@ minuto. Gli altri cambiano scala, tonalità o zona della tastiera.
    <scale.html#v=1&scale=bebop-di-dominante&root=G&preset=lin-down&rhythm=swing&start=5&ext=1&scope=neck&from=1&to=12&bpm=90>`.
    Partendo da Re sul battere, le note di G7 cadono sui tempi e il Fa♯
    aggiunto sul levare: è la discesa bebop della scheda :ref:`scala-bebop-dominante`.
+#. :strumento:`Sol dominante, percorso dalla sesta corda
+   <scale.html#v=1&scale=dominante&root=G&preset=lin-updown&rhythm=eighths&scope=octave&path=6-1&bpm=72>`.
+   Il punto di partenza per le scale di G7 (:ref:`scala-misolidia`): tutte le
+   note sono naturali, Fa è la settima.
+#. :strumento:`Sol lidia dominante, percorso dalla sesta corda
+   <scale.html#v=1&scale=lidia-dominante&root=G&preset=lin-updown&rhythm=eighths&scope=octave&path=6-1&bpm=72>`.
+   Rispetto all'esercizio precedente cambia una sola nota, Do♯ al posto di Do:
+   la quarta aumentata (♯11) non chiede di scendere sulla terza.
+   Scheda :ref:`scala-lidia-dominante`.
+#. :strumento:`Sol alterata, percorso dalla sesta corda
+   <scale.html#v=1&scale=alterata&root=G&preset=lin-updown&rhythm=eighths&scope=octave&path=6-1&bpm=72>`.
+   Restano fondamentale, terza (Si, scritto Do♭) e settima; tutte le altre
+   note sono alterate: ♭9 e ♯9 (La♭, Si♭), ♭5 e ♭13 (Re♭, Mi♭). Suona prima l'arpeggio di G7,
+   poi la scala, e ascolta come le tensioni chiedono di risolvere su Do.
+   Scheda :ref:`scala-alterata`.
+#. :strumento:`Sol diminuita semitono-tono, terze fino al XII tasto
+   <scale.html#v=1&scale=diminuita-semitono-tono&root=G&preset=int-3&rhythm=eighths&scope=neck&from=1&to=12&bpm=60>`.
+   Saltando una nota trovi sempre una terza minore: le terze disegnano due
+   accordi diminuiti intrecciati, Sol–La♯–Do♯–Mi e La♭–Si–Re–Fa. Il secondo
+   è G7(♭9) senza fondamentale. Scheda :ref:`scala-diminuita-st`.
 
 Per passare a un'altra tonalità o a un'altra scala scegli tonica e famiglie in
 **Impostazioni** ed estrai una scala nuova: l'esercizio impostato resta lo

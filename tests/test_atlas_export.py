@@ -51,6 +51,24 @@ class AtlasExportTest(unittest.TestCase):
         self.assertEqual(len(d['arpeggi']), 15)
         self.assertEqual(sorted(v['source'] for v in d['scale'].values()), sorted(export.SCALE_IDS))
 
+    def test_reference_chord(self):
+        """ADR 0021: accordo di riferimento, gradi portanti e note aggiunte di ogni scheda."""
+        for tool_id, e in export.data()['scale'].items():
+            formula = e['formula']
+            self.assertIn(e['chordRoot'], formula, tool_id)
+            self.assertTrue(e['chord'], tool_id)
+            self.assertTrue(e['core'] and set(e['core']) <= set(formula), tool_id)
+            self.assertLessEqual(set(e['passing']), set(formula), tool_id)
+            for p in e['paths']:
+                for _, _, semis, kind in p['notes']:
+                    degree = formula[[grid.semis(d) for d in formula].index(semis % 12)]
+                    want = ('root' if degree == '1' else 'passing' if degree in e['passing']
+                            else 'core' if degree in e['core'] else 'other')
+                    self.assertEqual(kind, want, (tool_id, degree))
+        d = export.data()['scale']
+        self.assertEqual((d['pentatonica-maggiore-b2']['chordRoot'], d['pentatonica-maggiore-b2']['chord']), ('6', '7(♯9)'))
+        self.assertEqual((d['alterata']['chordRoot'], d['alterata']['chord']), ('1', '7alt'))
+
     def test_paths_match_tool_catalogs(self):
         node = shutil.which('node')
         if not node:

@@ -19,7 +19,7 @@ Le griglie seguono le convenzioni dell'atlante del capitolo :doc:`4-scale`: Do c
 - **Ovale pieno:** note guida, cioè la terza e la settima (o la sesta al suo posto). Nel °7 sono piene tutte le note, perché l'accordo è simmetrico.
 - **Ovale vuoto:** la quinta e, negli arpeggi estesi, la nona.
 
-Il numero nel simbolo indica l'intervallo, non il dito: scegli tu la diteggiatura. La dicitura «spostamento» segnala che conviene riposizionare la mano. Sotto le griglie trovi un audio di riferimento, in cui l'arpeggio sale e scende sul primo percorso dalla quinta corda. Per portare gli arpeggi in altre tonalità usa lo strumento :ref:`Arpeggi <strumenti-arpeggi>`.
+Il numero nel simbolo indica l'intervallo, non il dito: scegli tu la diteggiatura. La dicitura «spostamento» segnala che conviene riposizionare la mano. Sotto le griglie trovi un audio di riferimento, in cui l'arpeggio sale e scende sul primo percorso dalla quinta corda. Per portare gli arpeggi in altre tonalità usa lo strumento :ref:`Arpeggi <strumenti-arpeggi>`: il link **Apri nello strumento Arpeggi** di ogni scheda lo apre sullo stesso percorso dell'audio.
 
 .. include:: _includes/arpeggi-quattro-note.inc
 

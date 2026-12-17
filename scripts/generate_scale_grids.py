@@ -87,6 +87,38 @@ BEBOPS = (
 )
 GROUPS = {'fondamentali': FUNDAMENTALS, 'pentatoniche': PENTATONICS, 'blues': (BLUES,), 'bebop': BEBOPS}
 
+# Volume slug -> slug of the same collection in the Scale tool (Link.slug of its name).
+TOOL_IDS = {
+    'maggiore': 'ionica', 'misolidia': 'misolidia', 'dorica': 'dorica', 'locria': 'locria',
+    'locria-n2': 'eolia-b5', 'diminuita-ts': 'diminuita-tono-semitono', 'lidia': 'lidia',
+    'lidia-aumentata': 'lidia-s5', 'diminuita-st': 'diminuita-semitono-tono',
+    'misolidia-b6': 'misolidia-b13', 'alterata': 'superlocria', 'frigia-dominante': 'frigia-dominante',
+    'lidia-dominante': 'lidia-b7', 'toni-interi': 'esatonale', 'minore-melodica': 'minore-melodica',
+    'minore-naturale': 'eolia', 'frigia': 'frigia', 'dorica-b2': 'dorica-b2',
+    'pentatonica-maggiore': 'pentatonica-maggiore', 'pentatonica-minore': 'pentatonica-minore',
+    'pentatonica-minore-6': 'pentatonica-minore-6', 'pentatonica-dominante': 'pentatonica-dominante',
+    'pentatonica-minore-7b5': 'pentatonica-minore-7b5', 'pentatonica-maggiore-b2': 'pentatonica-maggiore-b2',
+    'blues': 'scala-blues', 'bebop-dominante': 'bebop-di-dominante', 'bebop-maggiore': 'bebop-maggiore',
+    'bebop-minore': 'bebop-minore', 'bebop-minore-3': 'bebop-minore-3',
+}
+
+
+def first_path(scale):
+    """Id of the first path drawn in the card (lowest starting string, path 1), as in the tools."""
+    return f'{next(s for s in ROOT_FRETS if per_string(scale, s))}-1'
+
+
+def tool_link(page, item, path, bpm, label):
+    """Deep link to the same path in the tool (ADR 0019 of appunti-strumenti): C, up and down in eighths."""
+    return (f':strumento:`{label} <{page}#v=1&{item}&root=C&preset=lin-updown&rhythm=eighths'
+            f'&scope=octave&path={path}&bpm={bpm}>`')
+
+
+def tool_note(link, path, extra=''):
+    string, n = path.split('-')
+    return (f'{link}: gli stessi percorsi in tutte le tonalità; l’esercizio parte da «Corda {string} · {n}»'
+            f'{extra}.\n\n')
+
 
 # Lowest C on each starting string. A path never uses open strings: when it would need them
 # (e.g. a pinky start on string 5) it moves up an octave. The grids show no fret numbers.
@@ -219,6 +251,8 @@ def card(scale):
             title + '\n' + '~'*len(title) + '\n\n' +
             '**Formula:** ' + ' – '.join(map(pretty, scale.formula.split())) + '.\n\n' +
             images(scale, 'scale', f'{scale.name} in Do ({formula}), percorsi di un’ottava') +
+            tool_note(tool_link('scale.html', 'scale=' + TOOL_IDS[scale.slug], first_path(scale), 72,
+                                'Apri nello strumento Scale'), first_path(scale)) +
             scale.practice + '\n\n')
 
 

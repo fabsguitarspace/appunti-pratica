@@ -1,7 +1,7 @@
 """Deep link verso gli Strumenti per la pratica (ADR 0005).
 
 Controlla i link :strumento:`testo <pagina#v=1&...>` di tutti i capitoli (Scale, Arpeggi, Accordi,
-Progressioni e Ritmi):
+Progressioni e Ritmi), compresi gli include generati delle schede di Scale e Arpeggi:
 - pagina esistente fra quelle pubblicate, frammento versionato `v=1`;
 - se il repository ../appunti-strumenti è presente e Node è installato, ogni parametro
   è riconosciuto dallo strumento: js/link.js lo decodifica e lo riscrive uguale, la scala
@@ -25,7 +25,8 @@ PAGES = {'index.html', 'scale.html', 'arpeggi.html', 'accordi.html', 'progressio
 ROLE = re.compile(r':strumento:`[^`<]*<([^>]+)>`', re.S)
 
 links = []
-for path in sorted(DOCS.rglob('*.rst')):
+# Anche gli include generati: le schede di Scale e Arpeggi hanno un link al proprio percorso.
+for path in sorted([*DOCS.rglob('*.rst'), *DOCS.rglob('*.inc')]):
     for target in ROLE.findall(path.read_text()):
         links.append((path.name, re.sub(r'\s+', '', target)))
 assert links, 'nessun link :strumento: trovato'

@@ -53,6 +53,7 @@ Il prototipo del 16 dicembre 2026, che applica le regole dell'atlante delle scal
 - **Capitolo 11, sezione Arpeggi:** va aggiornato il rapporto fra le griglie e le diteggiature in posizione dello strumento.
 - **Test:** nuovo `tests/test_arpeggio_grids.py`; `test_materiali_aggiunti` va adattato per le vecchie mappe `arpeggio-*`, come già fatto per `scala-*`.
 - **Fase 2 e dipendenza fra repository:** il generatore di Pratica scrive in appunti-strumenti, quindi il percorso relativo `../appunti-strumenti` diventa una dipendenza del comando di generazione, non della build Sphinx.
+- **Link dalle schede (pubblicati il 17 dicembre 2026; punto C3 della revisione del capitolo Scale):** i generatori emettono in ogni scheda un link «Apri nello strumento» (`tool_link` e `tool_note` in `generate_scale_grids.py`, che contiene anche `TOOL_IDS`, la corrispondenza fra nomi del volume e dello strumento). Il link porta lo strumento in Do, con `scope=octave` sul primo percorso della scheda per le scale e su `5-1`, il percorso dell'audio, per gli arpeggi. `test_strumenti_links` legge anche gli include; `CardLinkTest` in `test_atlas_export` controlla che ogni scheda abbia il suo link e che il percorso esista.
 - **Reversibilità:** le vecchie risorse restano disponibili; tornare indietro vuol dire ripristinare le direttive `image` nel capitolo.
 
 ## Verifica
@@ -72,4 +73,4 @@ Il prototipo del 16 dicembre 2026, che applica le regole dell'atlante delle scal
 - [ADR 0007](0007-atlante-scale-svg.md): atlante delle scale. Questo ADR ne estende il modello e non lo supera.
 - [ADR 0001](0001-lilypond-diretto-e-generazione-python.md): audio e partiture.
 - [ADR 0005](0005-strumenti-interattivi-nel-volume.md): strumenti nel volume.
-- ADR-0019 di appunti-strumenti (da scrivere): ambito «Ottava» negli strumenti Scale e Arpeggi.
+- [ADR-0019 di appunti-strumenti](../../../appunti-strumenti/Docs/ADR-0019-percorsi-del-volume.md): percorsi del volume e ambito «Percorso del volume» negli strumenti Scale e Arpeggi.

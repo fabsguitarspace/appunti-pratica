@@ -79,7 +79,9 @@ in qualsiasi tonalità e con la stessa legenda: gradi portanti pieni, altri
 gradi vuoti, note aggiunte tratteggiate. Nello strumento i diagrammi hanno i
 numeri dei tasti, perché sono in una tonalità precisa. L'ambito **Percorso del
 volume** costruisce l'esercizio sulle sole note di un percorso, indicato come
-nelle didascalie del capitolo («Corda 5 · 3»). Le diteggiature a tre note per
+nelle didascalie del capitolo («Corda 5 · 3»). Ogni scheda del capitolo ha
+il link **Apri nello strumento Scale**, che apre la collezione in Do sul
+primo percorso. Le diteggiature a tre note per
 corda o in posizione sono invece forme complete: quando hai imparato un
 percorso, ritrovalo dentro una di esse prima di suonarla tutta.
 
@@ -189,7 +191,8 @@ sesta alla terza, senza dita prescritte e con le note guida evidenziate. Le
 diteggiature in posizione dello strumento coprono più ottave in tutte le
 tonalità. Gli otto percorsi del capitolo sono anche nello strumento, nella
 sezione **Percorsi del volume**, trasportati e con le note guida piene; l'ambito
-**Percorso del volume** li usa come base dell'esercizio.
+**Percorso del volume** li usa come base dell'esercizio. Il link **Apri nello
+strumento Arpeggi** di ogni scheda parte dal percorso dell'audio.
 
 .. only:: html
 

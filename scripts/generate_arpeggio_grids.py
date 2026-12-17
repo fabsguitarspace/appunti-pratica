@@ -20,6 +20,7 @@ ASSETS = ROOT / 'src/docs/_diagrams/arpeggi'
 LILYPOND = ROOT / 'src/lilypond'
 COUNTS = (2, 2, 2, 2, 0)  # strings 6, 5, 4, 3, 2 (decision D1)
 TEMPO = 72
+AUDIO_PATH = '5-1'  # the path of reference_path(), as the tools name it
 
 
 def arpeggio(slug, heading, chord, formula, guide, text):
@@ -89,6 +90,8 @@ def card(heading, chord, scale):
             '   <audio controls class="audio-controls" preload="none">\n'
             f'      <source src="_static/music/{audio_name(scale)}.mp3" type="audio/mpeg">\n'
             '   </audio>\n\n' +
+            grid.tool_note(grid.tool_link('arpeggi.html', 'chord=' + scale.slug, AUDIO_PATH, 60,
+                                          'Apri nello strumento Arpeggi'), AUDIO_PATH, ', quello dell’audio') +
             scale.practice + '\n\n')
 
 

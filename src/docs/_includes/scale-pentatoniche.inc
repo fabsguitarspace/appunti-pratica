@@ -30,6 +30,8 @@ Pentatonica maggiore — C6
    :width: 45%
    :class: scale-grid scale-grid-single
 
+:strumento:`Apri nello strumento Scale <scale.html#v=1&scale=pentatonica-maggiore&root=C&preset=lin-updown&rhythm=eighths&scope=octave&path=6-1&bpm=72>`: gli stessi percorsi in tutte le tonalità; l’esercizio parte da «Corda 6 · 1».
+
 Rispetto alla maggiore mancano 4 e 7. Puoi usarla anche su Cmaj7, lasciando la settima all’accompagnamento.
 
 .. _scala-pentatonica-minore:
@@ -63,6 +65,8 @@ Pentatonica minore — Cm7
    :alt: Pentatonica minore in Do (1 ♭3 4 5 ♭7), percorsi di un’ottava dalla corda 2
    :width: 45%
    :class: scale-grid scale-grid-single
+
+:strumento:`Apri nello strumento Scale <scale.html#v=1&scale=pentatonica-minore&root=C&preset=lin-updown&rhythm=eighths&scope=octave&path=6-1&bpm=72>`: gli stessi percorsi in tutte le tonalità; l’esercizio parte da «Corda 6 · 1».
 
 Confrontala con la pentatonica maggiore di Mi♭: le note sono le stesse, ma cambia la fondamentale percepita.
 
@@ -98,6 +102,8 @@ Pentatonica minore 6 — Cm6
    :width: 45%
    :class: scale-grid scale-grid-single
 
+:strumento:`Apri nello strumento Scale <scale.html#v=1&scale=pentatonica-minore-6&root=C&preset=lin-updown&rhythm=eighths&scope=octave&path=6-1&bpm=72>`: gli stessi percorsi in tutte le tonalità; l’esercizio parte da «Corda 6 · 1».
+
 Sostituisci ♭7 con 6, cioè Si♭ con La. Prova lo stesso materiale anche su F7 (5, ♭7, 1, 9, 3).
 
 .. _scala-pentatonica-dominante:
@@ -131,6 +137,8 @@ Pentatonica dominante — C7
    :alt: Pentatonica dominante in Do (1 2 3 5 ♭7), percorsi di un’ottava dalla corda 2
    :width: 45%
    :class: scale-grid scale-grid-single
+
+:strumento:`Apri nello strumento Scale <scale.html#v=1&scale=pentatonica-dominante&root=C&preset=lin-updown&rhythm=eighths&scope=octave&path=6-1&bpm=72>`: gli stessi percorsi in tutte le tonalità; l’esercizio parte da «Corda 6 · 1».
 
 Confronta la maggiore: sostituisci 6 con ♭7. Hai tutte le note di C7 più la nona.
 
@@ -166,6 +174,8 @@ Pentatonica minore 7♭5 — Cm7♭5
    :width: 45%
    :class: scale-grid scale-grid-single
 
+:strumento:`Apri nello strumento Scale <scale.html#v=1&scale=pentatonica-minore-7b5&root=C&preset=lin-updown&rhythm=eighths&scope=octave&path=6-1&bpm=72>`: gli stessi percorsi in tutte le tonalità; l’esercizio parte da «Corda 6 · 1».
+
 Abbassa la quinta della pentatonica minore e ascolta il nuovo arpeggio semidiminuito.
 
 .. _scala-pentatonica-maggiore-b2:
@@ -199,6 +209,8 @@ Pentatonica maggiore ♭2 — A7(♯9), da Do
    :alt: Pentatonica maggiore ♭2 in Do (1 ♭2 3 5 6), percorsi di un’ottava dalla corda 2
    :width: 45%
    :class: scale-grid scale-grid-single
+
+:strumento:`Apri nello strumento Scale <scale.html#v=1&scale=pentatonica-maggiore-b2&root=C&preset=lin-updown&rhythm=eighths&scope=octave&path=6-1&bpm=72>`: gli stessi percorsi in tutte le tonalità; l’esercizio parte da «Corda 6 · 1».
 
 Rispetto alla maggiore abbassa la seconda. In sovrapposizione su A7 ottieni ♯9, 3, 5, ♭7 e 1: Do (quadrato) è la ♯9, non la fondamentale dell’accordo. Re♭ equivale enarmonicamente a Do♯, la terza di A7.
 

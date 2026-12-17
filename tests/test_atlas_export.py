@@ -9,6 +9,9 @@ import unittest
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
 import export_atlas_data as export
+import generate_arpeggio_grids as arp
+import generate_scale_grids as grid
+import re
 
 TOOLS = ROOT.parent / 'appunti-strumenti'
 
@@ -55,6 +58,35 @@ class AtlasExportTest(unittest.TestCase):
         result = subprocess.run([node, '-e', CHECK, str(TOOLS)], capture_output=True, text=True)
         self.assertEqual(result.returncode, 0, result.stderr)
         self.assertEqual(json.loads(result.stdout), [])
+
+
+class CardLinkTest(unittest.TestCase):
+    """Ogni scheda apre lo strumento sul proprio percorso (link emessi dai generatori)."""
+    LINK = re.compile(r':strumento:`Apri nello strumento \w+ <(\w+)\.html#v=1&(?:scale|chord)=([\w-]+)&root=C&[^>]*&path=([2-6]-[1-3])&')
+
+    def links(self, prefix):
+        return [m for f in sorted(grid.INCLUDES.glob(prefix + '-*.inc'))
+                for m in self.LINK.findall(f.read_text(encoding='utf-8'))]
+
+    def test_scale_cards(self):
+        scales = [s for group in grid.GROUPS.values() for s in group]
+        got = sorted(self.links('scale'))
+        want = sorted(('scale', export.SCALE_IDS[s.slug], grid.first_path(s)) for s in scales)
+        self.assertEqual(got, want)
+
+    def test_arpeggio_cards_open_the_audio_path(self):
+        items = [s for group in arp.GROUPS.values() for _, _, s in group]
+        self.assertEqual(sorted(self.links('arpeggi')), sorted(('arpeggi', s.slug, arp.AUDIO_PATH) for s in items))
+        string, n = map(int, arp.AUDIO_PATH.split('-'))
+        for s in items:
+            path = next(p for p in export.paths(s) if (p['string'], p['n']) == (string, n))
+            self.assertEqual([(x[0], x[1]) for x in path['notes']], [(x[0], x[1]) for x in arp.reference_path(s)], s.slug)
+
+    def test_paths_exist_in_export(self):
+        d = export.data()
+        for page, item, path in self.links('scale') + self.links('arpeggi'):
+            entry = d['scale' if page == 'scale' else 'arpeggi'][item]
+            self.assertIn(path, {f"{p['string']}-{p['n']}" for p in entry['paths']}, (item, path))
 
 
 if __name__ == '__main__':

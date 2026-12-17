@@ -30,5 +30,7 @@ Scala blues — Cm7 (anche C7 nel blues)
    :width: 45%
    :class: scale-grid scale-grid-single
 
+:strumento:`Apri nello strumento Scale <scale.html#v=1&scale=scala-blues&root=C&preset=lin-updown&rhythm=eighths&scope=octave&path=6-1&bpm=72>`: gli stessi percorsi in tutte le tonalità; l’esercizio parte da «Corda 6 · 1».
+
 Aggiungi ♭5 alla pentatonica minore. Collega Fa–Sol♭–Sol e sperimenta bending e articolazione: su C7 anche Mi♭ dialoga con Mi naturale.
 

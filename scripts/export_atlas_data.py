@@ -18,20 +18,7 @@ import generate_scale_grids as grid
 
 TARGET = grid.ROOT.parent / 'appunti-strumenti/js/atlas-data.js'
 
-# Volume slug -> slug of the same collection in the Scale tool (Link.slug of its name).
-SCALE_IDS = {
-    'maggiore': 'ionica', 'misolidia': 'misolidia', 'dorica': 'dorica', 'locria': 'locria',
-    'locria-n2': 'eolia-b5', 'diminuita-ts': 'diminuita-tono-semitono', 'lidia': 'lidia',
-    'lidia-aumentata': 'lidia-s5', 'diminuita-st': 'diminuita-semitono-tono',
-    'misolidia-b6': 'misolidia-b13', 'alterata': 'superlocria', 'frigia-dominante': 'frigia-dominante',
-    'lidia-dominante': 'lidia-b7', 'toni-interi': 'esatonale', 'minore-melodica': 'minore-melodica',
-    'minore-naturale': 'eolia', 'frigia': 'frigia', 'dorica-b2': 'dorica-b2',
-    'pentatonica-maggiore': 'pentatonica-maggiore', 'pentatonica-minore': 'pentatonica-minore',
-    'pentatonica-minore-6': 'pentatonica-minore-6', 'pentatonica-dominante': 'pentatonica-dominante',
-    'pentatonica-minore-7b5': 'pentatonica-minore-7b5', 'pentatonica-maggiore-b2': 'pentatonica-maggiore-b2',
-    'blues': 'scala-blues', 'bebop-dominante': 'bebop-di-dominante', 'bebop-maggiore': 'bebop-maggiore',
-    'bebop-minore': 'bebop-minore', 'bebop-minore-3': 'bebop-minore-3',
-}
+SCALE_IDS = grid.TOOL_IDS
 
 
 def paths(scale):

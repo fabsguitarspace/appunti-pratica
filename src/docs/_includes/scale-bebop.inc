@@ -30,6 +30,8 @@ Bebop di dominante — C7
    :width: 45%
    :class: scale-grid scale-grid-single
 
+:strumento:`Apri nello strumento Scale <scale.html#v=1&scale=bebop-di-dominante&root=C&preset=lin-updown&rhythm=eighths&scope=octave&path=6-1&bpm=72>`: gli stessi percorsi in tutte le tonalità; l’esercizio parte da «Corda 6 · 1».
+
 In discesa dal Do acuto, sui quarti cadono 1, ♭7, 5, 3.
 
 .. _scala-bebop-maggiore:
@@ -63,6 +65,8 @@ Bebop maggiore — C6
    :alt: Bebop maggiore in Do (1 2 3 4 5 ♯5 6 7), percorsi di un’ottava dalla corda 2
    :width: 45%
    :class: scale-grid scale-grid-single
+
+:strumento:`Apri nello strumento Scale <scale.html#v=1&scale=bebop-maggiore&root=C&preset=lin-updown&rhythm=eighths&scope=octave&path=6-1&bpm=72>`: gli stessi percorsi in tutte le tonalità; l’esercizio parte da «Corda 6 · 1».
 
 In discesa dal Do acuto cadono 1, 6, 5, 3: C6, non Cmaj7. Il passaggio ♯5 si può leggere come ♭6 in discesa.
 
@@ -98,6 +102,8 @@ Bebop minore (dorica con settima maggiore) — Cm7
    :width: 45%
    :class: scale-grid scale-grid-single
 
+:strumento:`Apri nello strumento Scale <scale.html#v=1&scale=bebop-minore&root=C&preset=lin-updown&rhythm=eighths&scope=octave&path=6-1&bpm=72>`: gli stessi percorsi in tutte le tonalità; l’esercizio parte da «Corda 6 · 1».
+
 In discesa dal Do acuto cadono 1, ♭7, 5, ♭3.
 
 .. _scala-bebop-minore-3:
@@ -131,6 +137,8 @@ Bebop minore (dorica con terza maggiore) — Cm7 – F7
    :alt: Bebop minore (dorica con terza maggiore) in Do (1 2 ♭3 3 4 5 6 ♭7), percorsi di un’ottava dalla corda 2
    :width: 45%
    :class: scale-grid scale-grid-single
+
+:strumento:`Apri nello strumento Scale <scale.html#v=1&scale=bebop-minore-3&root=C&preset=lin-updown&rhythm=eighths&scope=octave&path=6-1&bpm=72>`: gli stessi percorsi in tutte le tonalità; l’esercizio parte da «Corda 6 · 1».
 
 In discesa dal Do acuto cadono Do, La, Fa e Mi♭: sono i toni di F7, l’accordo d’arrivo. Per questo nelle griglie gli ovali pieni indicano i toni di F7, non quelli di Cm7. La stessa collezione è il bebop di dominante di Fa.
 

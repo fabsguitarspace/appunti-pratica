@@ -4,7 +4,9 @@
 - Stato: decisa con l'autore il 18 dicembre 2026 (D1–D4, sezione «Decisioni dell'autore»; D5 secondo
   la raccomandazione); [ADR-0021 di appunti-strumenti](../../../appunti-strumenti/Docs/ADR-0021-riferimento-armonico-scale.md)
   Accettato dall'autore il 18 dicembre 2026. Fase 1 (dati e legenda) attuata e pubblicata il 18 dicembre
-  2026 (Pratica: `export_atlas_data.py`, `test_atlas_export`; appunti-strumenti); fasi 2 e 3 da fare.
+  2026 (Pratica: `export_atlas_data.py`, `test_atlas_export`; appunti-strumenti). Fase 2 (riferimento
+  sonoro: accordo, bordone, nessuno) attuata e pubblicata il 18 dicembre 2026 in
+  appunti-strumenti; fase 3 da fare.
 - Ambito e richiesta: l'autore chiede di analizzare la «pratica guidata» del punto C2 della revisione
   del capitolo Scale (`../../REVISIONE_CAPITOLO_SCALE.md`): gradi portanti evidenziati mentre si
   suona, un accordo o un bordone di riferimento sotto la scala, il «Come studiare» del capitolo

@@ -108,6 +108,14 @@ for (const [name, page, params] of JSON.parse(require('fs').readFileSync(0, 'utf
     if (!!params.scale !== !!params.root) errors.push('scale e root vanno insieme');
     const sc = T.catalog().find((s) => L.slug(s.name) === params.scale);
     singleNote(params, sc && sc.degrees.length, A.scale[params.scale], errors);
+    // Pratica guidata (ADR 0021): filtro e colore solo per le collezioni con una scheda.
+    const card = A.scale[params.scale];
+    if ((params.notes || params.color) && !card) errors.push('notes e color valgono solo per le scale del capitolo');
+    if (params.color && params.notes !== 'color') errors.push('color vale solo con notes=color');
+    if (params.color && card) {
+      const deg = card.formula[+params.color - 1];
+      if (!deg || deg === '1' || card.core.includes(deg)) errors.push('color non è un grado di colore: ' + params.color);
+    }
     // link.js lascia passare gli id; il pannello li scarterebbe se non sono nei cataloghi.
     roundTrip(params, P, errors);
   }

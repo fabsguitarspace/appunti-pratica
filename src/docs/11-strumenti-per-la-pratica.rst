@@ -75,8 +75,10 @@ Capitolo e strumento mostrano la tastiera in due modi complementari. Le
 griglie del capitolo sono percorsi di un'ottava, in Do e senza dita
 prescritte: servono a leggere gli intervalli e il loro rapporto con l'accordo
 di riferimento. Lo strumento li riporta nella sezione **Percorsi del volume**,
-in qualsiasi tonalità e con la stessa legenda: gradi portanti pieni, altri
-gradi vuoti, note aggiunte tratteggiate. Nello strumento i diagrammi hanno i
+in qualsiasi tonalità. Per le collezioni del capitolo la legenda delle schede
+vale in tutto lo strumento, nei diagrammi, sulla tastiera dell'esercizio e
+nelle note della scala: gradi portanti pieni, altri gradi vuoti, note aggiunte
+tratteggiate. Nello strumento i diagrammi hanno i
 numeri dei tasti, perché sono in una tonalità precisa. L'ambito **Percorso del
 volume** costruisce l'esercizio sulle sole note di un percorso, indicato come
 nelle didascalie del capitolo («Corda 5 · 3»). Ogni scheda del capitolo ha
@@ -84,6 +86,20 @@ il link **Apri nello strumento Scale**, che apre la collezione in Do sul
 primo percorso. Le diteggiature a tre note per
 corda o in posizione sono invece forme complete: quando hai imparato un
 percorso, ritrovalo dentro una di esse prima di suonarla tutta.
+
+Lo strumento accompagna anche il «Come studiare» del capitolo :doc:`4-scale`,
+che chiede di ascoltare ogni grado contro l'accordo:
+
+- **Riferimento** (in **Opzioni**): sotto l'esercizio suona l'accordo di
+  riferimento della scheda, tenuto per tutta la battuta, oppure un bordone
+  sulla sua fondamentale; ha un volume proprio. Le scale che non hanno una
+  scheda nel capitolo hanno il solo bordone sulla tonica;
+- **Note** (in **Cosa**): tutte le note, i soli gradi portanti, cioè l'arpeggio
+  dell'accordo di riferimento, oppure i portanti più un grado di colore a
+  scelta;
+- **Ciclo delle quarte** (in **Opzioni**, con il loop): a ogni giro la tonica
+  sale di una quarta e la pagina la segue; dopo dodici giri si torna alla
+  tonica di partenza.
 
 .. only:: html
 
@@ -178,6 +194,36 @@ minuto. Gli altri cambiano scala, tonalità o zona della tastiera.
    Saltando una nota trovi sempre una terza minore: le terze disegnano due
    accordi diminuiti intrecciati, Sol–La♯–Do♯–Mi e La♭–Si–Re–Fa. Il secondo
    è G7(♭9) senza fondamentale. Scheda :ref:`scala-diminuita-st`.
+
+.. _strumenti-come-studiare:
+
+.. rubric:: Il «Come studiare» del capitolo Scale
+
+Un esercizio per ciascuno dei cinque passi del «Come studiare» del capitolo
+:doc:`4-scale`. In tutti suona sotto l'accordo di riferimento della scheda.
+
+#. :strumento:`Do maggiore, solo i gradi portanti sopra Cmaj7
+   <scale.html#v=1&scale=maggiore&root=C&preset=lin-updown&rhythm=eighths&scope=position&fret=7&notes=core&bpm=72>`.
+   La linea suona Do, Mi, Sol e Si, cioè l'arpeggio dell'accordo che suona
+   sotto. Prima di passare al resto della scala, canta la fondamentale e poi
+   l'arpeggio.
+#. :strumento:`Re dorica, gradi portanti più la sesta sopra Dm7
+   <scale.html#v=1&scale=dorica&root=D&preset=lin-updown&rhythm=eighths&scope=position&fret=10&notes=color&color=6&bpm=72>`.
+   Un solo grado di colore, il Si: è la nota che distingue la dorica dalla
+   minore naturale. Ascolta il suo rapporto con l'accordo, poi cambia grado in
+   **Grado di colore**. Scheda :ref:`scala-dorica`.
+#. :strumento:`Sol dominante, percorso dalla quinta corda sopra G7
+   <scale.html#v=1&scale=dominante&root=G&preset=lin-updown&rhythm=eighths&scope=octave&path=5-1&bpm=72>`.
+   Un percorso di un'ottava con l'accordo sotto. Poi prova gli altri percorsi
+   della stessa corda: partono dalla stessa nota con dita diverse.
+#. :strumento:`Do maggiore, posizioni collegate in terzine sopra Cmaj7
+   <scale.html#v=1&scale=maggiore&root=C&preset=lin-updown&rhythm=triplets&scope=chain&bpm=60>`.
+   La scala attraversa le diteggiature e cambia direzione a ogni posizione;
+   le terzine spostano le note rispetto al tempo e all'accordo.
+#. :strumento:`Re dorica nel ciclo delle quarte, percorso dalla sesta corda
+   <scale.html#v=1&scale=dorica&root=D&preset=lin-updown&rhythm=eighths&scope=octave&path=6-1&cycle=1&bpm=80>`.
+   A ogni giro la tonica sale di una quarta (Re, Sol, Do, Fa…), sempre sullo
+   stesso percorso, e l'accordo sotto la segue. Dopo dodici giri torni a Re.
 
 Per passare a un'altra tonalità o a un'altra scala scegli tonica e famiglie in
 **Impostazioni** ed estrai una scala nuova: l'esercizio impostato resta lo

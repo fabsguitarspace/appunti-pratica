@@ -10,6 +10,12 @@ Qui trovi che cosa è stato aggiunto o cambiato in ogni versione degli Appunti d
 
 Il capitolo Accordi tratta tutte le famiglie di voicing per chitarra jazz, con gli stessi nomi e le stesse forme dello strumento Accordi.
 
+18 dicembre 2026
+~~~~~~~~~~~~~~~~
+
+- **Strumento Scale, pratica guidata:** per le collezioni del capitolo Scale lo strumento usa la legenda delle schede in tutte le viste e mostra l’accordo di riferimento. Sotto l’esercizio può suonare l’accordo di riferimento o un bordone. La linea può usare i soli gradi portanti o i portanti più un grado di colore, e l’esercizio può seguire il ciclo delle quarte. Il capitolo :ref:`strumenti-scale` descrive le nuove opzioni.
+- **Scale, «Come studiare»:** cinque nuovi esercizi pronti, uno per passo, in :ref:`strumenti-come-studiare`; il «Come studiare» del capitolo Scale vi rimanda.
+
 17 dicembre 2026
 ~~~~~~~~~~~~~~~~
 

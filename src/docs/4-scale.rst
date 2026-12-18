@@ -28,6 +28,8 @@ Il numero nel simbolo indica l'intervallo, non il dito. Le griglie descrivono pe
 #. Collega due zone, cambia direzione e ritmo; solo dopo estendi a due ottave e oltre. Per l'estensione oltre l'ottava usa lo strumento :ref:`Scale <strumenti-scale>`, che genera due o tre ottave o l'intera tastiera.
 #. Trasporta su un'altra fondamentale, seguendo il ciclo delle quarte oppure mantenendo la mano nella stessa zona e cambiando le note.
 
+Per ogni passo c'è un esercizio pronto nello strumento :ref:`Scale <strumenti-scale>`, con l'accordo di riferimento che suona sotto la scala: vedi :ref:`strumenti-come-studiare`.
+
 Gli esercizi con pentagramma, tablatura e ascolto rimangono il materiale per trasformare queste mappe in musica. Lo strumento :ref:`Scale <strumenti-scale>` contiene tutte le collezioni del capitolo e ne riporta i percorsi di un'ottava in qualsiasi tonalità. Il link **Apri nello strumento Scale**, sotto le griglie di ogni scheda, apre la collezione in Do sul primo percorso. Usa lo strumento anche per andare oltre l'ottava e per le diteggiature complete. Le collezioni hanno gli stessi nomi del capitolo; i nomi alternativi, per esempio Superlocria o Lidia ♭7, compaiono sotto il titolo.
 
 .. _scale-fondamentali:

@@ -247,6 +247,10 @@ stessi tre assi dello strumento Scale, con esercizi propri:
   comincia dalla terza, dalla quinta o dalla settima;
 - **Come** e **Dove**: come nello strumento Scale.
 
+Anche qui l'opzione **Riferimento** suona sotto l'esercizio un accordo tenuto per
+tutta la battuta: la fondamentale e le note guida, per esempio Do–Mi–Si sotto
+Cmaj7, oppure il solo bordone. Le quattro triadi hanno il solo bordone.
+
 Negli arpeggi di nona la nona sta sopra la settima e, nelle ottave superiori,
 prende il posto della fondamentale: Do–Mi–Sol–Si♭–Re–Mi–Sol…, come negli
 esempi del capitolo.
@@ -256,7 +260,8 @@ capitolo :doc:`5-arpeggi` mostrano otto percorsi in Do, due per corda dalla
 sesta alla terza, senza dita prescritte e con le note guida evidenziate. Le
 diteggiature in posizione dello strumento coprono più ottave in tutte le
 tonalità. Gli otto percorsi del capitolo sono anche nello strumento, nella
-sezione **Percorsi del volume**, trasportati e con le note guida piene; l'ambito
+sezione **Percorsi del volume**, trasportati e con le note guida piene; la stessa
+legenda vale nelle diteggiature e sulla tastiera dell'esercizio. L'ambito
 **Percorso del volume** li usa come base dell'esercizio. Il link **Apri nello
 strumento Arpeggi** di ogni scheda parte dal percorso dell'audio.
 

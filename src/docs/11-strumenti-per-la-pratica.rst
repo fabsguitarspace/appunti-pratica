@@ -94,9 +94,11 @@ che chiede di ascoltare ogni grado contro l'accordo:
   riferimento della scheda, tenuto per tutta la battuta, oppure un bordone
   sulla sua fondamentale; ha un volume proprio. Le scale che non hanno una
   scheda nel capitolo hanno il solo bordone sulla tonica;
-- **Note** (in **Cosa**): tutte le note, i soli gradi portanti, cioè l'arpeggio
-  dell'accordo di riferimento, oppure i portanti più un grado di colore a
-  scelta;
+- **Note** (in **Cosa**): tutte le note, i soli gradi portanti della scheda
+  rispetto all'accordo di riferimento, oppure i portanti più un grado di
+  colore a scelta. La tonica della scala non è sempre la fondamentale
+  dell'accordo: nella pentatonica maggiore ♭2 da Do sopra A7(♯9), Do è
+  un colore (♯9), non un grado portante;
 - **Ciclo delle quarte** (in **Opzioni**, con il loop): a ogni giro la tonica
   sale di una quarta e la pagina la segue; dopo dodici giri si torna alla
   tonica di partenza.

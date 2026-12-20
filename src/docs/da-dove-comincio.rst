@@ -58,3 +58,5 @@ Dopo il primo giro
 Puoi cambiare percorso o fare il secondo: i tre si incrociano su Progressioni e sullo studio in AABA. :doc:`9-modern-jazz-fusion` e :doc:`10-percorsi-autore` presuppongono almeno uno dei tre percorsi completato.
 
 Se vuoi capire perché qualcosa funziona, nel volume di Teoria i capitoli Intervalli, Scale e Accordi accompagnano il primo percorso, Armonia funzionale il secondo e il terzo.
+
+Se cerchi un argomento preciso, per esempio una scala, una famiglia di voicing o una progressione, apri l':ref:`indice <genindex>`; per il significato di un termine c'è il `glossario comune <https://appunti-di-teoria-e-armonia-per-chitarra-jazz.readthedocs.io/it/latest/glossario.html>`__ negli Appunti di Teoria. Tutti e due sono in fondo al sommario.

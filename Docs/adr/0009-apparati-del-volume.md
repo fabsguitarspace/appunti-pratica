@@ -1,6 +1,6 @@
 # ADR 0009 — Apparati del volume
 
-- Stato: Accettato il 2026-12-20
+- Stato: Accettato il 2026-12-20; attuato per intero il 2026-12-20
 - Data: 2026-12-20
 - Decisore: utente responsabile dei progetti, nella conversazione di lavoro
 - Ambito: questo progetto; il punto A3 si attua nel repository di Teoria (`appunti-teoria`), mentre i rimandi a Storia non cambiano `appunti-storia`
@@ -49,7 +49,7 @@ Le regole di inserimento sono quelle di Teoria (ADR 0007):
 
 **C1 — Fonti.** Restano nelle pagine d'autore, accanto agli ascolti che documentano. Nessuna pagina dedicata.
 
-**E2 — Orientamento.** Dopo l'indice, una riga in «Da dove comincio» indica glossario e indice a chi cerca un termine o un materiale preciso.
+**E2 — Orientamento.** Dopo l'indice, una riga in «Da dove comincio» indica glossario e indice a chi cerca un termine o un materiale preciso. *Attuato il 2026-12-20:* un paragrafo in fondo alla sezione «Dopo il primo giro», con un `:ref:` a `genindex` e il link al glossario comune.
 
 **Ordine di attuazione.** D2, A2, A3, B2, E2. Ogni passo è proposto, applicato su un branch e approvato separatamente. Commit, push e unione a `main` avvengono solo su richiesta dell'utente.
 

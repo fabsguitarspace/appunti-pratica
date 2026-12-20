@@ -13,6 +13,7 @@ Il capitolo Accordi tratta tutte le famiglie di voicing per chitarra jazz, con g
 20 dicembre 2026
 ~~~~~~~~~~~~~~~~
 
+- **Da dove comincio:** indica l'indice e il glossario comune a chi cerca un argomento o un termine preciso.
 - **Indice analitico:** nuovo indice in fondo al sommario, con gli argomenti del volume (tecnica, scale, voicing, progressioni, licks, percorsi d'autore) e rinvii dai termini inglesi e dai sinonimi.
 - **Glossario:** il glossario comune, che vive negli Appunti di Teoria, è nel sommario.
 - **Percorsi d'autore:** ogni pagina rimanda agli ascolti dello stesso musicista negli Appunti di Storia della Chitarra Jazz, per il contesto storico.

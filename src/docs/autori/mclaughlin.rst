@@ -3,6 +3,9 @@
 John McLaughlin
 ===============
 
+.. index::
+   single: McLaughlin, John
+
 Il percorso entra nel rapporto fra energia, precisione e organizzazione del tempo. Cellule regolari, accenti che attraversano la battuta e metri dispari richiedono prima una comprensione cantata. Il lavoro elettrico di Mahavishnu e quello acustico di Shakti aprono ascolti diversi. I raggruppamenti semplici dei nostri esercizi sono propedeutici: non sostituiscono lo studio dei sistemi ritmici indiani e non vengono presentati come tāla tradizionali.
 
 Obiettivi e prerequisiti

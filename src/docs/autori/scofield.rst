@@ -3,6 +3,9 @@
 John Scofield
 =============
 
+.. index::
+   single: Scofield, John
+
 Il percorso mette in relazione il carattere blues con una griglia ritmica precisa. Pause, attacchi spostati e doppie note possono contare più di una scala nuova; brevi spostamenti cromatici diventano chiari quando il rientro conserva il groove. Il timbro e le inflessioni fanno parte dell’ascolto: l’audio sintetico degli esercizi verifica ritmo e altezze e non riproduce quelle sfumature.
 
 Obiettivi e prerequisiti

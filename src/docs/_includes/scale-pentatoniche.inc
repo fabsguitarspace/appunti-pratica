@@ -3,6 +3,9 @@
 Pentatonica maggiore — C6
 ~~~~~~~~~~~~~~~~~~~~~~~~~
 
+.. index::
+   single: Pentatonica maggiore
+
 **Formula:** 1 – 2 – 3 – 5 – 6.
 
 .. image:: _diagrams/scale/pentatonica-maggiore-c6.*
@@ -38,6 +41,9 @@ Rispetto alla maggiore mancano 4 e 7. Puoi usarla anche su Cmaj7, lasciando la s
 
 Pentatonica minore — Cm7
 ~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. index::
+   single: Pentatonica minore
 
 **Formula:** 1 – ♭3 – 4 – 5 – ♭7.
 
@@ -75,6 +81,9 @@ Confrontala con la pentatonica maggiore di Mi♭: le note sono le stesse, ma cam
 Pentatonica minore 6 — Cm6
 ~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+.. index::
+   single: Pentatonica minore 6
+
 **Formula:** 1 – ♭3 – 4 – 5 – 6.
 
 .. image:: _diagrams/scale/pentatonica-minore-6-c6.*
@@ -110,6 +119,9 @@ Sostituisci ♭7 con 6, cioè Si♭ con La. Prova lo stesso materiale anche su F
 
 Pentatonica dominante — C7
 ~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. index::
+   single: Pentatonica dominante
 
 **Formula:** 1 – 2 – 3 – 5 – ♭7.
 
@@ -147,6 +159,9 @@ Confronta la maggiore: sostituisci 6 con ♭7. Hai tutte le note di C7 più la n
 Pentatonica minore 7♭5 — Cm7♭5
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+.. index::
+   single: Pentatonica minore 7♭5
+
 **Formula:** 1 – ♭3 – 4 – ♭5 – ♭7.
 
 .. image:: _diagrams/scale/pentatonica-minore-7b5-c6.*
@@ -182,6 +197,9 @@ Abbassa la quinta della pentatonica minore e ascolta il nuovo arpeggio semidimin
 
 Pentatonica maggiore ♭2 — A7(♯9), da Do
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. index::
+   single: Pentatonica maggiore ♭2
 
 **Formula:** 1 – ♭2 – 3 – 5 – 6.
 

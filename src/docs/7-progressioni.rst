@@ -17,6 +17,9 @@ Per spiegazioni di funzione armonica, cadenze, tonicizzazione e modulazione puoi
 Leggere una griglia e sentire la forma
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+.. index::
+   single: Griglia
+
 Negli schemi testuali ogni coppia di barre racchiude una battuta. Un accordo solo dura tutta la battuta; due accordi indicati nella stessa battuta occupano due pulsazioni ciascuno, salvo indicazioni diverse. Tutti gli esempi sono in 4/4.
 
 Per esempio:
@@ -59,6 +62,9 @@ II–V–I maggiore: il primo collegamento
 
     | Dm7 | G7 | Cmaj7 | Cmaj7 |
 
+.. index::
+   single: II–V–I; maggiore
+
 In Do maggiore il percorso è II–V–I. La quarta battuta prolunga l’arrivo: non è un quarto accordo diverso. Gli shell sono gli stessi già studiati in :ref:`shell-voicings`, con fondamentale sulla quinta corda per Dm7 e Cmaj7 e sulla sesta per G7.
 
 Le voci superiori si collegano come **Fa–Fa–Mi** e **Do–Si–Si**. Prima di suonare tutta la forma, confronta soltanto Fa e Do con Fa e Si. Aggiungi poi il Mi dell’arrivo: ogni voce resta ferma o scende di un semitono.
@@ -99,6 +105,9 @@ Queste due cellule sono materiali di studio. In un accompagnamento reale scegli 
 Improvvisare: scegliere note bersaglio
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+.. index::
+   single: Nota bersaglio
+
 Prima di riempire ogni battuta con un arpeggio, scegli una nota riconoscibile per ciascun accordo. In questo esempio gli inizi delle prime tre battute seguono **Fa su Dm7, Fa su G7, Mi su Cmaj7**. La stessa nota Fa cambia ruolo: terza del II, settima del V.
 
 .. image:: _static/music/progressioni-03-note-bersaglio.*
@@ -124,6 +133,9 @@ II–V–I minore: rendere udibili le differenze
 
     | Dm7♭5 | G7♭9 | Cm6 | Cm(maj7) |
 
+.. index::
+   single: II–V–I; minore
+
 Il II è semidiminuito: **Re–Fa–La♭–Do**. La dominante aggiunge La♭ come nona minore a Sol–Si–Re–Fa. Nell’arrivo confrontiamo Cm6 e Cm(maj7), due colori della tonica minore: non costituiscono una regola per sostituire qualsiasi Cm7.
 
 Qui il La♭ del semidiminuito e della dominante è esplicito. Il voicing di G7♭9 è senza fondamentale, con **Si al basso**; la sigla indica l’armonia di riferimento e la terza rimane la nota più grave. Canta o suona prima Sol separatamente per fissare il riferimento.
@@ -146,6 +158,9 @@ Nell’improvvisazione non uniformare tutte le battute a una scala minore natura
 
 Turnaround: preparare il giro successivo
 ------------------------------------------
+
+.. index::
+   single: Turnaround
 
 Un **turnaround** riporta verso l’inizio di una frase o di una forma. Confrontiamo un percorso diatonico con una variante che rende dominante il VI grado:
 
@@ -175,6 +190,9 @@ Dominanti secondarie: ascoltare la destinazione
 
     | Cmaj7 | E7 | Am7 | A7 | Dm7 | G7 | Cmaj7 | Cmaj7 |
 
+.. index::
+   single: Dominante secondaria
+
 E7 prepara Am7, A7 prepara Dm7 e G7 conduce a Cmaj7. Nell’analisi rispetto a Do: E7 è V7/vi, A7 è V7/ii, G7 è V7. Non ogni dominante introduce una nuova tonalità: qui i collegamenti vengono ricondotti a Do.
 
 .. image:: _static/music/progressioni-06-dominanti.*
@@ -199,6 +217,10 @@ Sostituzione di tritono: confrontare due bassi
     | Dm7 | G7  | Cmaj7 | Cmaj7 |
     | Dm7 | D♭7 | Cmaj7 | Cmaj7 |
 
+.. index::
+   single: Sostituzione di tritono
+   see: Tritone substitution; Sostituzione di tritono
+
 Nella seconda metà D♭7 prende il posto di G7. Il basso Re–Re♭–Do scende cromaticamente. G7 e D♭7 condividono le note del tritono, scritte Si–Fa nel primo e Fa–Do♭ nel secondo; Do♭ suona come Si nel temperamento equabile.
 
 .. image:: _static/music/progressioni-07-tritono.*
@@ -222,6 +244,11 @@ Interscambio modale: un ritorno attraverso il minore
 
     | Cmaj7 | Fm7 | B♭7 | Cmaj7 |
 
+.. index::
+   single: Interscambio modale
+   single: Backdoor
+   see: Modal interchange; Interscambio modale
+
 Fm7 introduce La♭ e Mi♭, colori del minore parallelo di Do; B♭7 conduce al ritorno su Cmaj7. Il nucleo **ivm7–♭VII7–I** è spesso chiamato *backdoor*. Qui resta riconoscibile Do come centro.
 
 .. image:: _static/music/progressioni-08-backdoor.*
@@ -243,6 +270,9 @@ Un diminuito di passaggio
 
     | Cmaj7 | C♯°7 | Dm7 | G7 |
 
+.. index::
+   single: Diminuito di passaggio
+
 Tra Cmaj7 e Dm7 inseriamo C♯°7, composto da **Do♯–Mi–Sol–Si♭**. Il basso sale Do–Do♯–Re. Il diminuito è presentato completo, con quattro note, per renderne esplicita la struttura.
 
 .. image:: _static/music/progressioni-09-diminuito.*
@@ -263,6 +293,9 @@ Non inserire un diminuito a ogni semitono del basso: prima scegli la destinazion
 
 Blues: tenere dodici battute
 ------------------------------
+
+.. index::
+   single: Blues
 
 Nel blues il compito iniziale è riconoscere la forma, non accumulare sostituzioni. Questo schema in Do contiene tre gruppi di quattro battute:
 
@@ -292,6 +325,9 @@ Per un finale, al posto del G7 dell’ultima battuta puoi mantenere C7 e chiuder
 
 Una variante jazz del blues
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. index::
+   single: Blues; jazz
 
 La prossima versione introduce il IV nella seconda battuta (*quick change*), un diminuito dopo il IV e un percorso A7–Dm7–G7 nel ritorno:
 
@@ -324,6 +360,9 @@ Blues minore: una forma da confrontare
     | Fm7 | Fm7 | Cm6 | Cm6 |
     | A♭7 | G7 | Cm6 | G7 |
 
+.. index::
+   single: Blues; minore
+
 Qui scegliamo Cm6 come tonica e A♭7–G7 nel ritorno. La struttura di dodici battute rimane leggibile, ma terze e collegamenti cambiano rispetto al blues maggiore. Anche il blues minore ammette molte varianti: questa è quella su cui lavoriamo nell’esempio.
 
 .. image:: _static/music/progressioni-12-blues-minore.*
@@ -345,6 +384,9 @@ Vamp modale: muoversi mantenendo un centro
 
     | Dm7 | Em7/D | Dm7 | Em7/D |
     | Dm7 | Em7/D | Dm7 | Em7/D |
+
+.. index::
+   single: Vamp
 
 Il basso mantiene **Re**. La sigla Em7/D significa Mi minore settima con Re al basso; non è un cambio della fondamentale teorica di Em7. Il Si naturale delle voci superiori mette in evidenza la sesta maggiore di Re dorico.
 
@@ -372,6 +414,9 @@ Cambiare centro: riconoscere due II–V–I
     | Dm7 | G7 | Cmaj7 | Cmaj7 |
     | Cm7 | F7 | B♭maj7 | B♭maj7 |
 
+.. index::
+   single: Modulazione
+
 Le prime quattro battute sono riferite a Do; le successive a Si♭. Cm7–F7–B♭maj7 costituisce II–V–I del nuovo centro. Non assegnare agli ultimi accordi le stesse funzioni che avevano nel riferimento a Do.
 
 .. image:: _static/music/progressioni-14-centri.*
@@ -397,6 +442,9 @@ Una forma organizza frasi e sezioni nel tempo. Saper suonare otto battute non ga
 
 Uno studio originale in AABA
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. index::
+   single: Forma AABA
 
 La forma dello studio è **A–A–B–A**, con otto battute per sezione. Non è la trascrizione di uno standard e non va confusa automaticamente con i rhythm changes. È anche il **brano guida** del volume: i riquadri «Brano guida» dei capitoli Scale, Arpeggi, Accordi e Licks propongono un compito su questa stessa forma, così che il materiale di ogni capitolo finisca dentro un pezzo intero.
 
@@ -438,6 +486,9 @@ Nel bridge B il D7 prepara Sol maggiore; le ultime quattro battute ricollegano i
 
 I rhythm changes: una mappa distinta
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. index::
+   single: Rhythm changes
 
 I **rhythm changes** sono una famiglia di progressioni legata alla forma di *I Got Rhythm*, comunemente organizzata in AABA. Non basta che un brano sia in AABA perché sia un rhythm changes.
 
@@ -520,6 +571,9 @@ Per ogni base scegli un solo compito: fondamentali, una nota bersaglio per accor
 
 Trasportare senza perdere la funzione
 ---------------------------------------
+
+.. index::
+   single: Trasporto
 
 Prendi il II–V–I in Do e portalo in Fa: **Gm7–C7–Fmaj7**. Prima nomina le fondamentali, poi le terze e le settime. Solo dopo cerca una disposizione sulle corde ammesse per gli shell.
 

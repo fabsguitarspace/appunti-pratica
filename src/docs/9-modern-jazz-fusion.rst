@@ -1,6 +1,9 @@
 Modern jazz e fusion
 ====================
 
+.. index::
+   single: Modern jazz e fusion
+
 .. _modern-percorso:
 
 Dalle cadenze ai paesaggi sonori
@@ -94,6 +97,9 @@ Basso e cassa aiutano a distinguere gli attacchi dei gruppi.
 01 — Dal bebop al vamp dorico
 -----------------------------
 
+.. index::
+   single: Vamp
+
 La griglia alterna Dm7 ed Em7/D: una battuta per accordo. Il basso
 mantiene Re come riferimento attraverso tonica, quinta e ottava; non
 suona una nota tenuta. Em7/D introduce Mi–Sol–Si, mentre Dm7 rende udibile
@@ -159,6 +165,9 @@ timbro rimane parte dello studio.
 03 — Quarte sopra il pedale
 ---------------------------
 
+.. index::
+   single: Pedale
+
 I voicing sono **Re–Sol–Do–Fa** e **Re–La–Re–Sol**, sulle corde
 5–4–3–2. Su Re al basso il primo contiene tonica, undicesima, settima
 minore e terza minore; il secondo tonica, quinta, tonica e undicesima.
@@ -192,6 +201,9 @@ attacchi per battuta e lascia rispondere la batteria.
 
 04 — Una triade come struttura superiore
 ----------------------------------------
+
+.. index::
+   single: Struttura superiore
 
 Su Cmaj7 suoniamo la triade di **Re maggiore: Re–Fa♯–La**, cioè
 9–♯11–13 rispetto a Do, la stessa struttura superiore della sezione
@@ -227,6 +239,9 @@ prima di scegliere la tensione.
 05 — Pentatonica sovrapposta
 ----------------------------
 
+.. index::
+   single: Pentatoniche sovrapposte
+
 La pentatonica di **Mi minore** contiene Mi–Sol–La–Si–Re.
 Su Dm7 produce 9–11–5–13–1. Il Fa nell'accompagnamento sostiene
 la terza minore, assente nella pentatonica; il Si della linea rende
@@ -258,6 +273,9 @@ non diventare una diteggiatura eseguita automaticamente.
 
 06 — Side-slip e ritorno
 ------------------------
+
+.. index::
+   single: Side-slip
 
 La prima battuta usa Mi minore pentatonico su Dm7. Nella seconda metà
 della seconda battuta la cellula si sposta di un semitono: **Fa–La♭–Si♭–Do**,
@@ -291,6 +309,9 @@ forma non è un effetto outside: mantieni il conteggio durante l'intera frase.
 07 — Accenti ogni tre crome
 ---------------------------
 
+.. index::
+   single: Ciclo ritmico
+
 Mi–Sol–Si si ripete senza ricominciare sul primo movimento di ogni
 battuta. Gli accenti scritti ogni tre crome attraversano tre battute di
 4/4: 24 crome ospitano otto cellule. Nella quarta battuta la linea si
@@ -323,6 +344,9 @@ la distribuzione degli accenti è diversa.
 08 — Cinque quarti: 3 + 2
 -------------------------
 
+.. index::
+   single: Metri dispari
+
 Ogni battuta contiene dieci crome, raggruppate in sei più quattro.
 Conta cinque quarti, organizzati **3 + 2**; non aggiungere una pausa
 in fondo a una frase pensata in 4/4. Ascolta la partenza del secondo
@@ -354,6 +378,9 @@ cantare quattro battute senza perdere il ritorno al primo movimento.
 09 — Sette ottavi: 2 + 2 + 3
 ----------------------------
 
+.. index::
+   single: Metri dispari
+
 Ogni battuta contiene sette crome. La semiminima indicata a 84 è
 il riferimento del tempo; le crome scorrono a 168 al minuto. Il conteggio
 iniziale ha sette colpi di croma e prepara una battuta di 2+2+3.
@@ -384,6 +411,9 @@ anche quando una nota prosegue oltre un accento del groove.
 
 10 — La terzina diventa pulsazione
 ----------------------------------
+
+.. index::
+   single: Modulazione metrica
 
 Le prime due battute sono in 4/4 a **80 BPM** con terzine di
 semiminime: sei attacchi equidistanti per battuta. Nelle ultime due,

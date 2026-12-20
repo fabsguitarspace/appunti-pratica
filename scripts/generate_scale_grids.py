@@ -238,6 +238,45 @@ def svg(scale, string):
     return '\n'.join(parts)
 
 
+# Voci dell'indice analitico (ADR 0009, B2): una o più per scheda, con i rinvii «vedi».
+INDEX = {
+    'maggiore': ('single: Scala maggiore', 'see: Ionica; Scala maggiore'),
+    'misolidia': ('single: Scala misolidia',),
+    'dorica': ('single: Scala dorica',),
+    'locria': ('single: Scala locria',),
+    'locria-n2': ('single: Scala locria ♮2',),
+    'diminuita-ts': ('single: Scala diminuita; tono-semitono', 'see: Ottatonica; Scala diminuita'),
+    'lidia': ('single: Scala lidia',),
+    'lidia-aumentata': ('single: Scala lidia aumentata',),
+    'diminuita-st': ('single: Scala diminuita; semitono-tono',),
+    'misolidia-b6': ('single: Scala misolidia ♭6',),
+    'alterata': ('single: Scala alterata', 'see: Superlocria; Scala alterata'),
+    'frigia-dominante': ('single: Scala frigia dominante',),
+    'lidia-dominante': ('single: Scala lidia dominante',),
+    'toni-interi': ('single: Scala a toni interi', 'see: Esatonale; Scala a toni interi'),
+    'minore-melodica': ('single: Minore melodica',),
+    'minore-naturale': ('single: Minore naturale', 'see: Eolia; Minore naturale'),
+    'frigia': ('single: Scala frigia',),
+    'dorica-b2': ('single: Scala dorica ♭2',),
+    'pentatonica-maggiore': ('single: Pentatonica maggiore',),
+    'pentatonica-minore': ('single: Pentatonica minore',),
+    'pentatonica-minore-6': ('single: Pentatonica minore 6',),
+    'pentatonica-dominante': ('single: Pentatonica dominante',),
+    'pentatonica-minore-7b5': ('single: Pentatonica minore 7♭5',),
+    'pentatonica-maggiore-b2': ('single: Pentatonica maggiore ♭2',),
+    'blues': ('single: Scala blues',),
+    'bebop-dominante': ('single: Scala bebop; di dominante',),
+    'bebop-maggiore': ('single: Scala bebop; maggiore',),
+    'bebop-minore': ('single: Scala bebop; minore',),
+    'bebop-minore-3': ('single: Scala bebop; minore',),
+}
+
+
+def index_block(scale):
+    entries = INDEX.get(scale.slug, ())
+    return ('.. index::\n' + ''.join(f'   {e}\n' for e in entries) + '\n') if entries else ''
+
+
 def card(scale):
     aliases = {'maggiore': ('scala-maggiore',), 'misolidia': ('scala-dominante-misolidia',),
                'dorica': ('scala-dorica',), 'diminuita-ts': ('scala-diminuita',),
@@ -249,6 +288,7 @@ def card(scale):
     title = f'{scale.name} — {scale.chord}'
     return ('\n'.join(f'.. _{label}:\n' for label in labels) + '\n' +
             title + '\n' + '~'*len(title) + '\n\n' +
+            index_block(scale) +
             '**Formula:** ' + ' – '.join(map(pretty, scale.formula.split())) + '.\n\n' +
             images(scale, 'scale', f'{scale.name} in Do ({formula}), percorsi di un’ottava') +
             tool_note(tool_link('scale.html', 'scale=' + TOOL_IDS[scale.slug], first_path(scale), 72,

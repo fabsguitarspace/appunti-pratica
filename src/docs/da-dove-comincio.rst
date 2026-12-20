@@ -3,6 +3,9 @@
 Da dove comincio
 ================
 
+.. index::
+   single: Percorsi di studio
+
 Questo volume non va letto dall'inizio alla fine. Scegli che cosa vuoi saper fare fra qualche settimana e segui uno dei tre percorsi qui sotto. Ognuno usa poche sezioni, in un ordine preciso, e finisce con una verifica: quando la superi, il primo giro è fatto.
 
 Prima di tutto, per ogni percorso

@@ -3,6 +3,9 @@
 Django Reinhardt
 ================
 
+.. index::
+   single: Reinhardt, Django
+
 Il percorso entra nel linguaggio di Django attraverso il rapporto fra accordo, gesto ritmico e invenzione melodica. Le seste nel minore, le dominanti diminuite e i cambi di registro offrono punti di ascolto precisi. L’accompagnamento richiede un lavoro specifico di attacco e rilascio: leggere quattro accordi non equivale ancora a suonare la pompe. Sono strumenti da confrontare con registrazioni diverse, non una descrizione di tutta la sua produzione.
 
 Obiettivi e prerequisiti

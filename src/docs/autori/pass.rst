@@ -3,6 +3,9 @@
 Joe Pass
 ========
 
+.. index::
+   single: Pass, Joe
+
 Qui la chitarra assume più funzioni nello stesso tempo: suggerisce il basso, sostiene l’armonia e rende riconoscibile una melodia. Prima alterniamo i registri, poi sovrapponiamo voci con durate indipendenti. Le versioni complete sono per chitarra sola: non viene aggiunto un bassista che nasconda il compito. La semplicità del giro permette di ascoltare equilibrio e continuità.
 
 Obiettivi e prerequisiti

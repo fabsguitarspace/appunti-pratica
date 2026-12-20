@@ -37,6 +37,9 @@ Gli esercizi con pentagramma, tablatura e ascolto rimangono il materiale per tra
 18 scale/accordo fondamentali
 -----------------------------
 
+.. index::
+   single: Scala e accordo
+
 Le diciotto sonorità comprendono le scale diatoniche, le derivate più comuni della minore melodica e la frigia dominante della minore armonica, le due diminuite e la scala a toni interi. Per esempio, la frigia dominante è il quinto grado della minore armonica; la scala alterata è il settimo della minore melodica. Non occorre memorizzare tutte le tonalità prima di usarle nel repertorio.
 
 .. include:: _includes/scale-fondamentali.inc
@@ -622,6 +625,9 @@ Lo studio si svolge fra il quinto e l’ottavo tasto. Suonalo su C7 tenuto o sul
 
 Scale bebop
 -----------
+
+.. index::
+   single: Scala bebop
 
 Le scale bebop qui utilizzate derivano da collezioni di sette suoni con un cromatismo aggiunto. In una discesa regolare in ottavi, partendo da una nota appropriata sul battere, si può ottenere l'allineamento dei toni dell'accordo ai movimenti. Otto note per ottava mantengono la stessa fase ritmica al ritorno; da sole, però, non assicurano tale allineamento. Cambi di direzione, salti o ingressi in levare richiedono di ascoltare e ripensare il percorso.
 

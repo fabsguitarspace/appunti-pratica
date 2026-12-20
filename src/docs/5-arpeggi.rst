@@ -1,9 +1,15 @@
 Arpeggi
 =======
 
+.. index::
+   single: Arpeggio
+
 
 Arpeggi a 4 note
 ----------------
+
+.. index::
+   single: Arpeggio; a quattro note
 
 In questa sezione vedremo come costruire arpeggi a 4 note su accordi di settima, estendendo quelli a 3 note (triadi) visti in precedenza. 
 
@@ -25,6 +31,9 @@ Il numero nel simbolo indica l'intervallo, non il dito: scegli tu la diteggiatur
 
 Arpeggi estesi
 --------------
+
+.. index::
+   single: Arpeggio; esteso
 
 Gli arpeggi estesi aggiungono una quinta nota agli arpeggi a 4 note, creando così arpeggi a 5 note di **nona**. Qui il percorso sale dalla fondamentale fino alla nona, senza tornare alla fondamentale superiore: la nona è l'ultimo simbolo del percorso. Partendo dalla terza corda serve uno spostamento della mano.
 

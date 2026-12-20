@@ -3,6 +3,9 @@
 Pat Metheny
 ===========
 
+.. index::
+   single: Metheny, Pat
+
 Il percorso prende come ingresso il trio e la costruzione di melodie che attraversano registri diversi. Pedali, salti e riprese del motivo permettono di progettare un arco senza affidarsi soltanto alle cadenze. Le attività non esauriscono i molti organici e linguaggi di Metheny: invitano ad ascoltare come la melodia dialoga con basso e batteria e come una frase trova il proprio respiro.
 
 Obiettivi e prerequisiti

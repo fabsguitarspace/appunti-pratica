@@ -11,6 +11,9 @@ Non dimenticare: sono tutte forme **trasportabili**.
 Accordi maggiori
 ~~~~~~~~~~~~~~~~
 
+.. index::
+   single: Accordo maggiore
+
 In sostanza ci sono 3 forme base quando incontriamo un accordo maggiore.
 Due di queste forme hanno la tonica sulla 6ª corda. L'altra ha la tonica sulla 5ª corda. La scelta dipende dalla tonalità in cui ci troviamo.
 
@@ -34,6 +37,9 @@ Soprattutto gli shell voicing sono i migliori in assoluto per l'**accompagnament
 Accordi minori
 ~~~~~~~~~~~~~~
 
+.. index::
+   single: Accordo minore
+
 In sostanza abbiamo cinque accordi minori di riferimento (più due shell). 
 
 .. hint::
@@ -53,6 +59,9 @@ In sostanza abbiamo cinque accordi minori di riferimento (più due shell).
 Accordi dominanti
 ~~~~~~~~~~~~~~~~~
 
+.. index::
+   single: Accordo dominante
+
 Anche per gli **accordi dominanti** abbiamo cinque accordi di riferimento (più due shell). 
 
 
@@ -68,6 +77,9 @@ Anche per gli **accordi dominanti** abbiamo cinque accordi di riferimento (più 
 
 Accordi semidiminuiti
 ~~~~~~~~~~~~~~~~~~~~~
+
+.. index::
+   single: Accordo semidiminuito
 
 Per gli accordi semidiminuiti (o m7♭5) abbiamo solo 2 forme essenziali, più due shell. 
 
@@ -87,6 +99,9 @@ L’ultima forma è una riduzione senza fondamentale che conserva terza minore, 
 
 Accordi diminuiti
 ~~~~~~~~~~~~~~~~~
+
+.. index::
+   single: Accordo diminuito
 
 Per gli accordi diminuiti abbiamo solo 3 forme essenziali:
 
@@ -108,6 +123,9 @@ Per gli accordi diminuiti abbiamo solo 3 forme essenziali:
 
 Le famiglie di voicing
 ----------------------
+
+.. index::
+   single: Voicing
 
 Un **voicing** è il modo di disporre le note di un accordo sulla tastiera: quali note suonare, in che ordine dal basso e su quali corde. Le forme di questo capitolo appartengono a poche **famiglie**, ciascuna con una regola di costruzione e un uso tipico. Conoscere la regola vale più che memorizzare i disegni: dalla regola le forme si ritrovano in ogni tonalità e su ogni gruppo di corde.
 
@@ -183,6 +201,9 @@ Le convenzioni sono le stesse per tutte le famiglie: **niente corde a vuoto**, *
 Shell voicings
 ----------------
 
+.. index::
+   single: Shell voicing
+
 Uno **shell voicing** riduce un accordo alle note necessarie a delinearne la struttura. Per gli accordi di settima partiamo da **fondamentale, terza e settima**, omettendo la quinta. Tre note bastano per distinguere maggiore settima, minore settima e dominante, ma non descrivono da sole ogni possibile qualità o alterazione dell’accordo. Con basso di terza riordiniamo le stesse tre note; con basso di quinta usiamo quinta, terza e settima, senza fondamentale.
 
 Il numero di note non rende uno shell una triade: una triade maggiore o minore usa fondamentale, terza e quinta; lo shell di settima qui studiato usa invece fondamentale, terza e settima. È la scelta degli intervalli a definirne il ruolo.
@@ -195,6 +216,10 @@ Negli audio ogni accordo dura quattro pulsazioni a **60 BPM**, senza accompagnam
 
 Le note che definiscono la sonorità
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. index::
+   single: Note guida
+   see: Guide tones; Note guida
 
 Nel riferimento su Do:
 
@@ -378,6 +403,9 @@ Per un confronto sul metodo a tre note: `Tom Lippincott, Shell Voicings
 Triadi strette e late
 ---------------------
 
+.. index::
+   single: Triadi strette e late
+
 Una triade usata come voicing ha tre note soltanto: fondamentale, terza e quinta, senza settima. Nel capitolo :doc:`3-conoscere-la-tastiera` le triadi servono a orientarsi sulla tastiera; qui diventano **accordi d’accompagnamento**. Suonano leggere e chiare, lasciano spazio al basso e al solista e, sopra un basso diverso dalla loro fondamentale, diventano accordi più ricchi: è l’idea della triade come struttura superiore, applicata nello studio :ref:`modern-04`.
 
 Le famiglie sono due:
@@ -444,6 +472,9 @@ Senza settime la progressione è più aperta: le note guida le portano il basso 
 Quattro voci: drop 2, drop 3, drop 2 e 4
 ----------------------------------------
 
+.. index::
+   single: Drop 2
+
 Un accordo di settima in **posizione stretta** ha le quattro note dentro un’ottava: Do Mi Sol Si. Al pianoforte si suona con una mano; sulla chitarra, con le corde accordate per quarte, è quasi sempre impraticabile. Le famiglie *drop* risolvono il problema abbassando di un’ottava una o due voci, contate **dall’alto**. In Do Mi Sol Si la prima voce è Si, la seconda Sol, la terza Mi, la quarta Do:
 
 - **drop 2**: scende la seconda voce, Sol → **Sol Do Mi Si**;
@@ -509,10 +540,16 @@ Sono le stesse note guida degli :ref:`shell-voicings`, Do–Si e Fa–Fa–Mi, m
 Drop 3
 ~~~~~~
 
+.. index::
+   single: Drop 3
+
 Nel drop 3 fra il basso e le altre voci rimane una **corda muta**: la quinta nelle forme sulle corde 6–4–3–2, la quarta nelle forme sulle corde 5–3–2–1. Con la fondamentale al basso la quinta sta al canto. Gli esempi in tutte le qualità sono nella sezione :ref:`drop3-chord-melody` del chord melody; per accompagnare valgono le stesse forme, suonate sui tempi forti e sugli accordi lunghi.
 
 Drop 2 e 4
 ~~~~~~~~~~
+
+.. index::
+   single: Drop 2 e 4
 
 Nel drop 2 e 4 le corde mute sono due: la quarta nelle forme sulle corde 6–5–3–2, la terza nelle forme sulle corde 5–4–2–1. Con la fondamentale al basso la disposizione è **R–5–3–7**: la settima va al canto e la terza sta nel mezzo, ben separata dal basso. Nella prima riga Do sulla sesta corda, nella seconda Fa sulla quinta, nell’ordine maj7, 7, m7, m7(♭5).
 
@@ -537,6 +574,10 @@ Per suonare queste forme in tutte le tonalità, nei rivolti, nel ciclo delle qua
 
 Voicing senza fondamentale
 --------------------------
+
+.. index::
+   single: Senza fondamentale
+   see: Rootless; Senza fondamentale
 
 Quando suoni con un bassista la fondamentale c’è già: la suona lui, un’ottava o due più in basso. I **voicing senza fondamentale** (*rootless*) gliela lasciano e usano le quattro voci per le note che contano: le due **note guida**, terza e settima, e due colori scelti fra quinta, nona e tredicesima. Hai già incontrato l’idea negli shell con basso di quinta (:ref:`shell-voicings`) e nel G7(♭9) con il Si al basso del capitolo :doc:`7-progressioni`.
 
@@ -609,6 +650,9 @@ Lo strumento :ref:`Accordi <strumenti-accordi>` ha la famiglia «Senza fondament
 
 Vocabolario avanzato
 --------------------
+
+.. index::
+   single: Vocabolario degli accordi
 
 Partiamo subito con una premessa: qui non stiamo cercando **forme**, ma vogliamo costruire famiglie di suono attorno a note reali. 
 
@@ -1533,6 +1577,10 @@ Per approfondire il rapporto fra melodia, toni cordali e tensioni:
 Strutture superiori
 -------------------
 
+.. index::
+   single: Struttura superiore
+   see: Upper structure; Struttura superiore
+
 Una **struttura superiore** (*upper structure*) è una triade maggiore suonata sopra una nota guida. La nota guida, terza o settima, dice la qualità dell’accordo; la triade porta le tensioni. La fondamentale la suona il basso, come nei :ref:`voicing senza fondamentale <voicing-senza-fondamentale>`. Sulla chitarra la nota guida sta sulla corda più grave del gruppo (quinta o quarta) e la triade, stretta, sulle tre corde sopra.
 
 .. list-table::
@@ -1596,6 +1644,10 @@ Nella risoluzione Mi resta fermo e le altre tre voci scendono o salgono di un se
 Voicing per quarte
 ------------------
 
+.. index::
+   single: Voicing per quarte
+   see: Quartale; Voicing per quarte
+
 Nei **voicing per quarte** (detti anche *quartali*) le note si sovrappongono per quarte giuste invece che per terze. Non hanno la direzione di un accordo per terze: il suono è aperto, sospeso, tipico del jazz modale degli anni ’60. Sulla chitarra, accordata per quarte, vengono naturali: stesso tasto su corde vicine, tranne fra 3ª e 2ª corda, dove la voce sale di un tasto.
 
 Le regole sono quelle del capitolo:
@@ -1645,6 +1697,9 @@ Lo studio :ref:`modern-03` del capitolo 9 porta queste forme sopra un pedale di 
 Cluster
 -------
 
+.. index::
+   single: Cluster
+
 Un **cluster** (voicing a grappolo) mette due voci vicine a distanza di **seconda**. La seconda crea attrito: il suono diventa denso e moderno, vicino a quello del pianoforte. Sulla chitarra una seconda fra corde vicine chiede di tornare indietro di tre tasti, due fra 3ª e 2ª corda: per questo i cluster sono forme raccolte e la 3ª e la 2ª corda vi compaiono spesso.
 
 Le regole dello strumento e del capitolo:
@@ -1671,6 +1726,9 @@ Nell’esempio Cmaj9 (Sol Re Mi Si) e C6/9 (Sol Re Mi La) hanno la seconda Re–
 
 Voicing per il chord melody
 -----------------------------
+
+.. index::
+   single: Chord melody
 
 Nel **chord melody** la chitarra fa tutto da sola: canta il tema, fa sentire l’armonia e, quando può, suggerisce il basso. Il problema non è trovare *un* accordo per ogni sigla, ma trovare l’accordo che sta **sotto quella nota della melodia**, in quel punto della tastiera, senza interrompere il canto.
 
@@ -1754,6 +1812,9 @@ Per la dominante, il minore settima e il semidiminuito la logica è identica: ca
 La melodia guida, le voci interne seguono
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+.. index::
+   single: Nota al canto
+
 Nel II–V–I che segue la melodia è **Do – Si – Si – La**: settima di Dm7, terza di G7, settima di Cmaj7, sesta di C6. Nessuna delle voci inferiori si muove più di un tono: La scende a Sol, Re scende a Do, Fa scende a Mi. È lo stesso movimento delle note guida studiato con gli shell, ma ora porta una melodia sopra di sé.
 
 .. image:: _static/music/cm-drop2-ii-v-i.*
@@ -1812,6 +1873,9 @@ Nell’esempio la melodia è **Fa – Fa – Mi – Sol** su Dm7 | G7 | Cmaj7 | 
 Diminuiti di passaggio con nota comune
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+.. index::
+   single: Diminuito di passaggio
+
 Quando l’armonia sale per gradi (I – IIm – IIIm) puoi inserire un accordo diminuito fra un accordo e l’altro. Nel chord melody il trucco più elegante è tenere **la stessa nota al canto** sopra l’accordo di partenza e il diminuito: la melodia resta ferma, le voci interne salgono di semitono.
 
 La sequenza è **C6 – C♯°7 – Dm7 – D♯°7 – Em7**, con melodia Sol – Sol – La – La – Si. Ascolta le voci interne: La → Si♭, Do → Do♯, Fa → Fa♯, Re → Re♯. È il collante cromatico descritto in `Armonia diminuita — Teoria
@@ -1830,6 +1894,9 @@ La sequenza è **C6 – C♯°7 – Dm7 – D♯°7 – Em7**, con melodia Sol �
 
 Scala di sesta diminuita armonizzata
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. index::
+   single: Scala di sesta diminuita
 
 Il problema più comune nel chord melody è questo: la melodia passa per note che **non appartengono all’accordo**. Se armonizzi ogni nota con un accordo diverso, la frase si spezza; se suoni le note da sole, l’armonia sparisce.
 

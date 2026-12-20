@@ -3,6 +3,9 @@
 Scala blues — Cm7 (anche C7 nel blues)
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+.. index::
+   single: Scala blues
+
 **Formula:** 1 – ♭3 – 4 – ♭5 – 5 – ♭7.
 
 .. image:: _diagrams/scale/blues-c6.*

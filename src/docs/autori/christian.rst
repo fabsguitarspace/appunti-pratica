@@ -3,6 +3,9 @@
 Charlie Christian
 =================
 
+.. index::
+   single: Christian, Charlie
+
 Qui il punto di partenza è il riff: un’idea breve che può sostenere ripetizione, risposta e sviluppo. Il suono della chitarra elettrica permette di lavorare su chiarezza dell’attacco e continuità della linea senza perdere la funzione ritmica. Le frasi degli esercizi attraversano seste, dominanti e II–V–I; il loro valore sta nel rapporto con i cambi e con la pulsazione.
 
 Obiettivi e prerequisiti

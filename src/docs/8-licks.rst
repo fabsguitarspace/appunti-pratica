@@ -1,6 +1,9 @@
 Licks
 =====
 
+.. index::
+   single: Lick
+
 Una progressione descrive il percorso armonico; un lick è una breve frase che lo rende udibile. Il lavoro di questo capitolo parte dalle griglie di :doc:`7-progressioni`: prima riconosci il punto in cui ti trovi, poi scegli un’idea, la canti e la trasformi.
 
 La raccolta contiene **50 licks originali**, dieci per categoria: maggiori, minori, dominanti, progressioni bebop e blues. Non sono trascrizioni attribuite a musicisti del repertorio. Lavorano su arpeggi, cromatismi, note d’approccio, enclosure, cambi di registro e note bersaglio: materiali da collegare all’ascolto del linguaggio bebop.
@@ -55,6 +58,11 @@ Le basi di Progressioni sono a 60 BPM e usano accordi lunghi; puoi provarci i li
 Avvicinare un bersaglio
 ~~~~~~~~~~~~~~~~~~~~~~~~~
 
+.. index::
+   single: Nota di avvicinamento
+   single: Enclosure
+   see: Approach note; Nota di avvicinamento
+
 Una **nota d’approccio** conduce a una nota scelta come bersaglio, spesso per semitono. Un’**enclosure** circonda il bersaglio da sopra e da sotto prima di raggiungerlo. Per esempio Fa–Re♯–Mi circonda Mi; il senso della figura dipende anche dal punto ritmico in cui arriva Mi.
 
 Un cromatismo non richiede sempre un nuovo accordo. Ascolta dove conduce e quanto dura. Nei licks seguenti molte note estranee sono brevi collegamenti: fermare e prolungare proprio quella nota cambia la frase e può richiedere un’altra scelta armonica.
@@ -77,6 +85,9 @@ Per l’ascolto del linguaggio confronta anche registrazioni bebop e trascrizion
 
 Accordi maggiori
 ------------------
+
+.. index::
+   single: Lick; su accordi maggiori
 
 Usa M01–M10 su Cmaj7 o C6 come indicato nella singola griglia. M01, M02 e gli altri esempi Cmaj7 entrano nelle due battute di tonica del II–V–I maggiore. Per i due esempi C6 scegli esplicitamente quel colore di tonica.
 
@@ -287,6 +298,9 @@ La pausa iniziale lascia spazio; Re♯–Mi e Fa♯–Sol indicano i bersagli.
 Accordi minori
 ----------------
 
+.. index::
+   single: Lick; su accordi minori
+
 Distingui Cm7, Cm6 e Cm(maj7): ogni lick dichiara la propria sonorità. Per studiare una frase statica prolunga quell’accordo per due battute; non sovrapporla senza controllo ai cambi del II–V–I minore.
 
 :ref:`N01 <lick-n01>` · :ref:`N02 <lick-n02>` · :ref:`N03 <lick-n03>` · :ref:`N04 <lick-n04>` · :ref:`N05 <lick-n05>` · :ref:`N06 <lick-n06>` · :ref:`N07 <lick-n07>` · :ref:`N08 <lick-n08>` · :ref:`N09 <lick-n09>` · :ref:`N10 <lick-n10>`
@@ -496,6 +510,9 @@ La frase entra sul levare e chiude con Si–Do.
 Accordi dominanti
 -------------------
 
+.. index::
+   single: Lick; su accordi dominanti
+
 Questi dieci esempi lavorano su due battute di G7, con nona minore quando indicata. Se nel giro G7 dura una sola battuta, estrai una cellula. La frase può terminare su un tono del V e trovare il completamento sul Do dell’accordo successivo.
 
 :ref:`D01 <lick-d01>` · :ref:`D02 <lick-d02>` · :ref:`D03 <lick-d03>` · :ref:`D04 <lick-d04>` · :ref:`D05 <lick-d05>` · :ref:`D06 <lick-d06>` · :ref:`D07 <lick-d07>` · :ref:`D08 <lick-d08>` · :ref:`D09 <lick-d09>` · :ref:`D10 <lick-d10>`
@@ -704,6 +721,9 @@ Pausa iniziale, salto verso la nona e ritorno alla terza.
 
 Progressioni bebop tipiche
 ----------------------------
+
+.. index::
+   single: Lick; progressioni bebop
 
 Le frasi seguono quattro battute con accordi diversi: II–V–I, turnaround, dominanti secondarie, tritono, backdoor e cambi di centro. Leggi la variante scritta qui e confrontala con il percorso collegato in Progressioni.
 
@@ -915,6 +935,9 @@ Si–Do collega Sol a Do; La e Mi♭ sostengono poi il V di Si♭.
 
 Blues
 -------
+
+.. index::
+   single: Lick; blues
 
 Ogni frase ha quattro battute. Il testo indica la finestra della forma o la variante: blues di base, jazz, minore o una riduzione didattica. Prima conta il chorus, poi scegli dove entrare.
 
@@ -1172,6 +1195,9 @@ Non usare automaticamente queste finestre sul blues jazz: quick change, diminuit
 
 Dal lick memorizzato al vocabolario
 -------------------------------------
+
+.. index::
+   single: Lick; dal lick al vocabolario
 
 Trasporta una frase in una seconda tonalità partendo dagli intervalli rispetto agli accordi. Per esempio, se Mi è terza di Cmaj7, su Fmaj7 il bersaglio corrispondente è La. Trasporta anche le note d’approccio, non soltanto l’arpeggio.
 

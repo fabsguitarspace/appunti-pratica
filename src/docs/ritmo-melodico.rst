@@ -3,6 +3,9 @@
 Ritmo melodico
 ==============
 
+.. index::
+   single: Ritmo melodico
+
 Due frasi con le stesse note possono sembrare due idee diverse. Basta che una cominci sull'uno e l'altra sull'«e» del due, che una corra in crome e l'altra lasci spazio, che una si fermi prima della stanghetta e l'altra la attraversi. Spesso chi ascolta riconosce prima il ritmo e solo dopo le altezze.
 
 Di solito si impara il contrario: prima le note giuste, poi un ritmo qualsiasi per suonarle, quasi sempre crome dall'inizio alla fine. Questa pagina rovescia l'ordine. Scegli prima la **figura ritmica**, cioè quante note, dove cadono nella battuta e quanto durano; poi ci metti dentro le note che già conosci. Il ritmo diventa una scelta, come la scala o la struttura.
@@ -24,6 +27,9 @@ Ogni esempio ha pentagramma e tablatura allineati, con le convenzioni di :doc:`l
 
 Prima di cominciare: un metronomo che non suona sempre
 ------------------------------------------------------
+
+.. index::
+   single: Metronomo; con pause
 
 Quasi tutti gli esercizi di questa pagina funzionano meglio se il metronomo **non** suona su tutte le pulsazioni:
 
@@ -111,6 +117,9 @@ Nello strumento: famiglia **Note per battuta** (da una a sette note, con lo stes
 Lo stesso gruppo da ogni punto della battuta
 --------------------------------------------
 
+.. index::
+   single: Spostamento ritmico
+
 Prendi un gruppo di **quattro crome consecutive**. In una battuta di 4/4 ci sono otto crome, quindi il gruppo può partire da otto punti diversi: sull'uno, sull'«e» dell'uno, sul due, e così via fino all'«e» del quattro. Ogni partenza dà alla stessa linea un carattere diverso.
 
 **R3. Quattro crome da quattro punti della battuta.**
@@ -184,6 +193,9 @@ Nello strumento: famiglia **Crome consecutive**, con la partenza fissa, tutte le
 Terzine e semicrome consecutive
 -------------------------------
 
+.. index::
+   single: Terzina
+
 Lo stesso lavoro si fa con le **terzine**. In una battuta di 4/4 ci sono dodici crome di terzina: un gruppo di note consecutive può partire da dodici punti. Un modo efficace per cominciare è suonare due gruppi di terzina, sei posizioni, ma **farne sentire solo quattro**.
 
 **R5. Terzine: quattro note su sei.**
@@ -236,6 +248,9 @@ Nello strumento: famiglia **Ritmi di una battuta** (quattordici figure originali
 
 Cicli che attraversano la stanghetta
 ------------------------------------
+
+.. index::
+   single: Ciclo ritmico
 
 Una figura può durare **tre pulsazioni** invece di quattro. Ripetuta di continuo sopra il 4/4, comincia ogni volta in un punto diverso della battuta e torna sull'uno solo dopo tre battute: quattro cicli di tre pulsazioni valgono tre battute di quattro. È un tipo di **emiolia**.
 
@@ -363,6 +378,9 @@ Nello strumento: in **Come** scegli **Sequenza di scala**. La sequenza va avanti
 Anticipare e ritardare la risoluzione
 -------------------------------------
 
+.. index::
+   single: Ritardo di risoluzione
+
 R4 anticipa l'accordo di mezza pulsazione. Puoi anticiparlo di una pulsazione, di una e mezza, di due; oppure **risolvere in ritardo**, restando sull'accordo precedente mentre il nuovo è già arrivato. Il ritardo crea un attrito breve che si scioglie quando la nota arriva.
 
 **R9. Anticipare e ritardare la risoluzione.**
@@ -436,6 +454,9 @@ Prova anche a **suonare solo gli accenti**, come una sezione di fiati in un'orch
 
 Sentire il brano in 4, in 2 o in 1
 ----------------------------------
+
+.. index::
+   single: Pulsazione; in 4, in 2, in 1
 
 Lo stesso brano può essere sentito in quattro pulsazioni per battuta, in due (l'uno e il tre, a metà tempo) o in una. Suona un chorus pensando in quattro, poi uno pensando in due: le idee prendono un'altra forma e il brano sembra più rilassato. I tempi veloci sono più facili in due; per un fraseggio lirico, quasi da ballad, prova a sentire una sola pulsazione per battuta.
 

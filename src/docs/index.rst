@@ -26,6 +26,7 @@ Realizzati con l'assistenza dell'intelligenza artificiale.
   9-modern-jazz-fusion
   10-percorsi-autore
   11-strumenti-per-la-pratica
+  genindex
   Glossario (in Teoria) <https://appunti-di-teoria-e-armonia-per-chitarra-jazz.readthedocs.io/it/latest/glossario.html>
   note-di-rilascio
 

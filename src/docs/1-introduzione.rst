@@ -164,6 +164,9 @@ Cosa significa “praticare”?
 Studio, suonare, performare: tre parole, tre stati mentali
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+.. index::
+   single: Studio; studiare suonare performare
+
 Molti si incastrano perché chiamano tutto “pratica”. E poi succede che:
 
 - quando studiano si sentono in colpa perché non stanno “suonando”
@@ -325,6 +328,9 @@ non come obiettivo.
 Il metodo “a mattoncini”: 5 minuti che valgono più di 50
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+.. index::
+   single: Studio; metodo a mattoncini
+
 Il problema più grande non è studiare male ma non studiare mai perché
 aspetti “il momento giusto”. Quel momento spesso non arriva. La vita è
 piena. La stanchezza pure.
@@ -364,6 +370,9 @@ minuti al giorno sono un sistema.
 
 Il quaderno di bordo: cosa segnare, cosa ignorare
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. index::
+   single: Studio; quaderno di bordo
 
 Il quaderno di bordo non è un diario emotivo e non è un registro
 scolastico. È un oggetto pratico che serve a una cosa sola: ridurre la

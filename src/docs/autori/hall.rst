@@ -3,6 +3,9 @@
 Jim Hall
 ========
 
+.. index::
+   single: Hall, Jim
+
 Il lavoro riguarda la scelta di quando intervenire e quali voci mettere in relazione. Una cellula breve può svilupparsi attraverso silenzio, spostamento e risposta; le coppie di note possono far sentire un accordo senza riempire tutto il registro. L’ascolto in duo aiuta a distinguere iniziativa, sostegno e dialogo: il compito non è riprodurre ogni accordo che si conosce.
 
 Obiettivi e prerequisiti

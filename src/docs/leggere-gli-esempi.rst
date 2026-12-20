@@ -8,6 +8,11 @@ ciò che cambia da un esempio all'altro.
 Pentagramma, tablatura e diagrammi
 ----------------------------------
 
+.. index::
+   single: Pentagramma
+   single: Tablatura
+   single: Diagrammi
+
 - Pentagramma e tablatura sono allineati, in accordatura standard
   Mi–La–Re–Sol–Si–Mi. La prima corda è il Mi cantino.
 - Il pentagramma usa la chiave di violino ottavizzata della chitarra: le note

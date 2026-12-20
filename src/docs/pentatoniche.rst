@@ -3,6 +3,9 @@
 Pentatoniche
 ============
 
+.. index::
+   single: Pentatonica
+
 Una pentatonica è una scala di cinque note qualsiasi. In questa pagina la usi come materiale per costruire linee: impari a muoverti dentro la collezione, a costruire formule di quattro note, a scegliere quale pentatonica suonare su un accordo e a usare le pentatoniche alterate.
 
 Le mappe sulla tastiera sono nel capitolo Scale, in :ref:`scale-pentatoniche` (sei collezioni di riferimento). Formule e relazioni fra le collezioni sono nel volume di Teoria, `Scala pentatonica <https://appunti-di-teoria-e-armonia-per-chitarra-jazz.readthedocs.io/it/latest/4-scale.html#scala-pentatonica>`__.
@@ -108,6 +111,9 @@ Una formula suonata in crome continue diventa presto un esercizio. Applica a P1 
 Scegliere la pentatonica sull'accordo
 -------------------------------------
 
+.. index::
+   single: Pentatonica; scelta sull'accordo
+
 Su un accordo minore settima con funzione dorica hai almeno tre pentatoniche minori: sulla fondamentale, sulla quinta e sulla seconda. Su Dm7:
 
 - Re minore: 1–♭3–4–5–♭7;
@@ -165,6 +171,9 @@ La prima contiene la terza; le altre due la lasciano all'accompagnamento e aggiu
 
 Pentatoniche alterate
 ---------------------
+
+.. index::
+   single: Pentatonica; alterata
 
 Su semidiminuiti e dominanti le tre pentatoniche minori non bastano. Servono collezioni ottenute dalla minore cambiando una nota. Partendo da Do minore pentatonica, Do–Mi♭–Fa–Sol–Si♭:
 
@@ -241,6 +250,9 @@ Il volume di Teoria spiega da dove vengono e indica su quali accordi si usano, i
 
 Poli-pentatoniche
 -----------------
+
+.. index::
+   single: Pentatoniche sovrapposte
 
 Quanto una pentatonica suona lontana da un'altra si misura contando le note comuni. Rispetto a Mi minore pentatonica, La e Si minore ne hanno quattro; Mi♭, Fa e Si♭ minore nessuna. La tabella completa è nel volume di Teoria, nella stessa sezione sulle pentatoniche sovrapposte.
 

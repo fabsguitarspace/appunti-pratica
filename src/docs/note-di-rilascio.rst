@@ -13,6 +13,7 @@ Il capitolo Accordi tratta tutte le famiglie di voicing per chitarra jazz, con g
 20 dicembre 2026
 ~~~~~~~~~~~~~~~~
 
+- **Indice analitico:** nuovo indice in fondo al sommario, con gli argomenti del volume (tecnica, scale, voicing, progressioni, licks, percorsi d'autore) e rinvii dai termini inglesi e dai sinonimi.
 - **Glossario:** il glossario comune, che vive negli Appunti di Teoria, è nel sommario.
 - **Percorsi d'autore:** ogni pagina rimanda agli ascolti dello stesso musicista negli Appunti di Storia della Chitarra Jazz, per il contesto storico.
 - **Strumento Scale, gradi portanti:** l'opzione «Note» indica come portanti i gradi della scheda rispetto all'accordo di riferimento, non quelli contati dalla tonica della scala: nella pentatonica maggiore ♭2 da Do sopra A7(♯9), Do è un colore (♯9) (:ref:`strumenti-scale`).

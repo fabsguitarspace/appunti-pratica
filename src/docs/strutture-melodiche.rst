@@ -3,6 +3,9 @@
 Strutture melodiche e costruzione della frase
 =============================================
 
+.. index::
+   single: Strutture melodiche
+
 Una scala ti mostra un insieme di suoni. Una frase sceglie quali usare, in quale ordine e con quali durate. Fra le due cose puoi lavorare con una struttura più piccola: poche note di cui riconosci gli intervalli e il rapporto con l’accordo.
 
 Prendi Do–Re–Mi–Sol. Rispetto a Do sono 1–2–3–5. Se le suoni Mi–Sol–Re–Do, il materiale resta lo stesso; cambia il percorso. Se lasci una pausa dopo Mi–Sol, cambia anche l’attesa di chi ascolta.
@@ -203,6 +206,9 @@ Ogni struttura è la precedente spostata di una quinta. Su Cmaj7, 5–9 è Sol�
 Scegliere le permutazioni
 ~~~~~~~~~~~~~~~~~~~~~~~~~
 
+.. index::
+   single: Permutazione
+
 Quattro note si possono ordinare in 24 modi. Non serve studiarli tutti: scegline quattro, uno che parte da ciascuna nota della struttura. Così eviti il rischio più comune, partire sempre da 1 o da 5.
 
 **Scopo.** Rendere disponibili gli ordini che cominciano da 2 e da 3.
@@ -236,6 +242,9 @@ Quattro note si possono ordinare in 24 modi. Non serve studiarli tutti: scegline
 
 Rivolti lineari
 ~~~~~~~~~~~~~~~
+
+.. index::
+   single: Rivolti lineari
 
 Come un accordo, anche una struttura ha quattro rivolti: ciascuna delle sue note può essere la più grave. Una permutazione suonata nei quattro rivolti conserva l'ordine dei gradi ma cambia gli intervalli fra le note.
 
@@ -409,6 +418,9 @@ La più importante delle aggiuntive è 3–7, perché contiene terza e settima, 
 
 Cambiare ordine e registro
 --------------------------
+
+.. index::
+   single: Registro
 
 **Scopo.** Trasformare il percorso conservando il materiale.
 

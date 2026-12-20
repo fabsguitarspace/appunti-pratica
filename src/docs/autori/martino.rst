@@ -3,6 +3,9 @@
 Pat Martino
 ===========
 
+.. index::
+   single: Martino, Pat
+
 Organizziamo la linea intorno a un’area minore riconoscibile e osserviamo come cambia significato sopra accordi diversi. La continuità delle crome richiede controllo del percorso e dei bersagli, non soltanto velocità. Le conversioni qui sono esempi circoscritti e verificati nota per nota; il materiale didattico di Martino approfondisce un sistema più ampio, che non viene ridotto a una formula universale.
 
 Obiettivi e prerequisiti

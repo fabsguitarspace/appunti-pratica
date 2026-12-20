@@ -3,6 +3,10 @@
 Maggiore (ionica) — Cmaj7
 ~~~~~~~~~~~~~~~~~~~~~~~~~
 
+.. index::
+   single: Scala maggiore
+   see: Ionica; Scala maggiore
+
 **Formula:** 1 – 2 – 3 – 4 – 5 – 6 – 7.
 
 .. image:: _diagrams/scale/maggiore-c6.*
@@ -41,6 +45,9 @@ Confronta 4 e 3: il Fa può creare attrito sul Mi; prova a risolverlo senza evit
 Dominante (misolidia) — C7
 ~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+.. index::
+   single: Scala misolidia
+
 **Formula:** 1 – 2 – 3 – 4 – 5 – 6 – ♭7.
 
 .. image:: _diagrams/scale/misolidia-c6.*
@@ -76,6 +83,9 @@ Confrontala con la maggiore: cambia la settima. Fai sentire la risoluzione di Si
 
 Dorica — Cm7
 ~~~~~~~~~~~~
+
+.. index::
+   single: Scala dorica
 
 **Formula:** 1 – 2 – ♭3 – 4 – 5 – 6 – ♭7.
 
@@ -113,6 +123,9 @@ Alterna Mi♭ e La su un Cm7 tenuto: la sesta maggiore distingue questo colore d
 Locria — Cm7♭5
 ~~~~~~~~~~~~~~
 
+.. index::
+   single: Scala locria
+
 **Formula:** 1 – ♭2 – ♭3 – 4 – ♭5 – ♭6 – ♭7.
 
 .. image:: _diagrams/scale/locria-c6.*
@@ -148,6 +161,9 @@ Suona prima il semidiminuito, poi ascolta Re♭ e Sol♭. Prova a risolvere vers
 
 Locria con seconda naturale — Cm7♭5
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. index::
+   single: Scala locria ♮2
 
 **Formula:** 1 – 2 – ♭3 – 4 – ♭5 – ♭6 – ♭7.
 
@@ -187,6 +203,10 @@ Mantieni il semidiminuito e confronta Re con Re♭ della locria: la nona cambia,
 Diminuita tono-semitono — Cdim7
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+.. index::
+   single: Scala diminuita; tono-semitono
+   see: Ottatonica; Scala diminuita
+
 **Formula:** 1 – 2 – ♭3 – 4 – ♭5 – ♭6 – ♭♭7 – 7.
 
 .. image:: _diagrams/scale/diminuita-ts-c6.*
@@ -222,6 +242,9 @@ Alterna un tono e un semitono da Do. Individua Do–Mi♭–Sol♭–Si♭♭ (L
 
 Lidia — Cmaj7(♯11)
 ~~~~~~~~~~~~~~~~~~
+
+.. index::
+   single: Scala lidia
 
 **Formula:** 1 – 2 – 3 – ♯4 – 5 – 6 – 7.
 
@@ -259,6 +282,9 @@ Sostituisci Fa con Fa♯ rispetto alla maggiore. Ascolta questa tensione anche s
 Lidia aumentata — Cmaj7(♯5)
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+.. index::
+   single: Scala lidia aumentata
+
 **Formula:** 1 – 2 – 3 – ♯4 – ♯5 – 6 – 7.
 
 .. image:: _diagrams/scale/lidia-aumentata-c6.*
@@ -294,6 +320,9 @@ Confronta Sol♯ con Sol della lidia e fai sentire la triade aumentata Do–Mi�
 
 Diminuita semitono-tono — C7(♭9), C7(♯9)
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. index::
+   single: Scala diminuita; semitono-tono
 
 **Formula:** 1 – ♭2 – ♯2 – 3 – ♯4 – 5 – 6 – ♭7.
 
@@ -331,6 +360,9 @@ Parti da Do per semitono. Confronta ♭9 e ♯9 e nota la tredicesima naturale; 
 Misolidia ♭6 — C7(♭13)
 ~~~~~~~~~~~~~~~~~~~~~~
 
+.. index::
+   single: Scala misolidia ♭6
+
 **Formula:** 1 – 2 – 3 – 4 – 5 – ♭6 – ♭7.
 
 .. image:: _diagrams/scale/misolidia-b6-c6.*
@@ -366,6 +398,10 @@ Confronta La♭ con La della misolidia: la terza resta maggiore, cambia la tredi
 
 Alterata (superlocria) — C7alt
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. index::
+   single: Scala alterata
+   see: Superlocria; Scala alterata
 
 **Formula:** 1 – ♭2 – ♯2 – 3 – ♭5 – ♭6 – ♭7.
 
@@ -405,6 +441,9 @@ Le tensioni sono ♭9, ♯9, ♭5 (o ♯11) e ♭13. Prova una alla volta, poi r
 Frigia dominante (misolidia ♭9 ♭13) — C7(♭9)
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+.. index::
+   single: Scala frigia dominante
+
 **Formula:** 1 – ♭2 – 3 – 4 – 5 – ♭6 – ♭7.
 
 .. image:: _diagrams/scale/frigia-dominante-c6.*
@@ -440,6 +479,9 @@ Deriva dalla minore armonica di Fa: è il suo quinto grado. La minore armonica n
 
 Lidia dominante — C7(♯11)
 ~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. index::
+   single: Scala lidia dominante
 
 **Formula:** 1 – 2 – 3 – ♯4 – 5 – 6 – ♭7.
 
@@ -479,6 +521,10 @@ Rispetto alla misolidia cambia solo la quarta: confronta Fa e Fa♯ sullo stesso
 Toni interi (esatonale) — C7(♯5)
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+.. index::
+   single: Scala a toni interi
+   see: Esatonale; Scala a toni interi
+
 **Formula:** 1 – 2 – 3 – ♯4 – ♯5 – ♭7.
 
 .. image:: _diagrams/scale/toni-interi-c6.*
@@ -514,6 +560,9 @@ Tutti i passi sono toni. Isola Do–Mi–Sol♯ e sperimenta la risoluzione di S
 
 Minore melodica — Cm(maj7)
 ~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. index::
+   single: Minore melodica
 
 **Formula:** 1 – 2 – ♭3 – 4 – 5 – 6 – 7.
 
@@ -551,6 +600,10 @@ Usa gli stessi gradi salendo e scendendo. Ascolta Mi♭ insieme a Si: è la comb
 Minore naturale (eolia) — Cm7(♭6)
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+.. index::
+   single: Minore naturale
+   see: Eolia; Minore naturale
+
 **Formula:** 1 – 2 – ♭3 – 4 – 5 – ♭6 – ♭7.
 
 .. image:: _diagrams/scale/minore-naturale-c6.*
@@ -587,6 +640,9 @@ Confronta La♭ con La della dorica. Verifica come suona la sesta minore su un a
 Frigia — Csus4(♭9)
 ~~~~~~~~~~~~~~~~~~
 
+.. index::
+   single: Scala frigia
+
 **Formula:** 1 – ♭2 – ♭3 – 4 – 5 – ♭6 – ♭7.
 
 .. image:: _diagrams/scale/frigia-c6.*
@@ -622,6 +678,9 @@ Mantieni Fa nell’accompagnamento al posto della terza. Ascolta Re♭ e Mi♭ s
 
 Dorica ♭2 — C13(♭9)sus4
 ~~~~~~~~~~~~~~~~~~~~~~~
+
+.. index::
+   single: Scala dorica ♭2
 
 **Formula:** 1 – ♭2 – ♭3 – 4 – 5 – 6 – ♭7.
 

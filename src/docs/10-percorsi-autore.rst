@@ -1,6 +1,9 @@
 Percorsi d’autore
 =================
 
+.. index::
+   single: Percorsi d'autore
+
 Ascoltare un musicista significa seguire le sue scelte nel tempo: come
 costruisce una frase, dialoga, accompagna e trasforma il materiale.
 Questi dieci percorsi collegano l’ascolto allo studio della chitarra.

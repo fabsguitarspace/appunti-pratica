@@ -4,6 +4,9 @@ Conoscere la tastiera
 Le note sulla chitarra... orientarsi senza impazzire
 ----------------------------------------------------
 
+.. index::
+   single: Tastiera; note
+
 Prima di parlare di intervalli “sotto le dita” serve una cosa molto concreta: **sapere che nota stai premendo**.
 
 Non per fare l'esame... ma perché se non sai dove sei, anche l'orecchio fa fatica ad agganciarsi.
@@ -54,6 +57,9 @@ Ti consiglio un paio di video pubblicati da Frank Vignola sul suo canale YouTube
 
 Scala cromatica
 ---------------
+
+.. index::
+   single: Scala cromatica
 
 La tastiera è organizzata sulla base della **scala cromatica**, che contiene tutte le 12 note disposte in sequenza.
 
@@ -329,6 +335,9 @@ Nel caso della chitarra jazz, la scala cromatica è particolarmente importante p
 Scale su una corda sola
 -----------------------
 
+.. index::
+   single: Scale su una corda
+
 La scala maggiore è la prima delle scale diatoniche ed è il fondamento della musica occidentale. 
 
 Suonare la scala maggiore su una corda sola ci aiuta a sviluppare una conoscenza più profonda della tastiera e a migliorare la nostra capacità di visualizzare le note e gli intervalli lungo il manico della chitarra. Soprattutto ci costringe sia a pensare alla scala come a una sequenza di intervalli, sia alle note stesse che la compongono, oltre a sviluppare un suono pulito e uniforme su tutta la corda, senza appoggiarsi a posizioni familiari o a schemi di diteggiatura.
@@ -527,6 +536,9 @@ Scala di G maggiore / E minore
 Scale 3 note per corda
 ----------------------
 
+.. index::
+   single: Tre note per corda
+
 Dopo aver seguito la scala lungo una corda sola, possiamo collegare le corde mantenendo un vincolo semplice: **suonare tre note consecutive della scala su ogni corda**, poi proseguire sulla corda successiva.
 
 Questo modo di distribuire le note ti aiuta a riconoscere gli intervalli dentro un piccolo gruppo e a ritrovare la continuità della scala quando cambi corda. Il punto è sapere quale nota stai suonando e quale viene dopo, anche quando la mano si sposta.
@@ -611,6 +623,9 @@ Nel capitolo sulle scale potrai applicare a queste distribuzioni gli esercizi ri
 
 Triadi
 ------
+
+.. index::
+   single: Triade
 
 Un arpeggio è composto dalle stesse note usate per costruire l'accordo con lo stesso nome. La differenza è che, quando esegui un accordo, suoni tutte le note simultaneamente; quando esegui un arpeggio, plettri ogni nota una alla volta. 
 

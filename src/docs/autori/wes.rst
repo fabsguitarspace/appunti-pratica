@@ -3,6 +3,9 @@
 Wes Montgomery
 ==============
 
+.. index::
+   single: Montgomery, Wes
+
 Il percorso studia la relazione fra un motivo e la sua tessitura: prima una linea, poi ottave, infine accordi. Questo arco è una possibilità di organizzazione da ascoltare e sperimentare, non uno schema obbligatorio per ogni solo di Montgomery. La chiarezza del canto e il controllo delle corde mute precedono il volume e la velocità. Il pollice è una scelta tecnica da esplorare con rilassatezza.
 
 Obiettivi e prerequisiti

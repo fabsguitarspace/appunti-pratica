@@ -1,6 +1,9 @@
 Strumenti per la pratica
 ========================
 
+.. index::
+   single: Strumenti per la pratica
+
 Gli esempi dei capitoli precedenti sono fissi: pentagramma, tablatura e audio
 scelti e rivisti uno per uno. Gli **Strumenti per la pratica** fanno il
 contrario: generano l'esercizio sul momento, nella tonalità, nella zona della

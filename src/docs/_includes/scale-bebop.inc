@@ -3,6 +3,9 @@
 Bebop di dominante — C7
 ~~~~~~~~~~~~~~~~~~~~~~~
 
+.. index::
+   single: Scala bebop; di dominante
+
 **Formula:** 1 – 2 – 3 – 4 – 5 – 6 – ♭7 – 7.
 
 .. image:: _diagrams/scale/bebop-dominante-c6.*
@@ -38,6 +41,9 @@ In discesa dal Do acuto, sui quarti cadono 1, ♭7, 5, 3.
 
 Bebop maggiore — C6
 ~~~~~~~~~~~~~~~~~~~
+
+.. index::
+   single: Scala bebop; maggiore
 
 **Formula:** 1 – 2 – 3 – 4 – 5 – ♯5 – 6 – 7.
 
@@ -75,6 +81,9 @@ In discesa dal Do acuto cadono 1, 6, 5, 3: C6, non Cmaj7. Il passaggio ♯5 si p
 Bebop minore (dorica con settima maggiore) — Cm7
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+.. index::
+   single: Scala bebop; minore
+
 **Formula:** 1 – 2 – ♭3 – 4 – 5 – 6 – ♭7 – 7.
 
 .. image:: _diagrams/scale/bebop-minore-c6.*
@@ -110,6 +119,9 @@ In discesa dal Do acuto cadono 1, ♭7, 5, ♭3.
 
 Bebop minore (dorica con terza maggiore) — Cm7 – F7
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. index::
+   single: Scala bebop; minore
 
 **Formula:** 1 – 2 – ♭3 – 3 – 4 – 5 – 6 – ♭7.
 

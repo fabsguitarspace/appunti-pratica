@@ -3,6 +3,9 @@
 George Benson
 =============
 
+.. index::
+   single: Benson, George
+
 Il percorso collega una linea che si può cantare al controllo delle dita e del ritmo. Terza blues, terza maggiore e cromatismi brevi lavorano insieme a pause e punti di arrivo; alcuni esercizi usano swing, altri un groove regolare. L’ascolto di Benson come strumentista e cantante aiuta a evitare che la tecnica diventi una sequenza di diteggiature senza respiro.
 
 Obiettivi e prerequisiti

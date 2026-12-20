@@ -16,6 +16,9 @@ Le basi che nessuno vede
 La chitarra (il setup)
 ----------------------
 
+.. index::
+   single: Setup della chitarra
+
 Prima di parlare di esercizi, facciamo una cosa poco romantica ma
 decisiva: mettiamo la chitarra nelle condizioni giuste per farti
 imparare davvero.
@@ -54,6 +57,9 @@ Non serve una chitarra *costosa*. Serve una chitarra **affidabile**.
 
 Tecnica di base… tracolla e postura
 ------------------------------------
+
+.. index::
+   single: Postura
 
 Qui stiamo parlando di tecnica nel senso più concreto possibile: non
 “velocità”, non “trucchi”, ma come metti il corpo e le mani nelle
@@ -108,6 +114,9 @@ studi diventa più stabile, più ripetibile… più tuo.
 
 Corde: resistenza e ritorno
 ---------------------------
+
+.. index::
+   single: Corde; scelta e tensione
 
 La velocità non si allena correndo. Si allena costruendo una pennata
 prevedibile e una mano sinistra stabile.
@@ -175,6 +184,9 @@ Per questo il lavoro più importante, soprattutto all'inizio, non è “quale sc
 Pulsazione, non griglia
 ~~~~~~~~~~~~~~~~~~~~~~~
 
+.. index::
+   single: Pulsazione
+
 Molti studiano il tempo come se fosse un foglio quadrettato: una griglia che devi riempire correttamente. È comprensibile... ma è un'immagine che ti porta fuori strada.
 
 La pulsazione non è un reticolo. È più vicina a:
@@ -200,6 +212,9 @@ Se rincorre, non è un problema di note. È un problema di tempo.
 
 Metronomo: amico scomodo, non tiranno
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. index::
+   single: Metronomo
 
 Il metronomo è una presenza difficile. Lo odiano in tanti perché mette in luce una cosa che non vogliamo vedere: il tempo non è stabile come pensiamo.
 
@@ -260,6 +275,10 @@ Il motivo per cui cambia tutto è che il “due” è un punto di verità: ti ob
 
 Il backbeat: la spina dorsale del groove
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. index::
+   single: Backbeat
+   single: Groove
 
 Se c'è una cosa che separa “sto contando” da “sto suonando”, spesso è questa: **il backbeat**.
 
@@ -338,6 +357,9 @@ Non devi gridare. Basta cambiare micro-intenzione: “due” e “quattro” son
 Dinamica: suonare piano è difficile
 -----------------------------------
 
+.. index::
+   single: Dinamica
+
 C'è una cosa che quasi nessuno ti dice subito: **suonare forte è facile, suonare piano no**.
 
 Suonare piano richiede **controllo, ascolto, precisione**. È come scrivere con una matita ben temperata invece che con un pennarello. Con il pennarello “esce” tutto comunque. Con la matita... ogni dettaglio conta.
@@ -361,6 +383,10 @@ E c'è un paradosso bellissimo: spesso, chi suona piano con controllo, viene per
 
 Accenti, ghost notes, controllo
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. index::
+   single: Accento
+   single: Ghost note
 
 La dinamica vive nei contrasti. Non nel “suonare tutto forte” o “tutto piano”, ma nel dare forma al tempo con:
 
@@ -423,6 +449,9 @@ Questo esercizio sembra facile... ma ti costringe a scoprire che la musica non �
 Suono: la mano destra come fonico
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+.. index::
+   single: Suono; mano destra
+
 Se la mano sinistra decide quali note suonare, la mano destra decide **chi sei**. Perché la mano destra governa la cosa più importante: il suono nel tempo.
 
 Pensala così: la mano destra è il tuo fonico personale. E un fonico bravo non cambia le note... cambia l'impatto.
@@ -467,6 +496,9 @@ Un esercizio semplice: prendi una frase e suonala identica, ma una volta vicino 
 Pulizia: muting come parte del groove
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+.. index::
+   single: Muting
+
 La pulizia non è “non fare rumore”. **La pulizia è decidere quali rumori fanno parte della musica e quali no**.
 
 Il *muting* (stoppare le corde) non è solo un sistema per evitare pasticci. È uno strumento ritmico. Due tipi fondamentali:
@@ -484,6 +516,9 @@ E soprattutto: il silenzio diventa parte del suono. Non un vuoto... ma un evento
 
 Respirare sullo strumento
 -------------------------
+
+.. index::
+   single: Respiro
 
 Uno dei motivi per cui tanta gente “suona giusto” ma non comunica è che non respira. Non fisicamente... musicalmente. Le frasi partono, si affollano, si incastrano, e l'orecchio non trova mai un punto dove appoggiarsi.
 
@@ -522,6 +557,9 @@ Un segnale che sei sulla strada giusta: quando riesci a suonare una frase lunga 
 
 Silenzio attivo
 ~~~~~~~~~~~~~~~
+
+.. index::
+   single: Silenzio
 
 Il silenzio non è un buco tra le note.
 
@@ -608,6 +646,9 @@ Se riesci a fare questo, la tua musica cambia.
 
 Mano sinistra: stabilità senza forza
 ------------------------------------
+
+.. index::
+   single: Mano sinistra
 
 La mano sinistra è piena di malintesi. Il più comune è questo: “se non suona bene, devo premere di più”. Quasi sempre è falso. Premere di più raramente risolve... spesso complica: irrigidisce, rallenta, sporca, stanca.
 
@@ -743,6 +784,9 @@ E quando senti che la mano sinistra si irrigidisce, è quasi sempre un segnale s
 Supportive Fingering
 --------------------
 
+.. index::
+   single: Supportive fingering
+
 Il **supportive fingering** è una di quelle cose che, quando la scopri, ti chiedi come hai fatto a non farla prima. Perché non è una “tecnica speciale”... è buon senso applicato alla mano sinistra.
 
 L'idea è semplice: le dita non sono quattro entità separate. Sono un sistema. E un sistema funziona meglio quando le parti si aiutano.
@@ -773,6 +817,10 @@ Esempio tipico (senza entrare in diteggiature specifiche): se stai suonando una 
 
 Bending, vibrato, note tenute
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. index::
+   single: Bending
+   single: Vibrato
 
 Qui il Supportive Fingering diventa indispensabile.
 
@@ -864,6 +912,9 @@ Quando lo interiorizzi, cambia tutto: bending più intonati, vibrato più cantab
 
 Finger Roll
 -----------
+
+.. index::
+   single: Finger roll
 
 Il **finger roll** è una tecnica minuscola, quasi invisibile... ma ti apre porte enormi. È uno di quei gesti che fanno sembrare la chitarra più “fluida”, più legata, più naturale, senza che tu debba correre o fare acrobazie.
 
@@ -998,6 +1049,9 @@ Una linea, due corde, un solo dito... e la chitarra diventa più fluida.
 Legato
 ------
 
+.. index::
+   single: Legato
+
 
 Il **legato** è una tentazione. Perché ti dà subito una sensazione di fluidità: sembra che “suoni tanto”, sembra che la mano sinistra faccia magia, sembra che la frase scorra senza ostacoli.
 
@@ -1009,6 +1063,10 @@ Cioè con articolazione, con intenzione, con ritmo.
 
 Hammer-on e pull-off come articolazione
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. index::
+   single: Hammer-on
+   single: Pull-off
 
 **Hammer-on** e **pull-off** non sono solo due gesti tecnici. Sono due modi diversi di pronunciare una sillaba.
 
@@ -1105,6 +1163,9 @@ Il legato bello non è quello che elimina la pennata. È quello che convive con 
 Mano destra: picking e controllo
 --------------------------------
 
+.. index::
+   single: Pennata
+
 La mano destra è dove si decide se la chitarra parla o balbetta.
 
 La mano sinistra sceglie le note... ma la mano destra decide come esistono nel tempo: **attacco, volume, durata, accento, groove**. 
@@ -1170,6 +1231,12 @@ Ultima cosa (che sorprende molti): anche la scelta delle diteggiature della mano
 
 Alternate, economy, sweep... ma prima il suono
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. index::
+   single: Pennata alternata
+   single: Economy picking
+   single: Sweep picking
+   see: Alternate picking; Pennata alternata
 
 Alternate picking, economy, sweep: sono parole che fanno venire voglia di “imparare la tecnica giusta”. Ma la domanda che viene prima è un'altra:
 
@@ -1238,6 +1305,12 @@ Una regola che vale per tutte e tre:
 
 Downward pickslanting
 ^^^^^^^^^^^^^^^^^^^^^
+
+.. index::
+   single: Pickslanting
+   single: Escape
+   see: USX; Escape
+
 L'orientamento del plettro rispetto al piano delle corde viene chiamato **pickslanting**, e si distinguono tre tipi principali:
 
 - downward pickslanting 
@@ -1330,6 +1403,10 @@ Due cure pratiche per sentirlo subito:
 
 Fingerpicking e Hybrid Picking: quando la mano destra diventa un'orchestra
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. index::
+   single: Fingerpicking
+   single: Hybrid picking
 
 A un certo punto ti accorgi che il plettro è fantastico... ma non è tutto. Ci sono gesti, timbri e accenti che vengono naturali solo quando entrano in gioco le dita. E non è una scelta “di stile” (solo country, solo classica)... è una scelta di linguaggio.
 

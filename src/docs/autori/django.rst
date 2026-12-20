@@ -25,6 +25,8 @@ Confronta l’esposizione del tema e un tratto del solo. Segna un salto di regis
 
 Fonti e accesso agli ascolti: `Djangology, catalogo e tracce Legacy <https://www.legacyrecordings.com/releases/djangology/>`_.
 
+Per il contesto storico ascolta, negli Appunti di Storia della Chitarra Jazz, `Nuages <https://appunti-di-storia-della-chitarra-jazz.readthedocs.io/it/latest/03-swing-amplificazione.html#ascolto-nuages>`__ (capitolo 3) e `Anouman <https://appunti-di-storia-della-chitarra-jazz.readthedocs.io/it/latest/04-bebop-dopoguerra.html#ascolto-anouman>`__ (capitolo 4).
+
 Che cosa osservare
 ------------------
 

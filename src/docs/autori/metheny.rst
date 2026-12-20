@@ -25,6 +25,8 @@ Segui la lunghezza delle frasi e i punti di respiro. Confronta due esposizioni d
 
 Fonti e accesso agli ascolti: `Bright Size Life, ECM: musicisti e tracce <https://ecmrecords.com/product/bright-size-life-pat-metheny/>`_, `Bright Size Life, discografia ufficiale <https://www.patmetheny.com/music/detail.cfm?id=17>`_.
 
+Per il contesto storico ascolta, negli Appunti di Storia della Chitarra Jazz, `Are You Going with Me? <https://appunti-di-storia-della-chitarra-jazz.readthedocs.io/it/latest/06-elettricita-espansa.html#ascolto-going-with-me>`__ (capitolo 6).
+
 Che cosa osservare
 ------------------
 

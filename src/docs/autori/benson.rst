@@ -25,6 +25,8 @@ Distingui esposizione cantata, interventi della chitarra e passaggi di dialogo f
 
 Fonti e accesso agli ascolti: `George Benson su Breezin’, intervista Rhino <https://www.rhino.com/article/the-rhino-interview-george-benson>`_, `George Benson, intervista e profilo NEA <https://www.arts.gov/honors/jazz/george-benson>`_.
 
+Per il contesto storico ascolta, negli Appunti di Storia della Chitarra Jazz, `The Sweet Alice Blues <https://appunti-di-storia-della-chitarra-jazz.readthedocs.io/it/latest/05-modernita-plurali.html#ascolto-sweet-alice>`__ (capitolo 5).
+
 Che cosa osservare
 ------------------
 

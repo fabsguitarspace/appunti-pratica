@@ -25,6 +25,8 @@ Distingui il materiale di riff dalle frasi improvvisate. Batti secondo e quarto 
 
 Fonti e accesso agli ascolti: `Charlie Christian, catalogo Legacy e collegamenti di ascolto <https://www.legacyrecordings.com/artists/charlie-christian/>`_, `Solo Flight: archivio discografico delle incisioni <https://soloflight.cc/>`_.
 
+Per il contesto storico, negli Appunti di Storia della Chitarra Jazz trovi lo stesso `Seven Come Eleven <https://appunti-di-storia-della-chitarra-jazz.readthedocs.io/it/latest/03-swing-amplificazione.html#ascolto-seven>`__ e `Solo Flight <https://appunti-di-storia-della-chitarra-jazz.readthedocs.io/it/latest/03-swing-amplificazione.html#ascolto-solo-flight>`__ (capitolo 3).
+
 Che cosa osservare
 ------------------
 

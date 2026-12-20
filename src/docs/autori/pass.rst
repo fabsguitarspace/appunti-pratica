@@ -25,6 +25,8 @@ Segna un punto in cui la densità si riduce e uno in cui aumenta. Conta la forma
 
 Fonti e accesso agli ascolti: `Virtuoso, catalogo Concord <https://concord.com/concord-albums/virtuoso-original-jazz-classics-remasters/>`_, `Joe Pass, profilo Concord <https://concord.com/artist/joe-pass/>`_.
 
+Per il contesto storico ascolta, negli Appunti di Storia della Chitarra Jazz, `Cherokee <https://appunti-di-storia-della-chitarra-jazz.readthedocs.io/it/latest/08-post-bop-acustica.html#ascolto-cherokee>`__ (capitolo 8).
+
 Che cosa osservare
 ------------------
 

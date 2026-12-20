@@ -25,6 +25,8 @@ Conta la pulsazione ternaria e confronta le lunghezze delle frasi con Just Frien
 
 Fonti e accesso agli ascolti: `El Hombre, Concord <https://concord.com/concord-albums/el-hombre/>`_, `The Nature of Guitar, lezioni di Pat Martino su TrueFire <https://truefire.com/courses/pat-martino/the-nature-of-guitar/c1002>`_.
 
+Per il contesto storico ascolta, negli Appunti di Storia della Chitarra Jazz, `Impressions <https://appunti-di-storia-della-chitarra-jazz.readthedocs.io/it/latest/08-post-bop-acustica.html#ascolto-impressions>`__ (capitolo 8).
+
 Che cosa osservare
 ------------------
 

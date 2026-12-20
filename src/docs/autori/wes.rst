@@ -25,6 +25,8 @@ Segui la forma del blues, il rapporto con la sezione ritmica e l’articolazione
 
 Fonti e accesso agli ascolti: `The Incredible Jazz Guitar, Concord <https://concord.com/concord-albums/the-incredible-jazz-guitar/>`_, `Approfondimento della Library of Congress <https://www.loc.gov/static/programs/national-recording-preservation-board/documents/IncredibleJazzGuitarWesMontgomery.pdf>`_.
 
+Per il contesto storico ascolta, negli Appunti di Storia della Chitarra Jazz, `West Coast Blues <https://appunti-di-storia-della-chitarra-jazz.readthedocs.io/it/latest/05-modernita-plurali.html#ascolto-west-coast>`__ (capitolo 5).
+
 Che cosa osservare
 ------------------
 

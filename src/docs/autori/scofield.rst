@@ -25,6 +25,8 @@ Individua un gesto blues e una risposta più dissonante. Confronta durata della 
 
 Fonti e accesso agli ascolti: `Hand Jive, Blue Note: tracce e organico <https://store.bluenote.com/products/john-scofield-hand-jive-2lp-blue-note-classic-vinyl-edition>`_, `John Scofield, biografia ufficiale <https://www.johnscofield.com/bio/>`_.
 
+Per il contesto storico ascolta, negli Appunti di Storia della Chitarra Jazz, `Decoy <https://appunti-di-storia-della-chitarra-jazz.readthedocs.io/it/latest/06-elettricita-espansa.html#ascolto-decoy>`__ (capitolo 6).
+
 Che cosa osservare
 ------------------
 

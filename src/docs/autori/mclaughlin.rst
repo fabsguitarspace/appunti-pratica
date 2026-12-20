@@ -25,6 +25,8 @@ Scegli una breve frase e segui la risposta fra chitarra e percussioni. Confronta
 
 Fonti e accesso agli ascolti: `Musical Life, racconto e discografia di John McLaughlin <https://www.johnmclaughlin.com/musical-life/>`_.
 
+Per il contesto storico ascolta, negli Appunti di Storia della Chitarra Jazz, `Emergency! <https://appunti-di-storia-della-chitarra-jazz.readthedocs.io/it/latest/06-elettricita-espansa.html#ascolto-emergency>`__ (capitolo 6).
+
 Che cosa osservare
 ------------------
 

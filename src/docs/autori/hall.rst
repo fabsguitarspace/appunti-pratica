@@ -25,6 +25,8 @@ Cerca una cellula che ritorna e una risposta che la modifica. Segna pause e camb
 
 Fonti e accesso agli ascolti: `Jim Hall, profilo Blue Note <https://www.bluenote.com/artist/jim-hall/>`_, `Jim Hall, archivio ufficiale <https://www.jimhallmusic.com/>`_.
 
+Per il contesto storico ascolta, negli Appunti di Storia della Chitarra Jazz, `Without a Song <https://appunti-di-storia-della-chitarra-jazz.readthedocs.io/it/latest/05-modernita-plurali.html#ascolto-without-song>`__ (capitolo 5) e `Alone Together <https://appunti-di-storia-della-chitarra-jazz.readthedocs.io/it/latest/08-post-bop-acustica.html#ascolto-alone-together>`__ (capitolo 8).
+
 Che cosa osservare
 ------------------
 

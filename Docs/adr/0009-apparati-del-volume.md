@@ -30,7 +30,7 @@ Linea del tempo, guida d'ascolto, sintesi per temi e pagina degli ascolti sono e
 
 ## Decisione
 
-**D2 — Collegamenti con Storia.** In ogni pagina d'autore, nella sezione «Ascolti guidati», una riga che rimanda agli ascolti dello stesso musicista nel volume di Storia, secondo la tabella dell'analisi 030. Sono URL assoluti con l'ancora dell'ascolto, nella forma già usata nel capitolo 13 di Teoria.
+**D2 — Collegamenti con Storia.** In ogni pagina d'autore, nella sezione «Ascolti guidati», una riga che rimanda agli ascolti dello stesso musicista nel volume di Storia, secondo la tabella dell'analisi 030. Sono URL assoluti con l'ancora dell'ascolto, nella forma già usata nel capitolo 13 di Teoria. *Attuato il 2026-12-20:* un paragrafo dopo «Fonti e accesso agli ascolti» in ognuna delle dieci pagine, 13 link con ancore verificate sul sito di Storia; per Charlie Christian la frase segnala che *Seven Come Eleven* è anche fra gli ascolti guidati di Pratica.
 
 **A2 — Glossario nel sommario.** Il glossario comune entra nel toctree di Pratica come voce esterna, «Glossario (in Teoria)», prima delle note di rilascio. Pratica non avrà un glossario proprio.
 
